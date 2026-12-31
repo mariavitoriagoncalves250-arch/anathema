@@ -1,0 +1,16 @@
+{
+ "titulo": "Vagas Disponíveis",
+ "rotulo": "Personagens",
+ "chamada": "",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "vagas"
+  },
+  {
+   "_block": "nota",
+   "selo": "Aviso",
+   "texto": "A disponibilidade é confirmada pela Mestre."
+  }
+ ]
+}

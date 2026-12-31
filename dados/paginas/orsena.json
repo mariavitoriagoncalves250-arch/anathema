@@ -1,0 +1,12 @@
+{
+ "titulo": "Orsena",
+ "rotulo": "As Raízes",
+ "chamada": "O Mundo dos Vestígios",
+ "banner": "/midia/b-orsena.svg",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>Gentílico: orseniano. Em Orsena, acontecimentos deixam impressões na estrutura da Raiz. Edifícios destruídos voltam a manifestar-se; figuras históricas reaparecem como vestígios aparentemente conscientes; determinadas regiões reproduzem fragmentos do passado. Não são necessariamente viagens temporais nem os espíritos autênticos das pessoas retratadas. A sociedade recebeu refugiados de diferentes civilizações e desenvolveu universidades, arquivos, museus e conhecimentos de investigação histórica. Os Kessler estudam a autenticidade dessas manifestações.</p>\n"
+  }
+ ]
+}

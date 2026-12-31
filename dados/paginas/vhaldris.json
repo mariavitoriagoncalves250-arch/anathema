@@ -1,0 +1,17 @@
+{
+ "titulo": "Vhaldris",
+ "rotulo": "Domínios Exteriores",
+ "chamada": "O Abismo dos Condenados",
+ "banner": "/midia/b-vhaldris.svg",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>Um território glacial e montanhoso, cortado por um abismo de profundidade desconhecida. Uma ponte monumental atravessa o precipício; sob ela, suspensa e parcialmente incrustada nas paredes rochosas, encontra-se uma prisão sobrenatural.</p>\n"
+  },
+  {
+   "_block": "nota",
+   "selo": "Registro preliminar",
+   "texto": "Este território é um registro preliminar e pode mudar."
+  }
+ ]
+}

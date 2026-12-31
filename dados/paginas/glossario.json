@@ -1,0 +1,105 @@
+{
+ "titulo": "Glossário",
+ "rotulo": "Referência",
+ "chamada": "",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "glossario",
+   "termos": [
+    {
+     "termo": "Apadrinhamento",
+     "definicao": "Vínculo de uma divindade com uma existência, associado à sua origem e desenvolvimento."
+    },
+    {
+     "termo": "Ascensão",
+     "definicao": "Possibilidade de conquistar nova condição cosmológica ou autoridade."
+    },
+    {
+     "termo": "Autoridade",
+     "definicao": "Fenômeno ou atribuição que uma divindade exerce e que pode mudar de detentor."
+    },
+    {
+     "termo": "Concílio Primordial",
+     "definicao": "Reunião formal dos seis Primordiais para assuntos cosmológicos."
+    },
+    {
+     "termo": "Deicídio",
+     "definicao": "Destruição de uma divindade; regras específicas ainda em desenvolvimento."
+    },
+    {
+     "termo": "Divindades",
+     "definicao": "Existências com autoridades específicas, classificadas em Ancestrais, Superiores e Menores."
+    },
+    {
+     "termo": "Empíreo",
+     "definicao": "Morada coletiva dos seis, em plano separado da existência física de Eden."
+    },
+    {
+     "termo": "Essência",
+     "definicao": "Aquilo que constitui a natureza de uma existência."
+    },
+    {
+     "termo": "Forma Pura",
+     "definicao": "Manifestação própria de uma divindade, distinta de sua aparência humana escolhida."
+    },
+    {
+     "termo": "Grão-Soberano",
+     "definicao": "Principal autoridade política da Sinarquia."
+    },
+    {
+     "termo": "Hemólitos Primordiais",
+     "definicao": "Materiais raros associados a vestígios de manifestações primordiais, conhecidos nas tradições mitológicas."
+    },
+    {
+     "termo": "O Indiviso",
+     "definicao": "A outra Presença; origem de Realidade e Fim."
+    },
+    {
+     "termo": "Interdito Primordial",
+     "definicao": "Restrição à circulação física das Potestades, confinadas em Dresk."
+    },
+    {
+     "termo": "Matriz",
+     "definicao": "Eden, centro da Sinarquia e referência para a organização das Raízes."
+    },
+    {
+     "termo": "Meridiana",
+     "definicao": "Capital de Eden e centro político da Sinarquia."
+    },
+    {
+     "termo": "Mnemosyne",
+     "definicao": "Arquivo espiritual de identidades, registros e trajetórias em Netherys."
+    },
+    {
+     "termo": "Netherys",
+     "definicao": "O Labirinto Eterno, território da continuidade espiritual."
+    },
+    {
+     "termo": "A Origem",
+     "definicao": "Uma das duas Presenças anteriores à existência organizada; origem de Alma e Ordem."
+    },
+    {
+     "termo": "Potestades",
+     "definicao": "Oito manifestações autônomas malignas de essência primordial pervertida."
+    },
+    {
+     "termo": "Primordiais",
+     "definicao": "As seis naturezas fundamentais, anteriores às divindades."
+    },
+    {
+     "termo": "Raízes",
+     "definicao": "Mundos ou ramificações da existência, com sociedades e propriedades próprias."
+    },
+    {
+     "termo": "Ruptura",
+     "definicao": "Acontecimento primordial do qual emergiram os seis fundamentos."
+    },
+    {
+     "termo": "Sinarquia",
+     "definicao": "Regime político autoritário constituído em torno de Eden."
+    }
+   ]
+  }
+ ]
+}

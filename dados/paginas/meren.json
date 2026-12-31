@@ -1,0 +1,12 @@
+{
+ "titulo": "Meren",
+ "rotulo": "As Raízes",
+ "chamada": "O Mundo dos Caminhos Impossíveis",
+ "banner": "/midia/b-meren.svg",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>Gentílico: mereniano. Passagens entre as Raízes espontâneas surgem em cavernas, construções abandonadas, tempestades e extensões marítimas. A tradição atribui a Astraea conhecimentos que permitiram estabilizar algumas dessas rotas. A família Farouk explora trajetórias, cartografa caminhos e realiza resgates; Meren possui grandes metrópoles, portos, observatórios e comunidades de migrantes.</p>\n"
+  }
+ ]
+}

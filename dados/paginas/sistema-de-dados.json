@@ -1,0 +1,12 @@
+{
+ "titulo": "Sistema de Dados",
+ "rotulo": "Sistemas",
+ "chamada": "",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>Dados são usados quando existe incerteza significativa. O d20 orienta o grau do resultado.</p>\n<table><tr><th>d20</th><th>Resultado narrativo</th></tr><tr><td>1–5</td><td>Falha grave</td></tr><tr><td>6–10</td><td>Falha ou sucesso parcial</td></tr><tr><td>11–15</td><td>Sucesso</td></tr><tr><td>16–19</td><td>Sucesso elevado</td></tr><tr><td>20</td><td>Resultado excepcional</td></tr></table>\n"
+  }
+ ]
+}

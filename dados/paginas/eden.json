@@ -1,0 +1,12 @@
+{
+ "titulo": "Eden — A Matriz",
+ "rotulo": "Atlas",
+ "chamada": "A Matriz",
+ "banner": "/midia/b-eden.svg",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>Eden é o centro político, econômico, acadêmico e cultural da Sinarquia. A convergência de passagens estabilizadas, a concentração de instituições, o controle de riquezas e a proximidade simbólica do Empíreo consolidaram seu prestígio. Gentílico: edeniano. Eden não deve ser confundida com um paraíso religioso, nem com o Primeiro Refúgio.</p>\n<p>Meridiana é a capital de Eden e da Sinarquia, uma metrópole contemporânea cuja arquitetura combina neoclassicismo, gótico, brutalismo monumental, tecnologia e estruturas antigas ocultas sob camadas urbanas. Possui universidades, hospitais, centros de pesquisa, tribunais, espaços religiosos, instituições culturais, mercados de relíquias, propriedades aristocráticas e residências comuns. A cidade é heterogênea; nem todos os seus habitantes são ricos, poderosos ou politicamente alinhados.</p>\n"
+  }
+ ]
+}

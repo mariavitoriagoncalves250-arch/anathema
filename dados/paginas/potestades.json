@@ -1,0 +1,87 @@
+{
+ "titulo": "Potestades",
+ "rotulo": "Entidades",
+ "chamada": "Naturezas autônomas e o Grande Exílio",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p><em>Naturezas autônomas e o Grande Exílio</em></p>\n<p>As Potestades nasceram em diferentes momentos das primeiras eras, antes da humanidade, como manifestações autônomas de essência primordial pervertida. Não são filhos biológicos, avatares ou versões invertidas dos seis. Possuem naturezas independentes, superiores às Divindades, sem ordem hierárquica rígida entre si. Seus sete princípios são Singularidade, Autonomia, Malevolência, Preeminência, Imortalidade, Transcendência e Ascensão. Não são onipotentes, oniscientes, onipresentes ou invioláveis como os Primordiais.</p>\n<p>Sua malevolência é intrínseca, mas não assume sempre a mesma aparência. São incapazes de amar, sentir verdadeira compaixão ou remorso. Podem desejar, seduzir, sentir ciúme, fascinação, possessividade, obsessão, ambição e lealdade instrumental. Simulam afeto com extraordinária competência. Um Primordial ou uma Divindade pode amá-las, sem que esse sentimento seja correspondido. Sua descendência, por outro lado, não é necessariamente maligna ou incapaz de amar.</p>\n"
+  },
+  {
+   "_block": "perfis",
+   "estilo": "pot",
+   "indice": true,
+   "lista": [
+    {
+     "nome": "Nakhar",
+     "epiteto": "",
+     "ator": "Alexander Skarsgård",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Refinado, polido, vaidoso e sadicamente sofisticado, Nakhar prefere explorar as ambições e desejos das outras existências. É o idealizador do Banquete das Oito Cadeiras. De sua relação com Zêlath nasceu Cressida; uma promessa que rompeu deu origem a Bastian.</p>"
+    },
+    {
+     "nome": "Lemnur",
+     "epiteto": "",
+     "ator": "Avan Jogia",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Brilhante, meticuloso e obcecado por violar limites, Lemnur investiga o funcionamento das essências e das hierarquias. Sua aproximação de Caos é intelectual e carnal; colaborou com Kasûr na constituição de Nymeris e concebeu Zeraphine com Vespera.</p>"
+    },
+    {
+     "nome": "Eklath",
+     "epiteto": "",
+     "ator": "Adria Arjona",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Cerimonial, fanática e teatral, Eklath considera o sofrimento uma experiência sagrada. Sua relação com Fim é marcada por devoção carnal e pela idealização de aspectos cruéis de sua natureza. Sua aliança com Akalûth produziu Aurelian, uma divindade cuja compaixão contrasta com a de seus progenitores.</p>"
+    },
+    {
+     "nome": "Namûr",
+     "epiteto": "",
+     "ator": "Eiza González",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Possessiva, fascinante e obcecada pela raridade, Namûr coleciona espécies, memórias, cidades e civilizações. Sua relação com Realidade é marcada por atração e pela apropriação das criações que ele estima. A coleção que mantém em Raiz particular não constitui um museu de objetos inertes, mas um conjunto de mundos e populações capazes de continuar vivendo sem compreender a própria condição.</p>"
+    },
+    {
+     "nome": "Kasûr",
+     "epiteto": "",
+     "ator": "Margot Robbie",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Imprevisível, alegre e experimental, Kasûr trata a existência como uma oportunidade permanente de observar resultados inéditos. Sua proximidade com Caos, Lemnur e Namûr pode assumir formas intelectuais, carnais e possessivas. Constituiu Nymeris com Lemnur; concebeu Lazren com Naevia e posteriormente submeteu o próprio filho a experiências. Sua alegria não implica benevolência.</p>"
+    },
+    {
+     "nome": "Akalûth",
+     "epiteto": "",
+     "ator": "Regé-Jean Page",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Orgulhoso, militarista, autoritário e brutal, Akalûth deseja expandir sua influência sobre mundos e existências. Sua aproximação de Ordem é política e carnal, mas não representa subordinação. Concebeu Aurelian com Eklath; sua neta Ophelia rejeita suas concepções de conquista. O Grande Exílio restringe sua circulação física.</p>"
+    },
+    {
+     "nome": "Zêlath",
+     "epiteto": "",
+     "ator": "Ana de Armas",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Carismática, sedutora e aparentemente afetuosa, Zêlath manipula a necessidade de amor e confiança. Deseja ser amada e desfruta da destruição dos vínculos que conquista. Alma envolveu-se emocionalmente com ela; o episódio das Sete Noites de um Amor Impossível preserva a diferença entre afeto genuíno e simulação. Cressida, concebida com Nakhar, é capaz de amar, ao contrário dos pais.</p>"
+    },
+    {
+     "nome": "Arzaḫ",
+     "epiteto": "",
+     "ator": "Henry Cavill",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Reservado, sereno, introspectivo e paciente, Arzaḫ não precisa exibir crueldade para agir com indiferença ao sofrimento. Sua postura discreta contrasta com a extravagância de outras Potestades. Como os demais, possui existência autônoma e não está subordinado a uma hierarquia interna.</p>"
+    }
+   ]
+  },
+  {
+   "_block": "texto",
+   "html": "<p>Os seis Primordiais estabeleceram o Interdito Primordial, que restringe a circulação corpórea das oito Potestades. Elas podem circular em Dresk e manifestar-se astralmente em outros mundos, comunicar-se e influenciar outras existências. A restrição não impede a entrada ou saída de visitantes. As Potestades não constituem um governo coletivo da Raiz.</p>\n"
+  }
+ ]
+}

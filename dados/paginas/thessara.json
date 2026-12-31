@@ -1,0 +1,12 @@
+{
+ "titulo": "Thessara",
+ "rotulo": "As Raízes",
+ "chamada": "O Mundo Reconstruído",
+ "banner": "/midia/b-thessara.svg",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>Gentílico: thessariano. A Raiz abrigou o Reino que Nunca Conheceu a Guerra. Hadrian estabeleceu restrições que tornavam determinadas ações sobrenaturalmente impossíveis, e Ophelia interveio para libertar seus habitantes. As civilizações atuais desenvolveram-se ao redor de ruínas e regiões cujas leis continuam ativas. Em certas cidades armas deixam de funcionar; em outras, palavras não podem ser pronunciadas ou tarefas iniciadas não podem ser abandonadas. Os D’Aubigny tornaram-se especialistas em maldições, artefatos e encantamentos permanentes. A Raiz possui cidades contemporâneas e múltiplas culturas.</p>\n"
+  }
+ ]
+}

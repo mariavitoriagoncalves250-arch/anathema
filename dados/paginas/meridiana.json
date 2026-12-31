@@ -1,0 +1,12 @@
+{
+ "titulo": "Meridiana",
+ "rotulo": "Atlas",
+ "chamada": "Capital de Eden e da Sinarquia",
+ "banner": "/midia/b-eden.svg",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>Meridiana é a capital de Eden e da Sinarquia, uma metrópole contemporânea cuja arquitetura combina neoclassicismo, gótico, brutalismo monumental, tecnologia e estruturas antigas ocultas sob camadas urbanas. Possui universidades, hospitais, centros de pesquisa, tribunais, espaços religiosos, instituições culturais, mercados de relíquias, propriedades aristocráticas e residências comuns. A cidade é heterogênea; nem todos os seus habitantes são ricos, poderosos ou politicamente alinhados.</p>\n<h2>Universidade de Meridiana</h2>\n<p>Dirigida por <a href=\"#/npcs~adrien-locke\">Adrien Locke</a>.</p>\n"
+  }
+ ]
+}

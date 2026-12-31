@@ -1,0 +1,53 @@
+{
+ "titulo": "As Raízes",
+ "rotulo": "Atlas",
+ "chamada": "",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<table><tr><th>Território</th><th>Família de referência</th><th>Vocação pública</th></tr><tr><td>Eden, A Matriz</td><td>Valcourt</td><td>Governo, influência política e instituições centrais</td></tr><tr><td>Caldria</td><td>Reinhardt</td><td>Colossos e paleobiologia essencial</td></tr><tr><td>Orsena</td><td>Kessler</td><td>Vestígios históricos e memória materializada</td></tr><tr><td>Aldhéra</td><td>Fairchild</td><td>Medicina, hereditariedade e múltiplas naturezas</td></tr><tr><td>Thessara</td><td>D’Aubigny</td><td>Encantamentos permanentes e maldições</td></tr><tr><td>Meren</td><td>Farouk</td><td>Travessias, cartografia e resgate</td></tr><tr><td>Tervan</td><td>Matsuda</td><td>Cicatrizes da realidade, incidentes e contenção</td></tr><tr><td>Istrava</td><td>Monteluce</td><td>Arte e manifestações da imaginação</td></tr></table>\n<p>A associação a uma família não significa que ela governe a Raiz. Cada mundo possui cidades, sociedades, espécies e profissões diversas, não um único clima ou elemento.</p>\n"
+  },
+  {
+   "_block": "links",
+   "estilo": "roots",
+   "itens": [
+    {
+     "nome": "Caldria",
+     "texto": "O Mundo dos Colossos",
+     "destino": "caldria"
+    },
+    {
+     "nome": "Orsena",
+     "texto": "O Mundo dos Vestígios",
+     "destino": "orsena"
+    },
+    {
+     "nome": "Aldhéra",
+     "texto": "O Mundo das Múltiplas Naturezas",
+     "destino": "aldhera"
+    },
+    {
+     "nome": "Thessara",
+     "texto": "O Mundo Reconstruído",
+     "destino": "thessara"
+    },
+    {
+     "nome": "Meren",
+     "texto": "O Mundo dos Caminhos Impossíveis",
+     "destino": "meren"
+    },
+    {
+     "nome": "Tervan",
+     "texto": "O Mundo das Cicatrizes",
+     "destino": "tervan"
+    },
+    {
+     "nome": "Istrava",
+     "texto": "O Mundo das Manifestações",
+     "destino": "istrava"
+    }
+   ]
+  }
+ ]
+}

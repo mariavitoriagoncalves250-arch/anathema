@@ -1,0 +1,139 @@
+{
+ "titulo": "Divindades Ancestrais",
+ "rotulo": "Entidades",
+ "chamada": "",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p><em>Naturezas, origens, manifestações e genealogias</em></p>\n<p>As Divindades surgiram depois das existências superiores e assumiram funções sobre fenômenos e criações que não dependem necessariamente delas para continuar existindo. Podem amar, odiar, escolher, mudar e contradizer as expectativas de suas autoridades. O culto possui valor cultural e político, não constitui uma fonte indispensável de poder. São imortais em condições convencionais, podem assumir diferentes formas e possuem uma Forma Pura. Seus princípios são Pluralidade, Individualidade, Imortalidade, Manifestação, Autoridade, Mutabilidade e Ascensão.</p>\n<p>As classes Ancestrais, Superiores e Menores representam posições cosmológicas, não simples idade, antiguidade ou parentesco. Uma divindade pode alterar sua condição e conquistar, dividir ou perder autoridades.</p>\n<p>As Concebidas nascem de relações reprodutivas entre existências superiores ou divinas. As Emanadas surgem espontaneamente de acontecimentos, como sangue primordial, pesadelos coletivos, lágrimas ou promessas quebradas. As Germinadas nascem de estruturas ou organismos, como árvores, estrelas e o coração preservado de uma criatura. As Constituídas são produzidas deliberadamente e conquistam independência. As Ascendidas eram anteriormente de outra natureza. As Reconstituídas surgem de fragmentos de uma divindade destruída, com nova identidade, não como simples ressurreição.</p>\n<p>A morte física, a perda de autoridade e a extinção de uma natureza não são conceitos equivalentes. Existem tradições que descrevem a possibilidade de destruir uma divindade, conhecida como Deicídio.</p>\n"
+  },
+  {
+   "_block": "perfis",
+   "estilo": "anc",
+   "indice": true,
+   "lista": [
+    {
+     "nome": "Aevran",
+     "epiteto": "Tempo",
+     "ator": "Ben Barnes",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>O Senhor das Eras, também Guardião dos Instantes e Herdeiro da Primeira Promessa, foi concebido por Destino e Realidade durante seu primeiro relacionamento e nasceu após a separação. Elegante, nostálgico, paciente, culto e sentimental, encontra dificuldades para aceitar a mudança que governa. Pode acelerar, regredir ou suspender processos localizados, interpretar vestígios temporais e manipular a continuidade sob limites. Sua Forma Pura apresenta círculos dourados com idades simultâneas; o símbolo do relógio invertido remete à primeira promessa. Sua história é central na lenda do Relicário das Eras.</p>"
+    },
+    {
+     "nome": "Ilyr",
+     "epiteto": "Espaço",
+     "ator": "Oliver Jackson-Cohen",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>O Arquiteto das Distâncias, Filho do Refúgio, foi concebido por Realidade e Ordem no relacionamento secreto que originou o primeiro mundo. Reservado, sofisticado, meticuloso, territorial e protetor, controla distâncias, compressões, expansões, interiores, deslocamento espacial, gravidade e confinamento. A Forma Pura é um humanoide geométrico. É meio-irmão de Aevran e Vespera; a relação entre sua autoridade e a de Astraea não deve confundir espaço com Raízes.</p>"
+    },
+    {
+     "nome": "Astraea",
+     "epiteto": "Raízes",
+     "ator": "Gemma Chan",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Peregrina dos Mundos germinou de uma estrela criada por Realidade e presente simultaneamente em diferentes Raízes. Aventureira, carismática, sensual, independente e intelectualmente inquieta, abre, localiza, estabiliza e isola passagens e fronteiras entre as Raízes. Sua Forma Pura é uma figura translúcida de nebulosas e céus. É mãe de Nisara, concebida com Othran.</p>"
+    },
+    {
+     "nome": "Maëra",
+     "epiteto": "Elementos",
+     "ator": "Jessica Chastain",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Senhora das Mil Tempestades, Filha Rubra, emanou do sangue derramado por Ordem durante um conflito com Caos, combinado à matéria e à energia. Não o reconhece como pai. Intensa, competitiva, impulsiva, sensual, volátil e leal, domina manifestações elementais, transmutação de matéria e energia e fenômenos naturais. Sua Forma Pura alterna elementos. Concebeu Samir com Aevran e Ophelia com Aurelian. É figura fundamental na lenda do Sangue da Ordem.</p>"
+    },
+    {
+     "nome": "Vespera",
+     "epiteto": "Magia",
+     "ator": "Katie McGrath",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Tecelã do Impossível, também Primeira Feiticeira, foi concebida por Ordem e Caos após o nascimento da magia. Brilhante, ambiciosa, vaidosa, sedutora, irreverente e obsessiva, conquistou sua autoridade pelo estudo. Manipula estruturas mágicas, mas não automaticamente as essências superiores. Sua Forma Pura apresenta fios luminosos e sigilos.</p>"
+    },
+    {
+     "nome": "Eiravel",
+     "epiteto": "Vida",
+     "ator": "Lupita Nyong’o",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Mãe das Raízes Eternas germinou de uma árvore plantada por Alma, a quem considera mãe sem relação biológica. Maternal, afetuosa, possessiva, intensa e determinada, é capaz de realizar atos terríveis para preservar quem ama. Governa a vitalidade, a regeneração, a fertilidade e os organismos, mas não restaura essências absolutamente extintas. Sua Forma Pura reúne raízes e estruturas orgânicas. Concebeu Soren com Neral e preservou o coração do qual Evangeline germinou.</p>"
+    },
+    {
+     "nome": "Neral",
+     "epiteto": "Morte",
+     "ator": "Tom Hiddleston",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>O Último Anfitrião, o Misericordioso, emanou da primeira morte causada por Fim. Não é a alma da criatura morta nem seu filho biológico. Genuinamente gentil, compassivo, introspectivo e melancólico, respeita a mortalidade e acompanha a transição dos mortos. Sua autoridade inclui morte biológica, decomposição e passagem espiritual. A Forma Pura manifesta asas negras e rastros luminosos das existências falecidas. É pai de Soren. Netherys constitui um de seus centros de atuação.</p>"
+    },
+    {
+     "nome": "Serevan",
+     "epiteto": "Espírito",
+     "ator": "Dev Patel",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>O Senhor dos Desencarnados foi constituído por Alma após a criação do primeiro plano espiritual. Contemplativo, intuitivo, diplomático e emocionalmente complexo, acredita que os espíritos devem escolher suas trajetórias, mas por vezes julga saber o que necessitam. Pode comunicar-se com almas, projetar, separar espírito e corpo, possuir e atravessar planos, sem controlar automaticamente o livre-arbítrio. Sua Forma Pura reúne silhuetas e vozes. Atua junto de Neral na administração do Labirinto Eterno.</p>"
+    },
+    {
+     "nome": "Naevia",
+     "epiteto": "Sonhos",
+     "ator": "Victoria Pedretti",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Senhora do Palácio Adormecido emanou do primeiro pesadelo coletivo de uma civilização em tragédia e conquistou a autoridade dos Sonhos. Excêntrica, imaginativa, teatral, sedutora e emocionalmente volátil, ama existências que somente podem viver em sonhos. Governa sono, mundos oníricos, comunicação e manifestações temporárias da imaginação. Sua Forma Pura é feita de portas e paisagens. Concebeu Lazren com Kasûr e Silas com Othran. Sua lenda central é a Cidade que Adormeceu por Mil Anos.</p>"
+    },
+    {
+     "nome": "Adriel",
+     "epiteto": "Humanidade",
+     "ator": "Aaron Taylor-Johnson",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>O Deus que Conheceu a Morte era originalmente humano. Carismático, persuasivo, ambicioso, estratégico, apaixonado e contraditório, conquistou a natureza divina após uma trajetória extraordinária. Pode potencializar capacidades e características humanas, mas não controlar a vontade coletiva. Sua Forma Pura alterna rostos e idades.</p>"
+    },
+    {
+     "nome": "Nymeris",
+     "epiteto": "Sobrenatural",
+     "ator": "Anya Chalotra",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Mãe dos Impossíveis foi constituída por Lemnur e Kasûr em um experimento de combinação de naturezas. Rebelou-se contra seus criadores e protegeu vítimas de suas experiências. Inteligente, sarcástica, curiosa, empática, independente e violenta diante da crueldade, percebe e manipula naturezas sobrenaturais, desperta poderes e interfere em metamorfose e hereditariedade, sem produzir ascensão automaticamente. Sua Forma Pura reúne diferentes espécies. É associada à proteção de refugiados e à diversidade sobrenatural.</p>"
+    },
+    {
+     "nome": "Othran",
+     "epiteto": "Vazio",
+     "ator": "Michael Fassbender",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>O Senhor dos Lugares Ausentes emanou de uma região vazia entre os primeiros mundos. Reservado, educado, introspectivo e solitário, deseja companhia apesar de sua necessidade de independência. Seu Vazio não é A Origem: trata de ausência de matéria, isolamento, dispersão energética e supressão física localizada, não extinção absoluta de essência. Sua Forma Pura absorve luz, som e matéria. Concebeu Nisara com Astraea e Silas com Naevia.</p>"
+    },
+    {
+     "nome": "Therys",
+     "epiteto": "Entropia",
+     "ator": "Cate Blanchett",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Senhora das Ruínas emanou das cinzas de uma Raiz destruída em um dos primeiros grandes conflitos. Preserva lembranças de um mundo que jamais viveu. Sofisticada, irônica, paciente, sensual e pragmática, aprecia civilizações sem negar sua deterioração. Governa degradação, dispersão de energia e desgaste, distinguindo-se do Fim absoluto. Sua Forma Pura desfaz-se e recompõe-se em cinzas.</p>"
+    },
+    {
+     "nome": "Aurelian",
+     "epiteto": "Equilíbrio",
+     "ator": "Aaron Pierre",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>O Senhor da Justa Medida foi concebido por Akalûth e Eklath, mas rejeita a moral de seus progenitores. Racional, diplomático, disciplinado, paciente, compassivo e obstinado, pode sacrificar vínculos pessoais em nome da estabilidade. Compensa forças, estabiliza estruturas, redistribui energia e neutraliza parcialmente manifestações, sem equiparar-se automaticamente a um Primordial. Sua Forma Pura reúne dois corpos orbitando um núcleo luminoso. Concebeu Ophelia com Maëra e constituiu Hadrian.</p>"
+    },
+    {
+     "nome": "Lysenne",
+     "epiteto": "Eclipse",
+     "ator": "Monica Bellucci",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Rainha do Céu Oculto emanou de um eclipse impossível ocorrido simultaneamente em diferentes Raízes durante uma antiga guerra. Elegante, enigmática, sedutora, reservada e calculista, governa ocultações, alinhamentos, convergências e despertares rituais. Sua autoridade independe das Divindades do Sol e da Lua. Sua Forma Pura apresenta uma coroa dourada e um centro negro. Sua atuação é decisiva na lenda da Noite em que o Sol Não Nasceu.</p>"
+    }
+   ]
+  }
+ ]
+}

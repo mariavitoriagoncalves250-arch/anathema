@@ -1,0 +1,135 @@
+{
+ "titulo": "Divindades Superiores",
+ "rotulo": "Entidades",
+ "chamada": "",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "perfis",
+   "estilo": "sup",
+   "indice": true,
+   "lista": [
+    {
+     "nome": "Samir",
+     "epiteto": "Sol",
+     "ator": "Douglas Booth",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>O Rei do Firmamento, Filho da Chama Eterna e Esplendor, foi concebido por Aevran e Maëra. Carismático, generoso, expansivo, orgulhoso, sedutor e vaidoso, deseja admiração e é sensível à rejeição. Conquistou a autoridade solar posteriormente; governa radiação, luz, calor, plasma e manifestações solares. Sua Forma Pura é uma figura dourada, com fogo branco e estrela no peito. Leão, disco solar e coroa de raios são seus símbolos; dourado, âmbar e branco, suas cores. Relacionou-se com Nisara e Nerissa, com quem concebeu os gêmeos Liora e Marek.</p>"
+    },
+    {
+     "nome": "Nisara",
+     "epiteto": "Lua",
+     "ator": "Sonoya Mizuno",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Dama das Marés Prateadas, Rainha das Fases e Filha do Céu Vazio, foi concebida por Astraea e Othran. Elegante, romântica, observadora, orgulhosa e reservada, ama intensamente e não perdoa facilmente a traição. Governa ciclos lunares, luz, marés e fenômenos dependentes da Lua. Sua Forma Pura apresenta pele perolada e esferas das sete fases. Crescente, lobo branco e pérolas são seus símbolos; prata, azul-noturno e branco, suas cores. É meia-irmã de Silas e antiga amante de Samir.</p>"
+    },
+    {
+     "nome": "Nerissa",
+     "epiteto": "Noite",
+     "ator": "Jodie Turner-Smith",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Soberana do Manto Negro, Mãe do Repouso, emanou das lágrimas de Alma após a primeira morte. Maternal, sofisticada, discreta, sensual, paciente e protetora, oferece refúgio às criaturas noturnas e possui humor seco. Pode prolongar a noite, ocultar presenças e proteger territórios sob escuridão. Sua Forma Pura é um manto estrelado; coruja, véu negro e estrelas ocultas são símbolos, com índigo, preto e prata. Concebeu Liora e Marek com Samir.</p>"
+    },
+    {
+     "nome": "Soren",
+     "epiteto": "Desejo",
+     "ator": "Lucien Laviscount",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>O Senhor dos Anseios, Príncipe da Tentação e Insaciável, foi concebido por Eiravel e Neral. Sedutor, hedonista, espirituoso, vaidoso e emocional, pode amar, embora nem sempre reconheça a diferença entre desejo e obsessão. Percebe, intensifica ou suprime anseios e produz manifestações temporárias de aspirações; não cria amor genuíno por imposição. Sua Forma Pura reúne véus carmesins e fios dourados. Romã, serpente e taça são símbolos.</p>"
+    },
+    {
+     "nome": "Odessa",
+     "epiteto": "Medo",
+     "ator": "Mia Goth",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Senhora dos Horrores Inomináveis, Última Testemunha, emanou das últimas memórias de uma espécie sobrenatural exterminada. Observadora, cautelosa, introspectiva, inteligente, empática e desconfiada, compreende o medo como proteção e destruição. Sua Forma Pura é uma sombra de muitos olhos; olhos abertos, cervos negros e sinos partidos são símbolos.</p>"
+    },
+    {
+     "nome": "Lazren",
+     "epiteto": "Loucura",
+     "ator": "Evan Peters",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>O Príncipe das Mentes Partidas, Risonho e Herege da Razão, foi concebido por Naevia e Kasûr. Brilhante, excêntrico, teatral, provocador e imprevisível, foi objeto de experiências da própria progenitora e protegido por Naevia. Sua autoridade diz respeito a contradições sobrenaturais da percepção, não à estigmatização de condições psicológicas reais. Pode distorcer sentidos, interpretações e estruturas perceptivas. Sua Forma Pura manifesta máscaras falantes; máscaras rachadas, corvos brancos e espelhos distorcidos são símbolos. É meio-irmão de Silas.</p>"
+    },
+    {
+     "nome": "Zeraphine",
+     "epiteto": "Ódio",
+     "ator": "Naomi Scott",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Rainha do Ressentimento, Filha da Heresia, foi concebida por Vespera e Lemnur. Orgulhosa, elegante, determinada, perceptiva e intensa, pode ser leal e odiar precisamente porque ama. Percebe, amplia e suprime ódio, manifesta ressentimentos e fortalece-se através da hostilidade. Sua Forma Pura reúne espinhos negros e fissuras rubras; rosas negras, espinhos e coroas partidas são símbolos. Vespera a ama; Lemnur interessa-se por sua essência como objeto de estudo.</p>"
+    },
+    {
+     "nome": "Kadar",
+     "epiteto": "Vingança",
+     "ator": "Charlie Cox",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Lâmina dos Injustiçados, Cobrador e Último Juramento, era uma criatura sobrenatural mortal cuja família foi destruída por uma autoridade divina. Disciplinado, austero, obstinado, leal e compassivo, deseja retaliação sem condenar inocentes. Pode reconhecer vínculos entre ofensor e vítima, fortalecer a resposta e impor consequências relacionadas à ofensa. Sua Forma Pura é uma armadura de correntes e lâminas; adaga, correntes rompidas e mão ensanguentada são símbolos.</p>"
+    },
+    {
+     "nome": "Cressida",
+     "epiteto": "Mentira",
+     "ator": "Samara Weaving",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Senhora das Mil Verdades, Falsa Testemunha, foi concebida por Nakhar e Zêlath. Carismática, sedutora, sarcástica e socialmente brilhante, consegue amar, apesar de sua dificuldade em confiar. Governa falsificações informacionais, disfarces, ilusões, testemunhos e detecção de mentiras, sem reescrever automaticamente a realidade. Sua Forma Pura é formada por máscaras de porcelana; raposa branca, máscaras e espelhos são símbolos. Sua participação nas Sete Noites e no Casamento das Mil Máscaras é central.</p>"
+    },
+    {
+     "nome": "Bastian",
+     "epiteto": "Pactos",
+     "ator": "Mads Mikkelsen",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>O Notário da Eternidade, Senhor da Palavra Concedida e Credor, emanou de uma promessa rompida por Nakhar a Destino. Polido, refinado, meticuloso, paciente e rigoroso, faz cumprir acordos sem considerar automaticamente sua moralidade. Pode reconhecer vínculos, estabelecer pactos e executar consequências previamente previstas; não altera arbitrariamente seus termos. Sua Forma Pura é composta de correntes douradas e inscrições. Contratos, selos de cera e correntes são símbolos.</p>"
+    },
+    {
+     "nome": "Evangeline",
+     "epiteto": "Sacrifício",
+     "ator": "Zendaya",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Senhora das Oferendas Irrevogáveis germinou do coração de uma criatura que se ofereceu voluntariamente para salvar milhares de existências durante uma catástrofe entre mundos. Eiravel preservou o coração; Evangeline não é sua reencarnação. Solene, afetuosa, determinada e contemplativa, respeita a escolha voluntária e despreza sacrifícios impostos. Converte oferendas em energia, reconhece a autenticidade do sacrifício e fortalece ritos por trocas proporcionais. Sua Forma Pura manifesta um coração dourado com círculos rituais. Altar, cálice e coração são símbolos. Participou da ascensão de Adriel.</p>"
+    },
+    {
+     "nome": "Ophelia",
+     "epiteto": "Guerra",
+     "ator": "Tati Gabrielle",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Marechal dos Mil Estandartes, Invicta, foi concebida por Aurelian e Maëra. Corajosa, disciplinada, honrada, competitiva, apaixonada e leal, rejeita a concepção de conquista do avô Akalûth e demonstra ternura por aqueles que protege. Governa conflitos, armas, estratégias e fortalecimento coletivo em batalha. Sua Forma Pura é uma armadura colossal de bronze, luz rubra e estandartes. Espadas cruzadas, águia e bandeiras são símbolos. Sua intervenção no Reino que Nunca Conheceu a Guerra divide opiniões em Thessara.</p>"
+    },
+    {
+     "nome": "Hadrian",
+     "epiteto": "Paz",
+     "ator": "Dan Stevens",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>O Pacificador, Senhor da Concórdia e Mão Silenciosa, foi constituído por Aurelian, sem parentesco biológico. Polido, diplomático, carismático, paciente e controlador, pode cometer atrocidades para impedir conflitos. Neutraliza hostilidades, estabelece tréguas sobrenaturais e restringe manifestações de violência. Sua Forma Pura apresenta muitas mãos luminosas que contêm armas; oliveira, pomba e espadas embainhadas são símbolos. As leis remanescentes de seu antigo reino constituem uma das particularidades de Thessara.</p>"
+    },
+    {
+     "nome": "Verena",
+     "epiteto": "Justiça",
+     "ator": "Viola Davis",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Magistrada dos Imortais, Portadora do Veredito e Segunda Juíza, é a primeira divindade Reconstituída conhecida. Nasceu de fragmentos da antiga Divindade da Justiça e possui identidade própria. Intelectual, eloquente, austera, perceptiva e implacável quando a culpa se estabelece, investiga responsabilidades e reconstrói parcialmente acontecimentos. Sua Forma Pura reúne olhos dourados, inscrições e espada flutuante; balança, espada branca e olhos abertos são símbolos.</p>"
+    },
+    {
+     "nome": "Malva",
+     "epiteto": "Corrupção",
+     "ator": "Ella Purnell",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Senhora da Carne Profanada, Filha da Contradição, é uma divindade de origem desconhecida. Fascinante, inteligente, sarcástica, provocadora e ambiciosa, questiona a ideia de pureza e frequentemente ignora as consequências de suas experiências. Pode modificar propriedades essenciais, contaminar magia, intensificar maldições e reverter corrupções que compreenda; sua autoridade não é inerentemente maligna. Sua Forma Pura alterna fissuras negras e estruturas orgânicas. Serpente albina, fruto deteriorado e cálice negro são símbolos.</p>"
+    }
+   ]
+  }
+ ]
+}

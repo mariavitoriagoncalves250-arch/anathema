@@ -1,0 +1,15 @@
+{
+ "titulo": "Famílias",
+ "rotulo": "Arquivo aristocrático",
+ "chamada": "",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p><em>Núcleos familiares, profissões e referências visuais</em></p>\n<p>As famílias possuem importância social, cultural ou sobrenatural. Cada uma reúne diferentes gerações, configurações afetivas, tradições profissionais e possibilidades de interpretação. A escolha da família não obriga o personagem a reproduzir a profissão ou a personalidade dos parentes. As referências visuais indicam os photo players escolhidos; idades aparentes não determinam necessariamente as idades reais.</p>\n"
+  },
+  {
+   "_block": "casas"
+  }
+ ]
+}

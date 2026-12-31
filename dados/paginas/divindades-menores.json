@@ -1,0 +1,39 @@
+{
+ "titulo": "Divindades Menores",
+ "rotulo": "Entidades",
+ "chamada": "",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "perfis",
+   "estilo": "men",
+   "indice": true,
+   "lista": [
+    {
+     "nome": "Liora",
+     "epiteto": "Aurora",
+     "ator": "Phoebe Dynevor",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Portadora do Primeiro Clarão, Filha da Madrugada, foi concebida por Samir e Nerissa, gêmea de Marek. Otimista, espontânea, romântica, inquieta, determinada e teimosa, acredita em recomeços e procura reconciliar seus pais. Governa a primeira luz, purificação limitada e renovação energética, podendo romper feitiços que terminam ao amanhecer. Sua Forma Pura é alada, de luz rosa e dourada. Andorinhas, portas abertas e raios rosados são símbolos.</p>"
+    },
+    {
+     "nome": "Marek",
+     "epiteto": "Crepúsculo",
+     "ator": "Nicholas Galitzine",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>O Príncipe das Últimas Horas, Filho do Horizonte e Senhor das Despedidas, é irmão gêmeo de Liora. Boêmio, sedutor, espirituoso, melancólico e irreverente, aceita encerramentos e teme depender emocionalmente dos outros. Governa a luz crepuscular, estados intermediários, ocultação de fenômenos e passagens liminares. Sua Forma Pura oscila entre luz vermelha e escuridão. Raposa, velas e sol poente são símbolos; vinho, violeta e cobre são suas cores.</p>"
+    },
+    {
+     "nome": "Silas",
+     "epiteto": "Pesadelos",
+     "ator": "Tom Blyth",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>O Príncipe do Sono Inquieto, Visitante da Meia-Noite e Filho do Abismo Adormecido, foi concebido por Naevia e Othran. Reservado, melancólico, observador, sarcástico e gentil, reconhece nos pesadelos uma maneira de revelar verdades escondidas. Pode criar, modificar e interromper pesadelos, manifestar criaturas oníricas e aprisionar temporariamente consciências. Sua Forma Pura é uma sombra silenciosa de mariposas negras; portas e máscaras de olhos costurados são símbolos. É meio-irmão de Lazren e Nisara.</p>"
+    }
+   ]
+  }
+ ]
+}

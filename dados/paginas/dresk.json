@@ -1,0 +1,12 @@
+{
+ "titulo": "Dresk",
+ "rotulo": "Domínios Exteriores",
+ "chamada": "O Domínio Irrestrito",
+ "banner": "/midia/b-dresk.svg",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>Gentílico: dreskiano. Dresk é a Raiz mais luxuosa e perigosa da existência. Seus hotéis, boates, teatros, restaurantes, cassinos, jardins, praias e estabelecimentos privados atraem mortais, criaturas sobrenaturais e divindades que desejam desfrutar prazeres sem as convenções de seus mundos de origem. Não possui governante, código jurídico universal ou autoridade coletiva das Potestades. Proprietários estabelecem regras particulares apenas onde conseguem sustentá-las. A liberdade de um visitante convive com a liberdade de outras existências de ameaçá-lo. Qualquer pessoa pode entrar ou sair livremente, inclusive os personagens jogáveis. As oito Potestades estão fisicamente exiladas: podem circular em Dresk e projetar-se astralmente em outros mundos, mas não atravessar corpóreamente suas fronteiras. A população é diversa e não é inerentemente maligna. O The Velvet é um de seus estabelecimentos mais conhecidos. O Banquete das Oito Cadeiras é uma tradição própria, não necessariamente ligada a ele.</p>\n"
+  }
+ ]
+}

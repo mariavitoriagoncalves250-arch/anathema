@@ -1,0 +1,82 @@
+{
+ "titulo": "Grandes Lendas",
+ "rotulo": "O Universo",
+ "chamada": "Tradições transmitidas entre as civilizações",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p><em>Tradições transmitidas entre as civilizações</em></p>\n<p>As lendas são narrativas culturais. Diferentes povos podem atribuir interpretações distintas aos mesmos acontecimentos; elas não são registros infalíveis. Os relatos seguintes correspondem a versões de circulação mitológica.</p>\n"
+  },
+  {
+   "_block": "expansiveis",
+   "itens": [
+    {
+     "numero": "01",
+     "titulo": "A Eternidade de um Único Instante",
+     "texto": "<p>Conta-se que Aevran preservou a última felicidade de seus pais, Destino e Realidade, no Relicário das Eras. O objeto tornou-se precioso demais para ser abandonado. Segundo a tradição, foi fragmentado e seus pedaços dispersaram-se entre os mundos. A história recorda que preservar um instante não significa restaurar integralmente o passado.</p>"
+    },
+    {
+     "numero": "02",
+     "titulo": "O Jardim da Primeira Sepultura",
+     "texto": "<p>Alma enterrou a primeira criatura morta sob uma árvore cujas raízes alcançaram o plano espiritual. Eiravel germinou de uma criação de Alma, e Neral e Serevan são associados aos desdobramentos da primeira morte. A lenda inspira o cuidado com os mortos, a memória e o respeito pelas despedidas.</p>"
+    },
+    {
+     "numero": "03",
+     "titulo": "O Sangue da Ordem",
+     "texto": "<p>Maëra emanou do sangue derramado por Ordem durante uma confrontação com Caos. A tradição conhece os Hemólitos Primordiais, materiais raros que conservam vestígios de manifestações primordiais e são objetos de estudo mitológico e mágico.</p>"
+    },
+    {
+     "numero": "04",
+     "titulo": "O Museu das Coisas que Já Não Existem",
+     "texto": "<p>Namûr é descrita como uma colecionadora de raridades, espécies, memórias e cidades. Algumas tradições a retratam como protetora de existências ameaçadas; outras a temem pela natureza possessiva de sua coleção.</p>"
+    },
+    {
+     "numero": "05",
+     "titulo": "As Sete Noites de um Amor Impossível",
+     "texto": "<p>Sete noites e sete rosas brancas simbolizam uma antiga história entre Alma e Zêlath. A lenda explora a diferença entre amor, desejo e fascinação, e a impossibilidade de exigir que outro ser corresponda ao afeto recebido.</p>"
+    },
+    {
+     "numero": "06",
+     "titulo": "O Banquete das Oito Cadeiras",
+     "texto": "<p>Nakhar organizou uma celebração para as oito Potestades antes do Grande Exílio. A tradição permanece viva em Dresk: oito cadeiras pertencem aos anfitriões, enquanto convidados circulam entre salões, jardins e espetáculos. Os convites não podem ser comprados; a presença é um privilégio perigoso. Os anfitriões conservam interesses independentes.</p>"
+    },
+    {
+     "numero": "07",
+     "titulo": "O Último Encontro dos Imortais",
+     "texto": "<p>A tradição descreve uma antiga reunião destinada a celebrar a imortalidade, recordada em cantos e narrativas sobre a percepção da eternidade pelas existências superiores.</p>"
+    },
+    {
+     "numero": "08",
+     "titulo": "A Noite em que o Sol Não Nasceu",
+     "texto": "<p>Samir, Nisara e Nerissa figuram numa história de promessas, ciúmes e um eclipse extraordinário. Lysenne, Liora e Marek também participam das versões transmitidas sobre aquela noite. O relato tornou-se símbolo da força das relações afetivas e dos ciclos celestiais.</p>"
+    },
+    {
+     "numero": "09",
+     "titulo": "O Reino que Nunca Conheceu a Guerra",
+     "texto": "<p>O reino de Hadrian, em Thessara, tornou-se célebre pela prosperidade e ausência de violência. A paz, contudo, dependia de restrições sobrenaturais que impediam seus habitantes de desobedecer. Ophelia interveio após um pedido de auxílio de um refugiado; Aurelian ficou dividido, e Akalûth e Verena participam do contexto histórico. A libertação produziu guerra e destruição. Encantamentos remanescentes continuam funcionando em algumas regiões de Thessara.</p>"
+    },
+    {
+     "numero": "10",
+     "titulo": "O Assassinato da Primeira Justiça",
+     "texto": "<p>A antiga Divindade da Justiça desapareceu em circunstâncias violentas. A tradição associa seu desaparecimento ao nascimento de Verena, uma nova identidade divina. A lenda recorda que mesmo a justiça pode ser objeto de interpretações divergentes.</p>"
+    },
+    {
+     "numero": "11",
+     "titulo": "O Homem que Roubou a Eternidade",
+     "texto": "<p>A tradição afirma que Adriel superou provas extraordinárias e conquistou a divindade. Sua história é um dos relatos de ascensão mais conhecidos entre as civilizações.</p>"
+    },
+    {
+     "numero": "12",
+     "titulo": "A Cidade que Adormeceu por Mil Anos",
+     "texto": "<p>Naevia ofereceu a uma civilização a possibilidade de encontrar repouso nos sonhos. A história passou a representar a fronteira entre a imaginação e a existência, bem como a estranha autonomia dos mundos oníricos.</p>"
+    },
+    {
+     "numero": "13",
+     "titulo": "O Casamento das Mil Máscaras",
+     "texto": "<p>Uma celebração em que máscaras ocultavam nomes, posições e naturezas permitiu a união de amantes pertencentes a famílias rivais. Cressida, Soren, Marek, Liora, Bastian e Nisara aparecem nas versões da tradição. As máscaras tornaram-se símbolos da liberdade de escolher vínculos para além das convenções sociais.</p>"
+    }
+   ]
+  }
+ ]
+}

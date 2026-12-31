@@ -1,0 +1,12 @@
+{
+ "titulo": "Tervan",
+ "rotulo": "As Raízes",
+ "chamada": "O Mundo das Cicatrizes",
+ "banner": "/midia/b-tervan.svg",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>Gentílico: tervanense. Guerras antigas entre existências superiores produziram ferimentos na própria estrutura da Raiz. Algumas cicatrizes apresentam alterações gravitacionais; outras manifestam magia espontânea ou permitem a passagem de criaturas desconhecidas. Ao redor delas surgiram centros de pesquisa, organizações de resgate, mercados de relíquias e cidades modernas. Os Matsuda são especialistas em incidentes sobrenaturais e possuem uma história de operações para diversas instituições.</p>\n"
+  }
+ ]
+}

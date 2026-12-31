@@ -1,0 +1,12 @@
+{
+ "titulo": "Istrava",
+ "rotulo": "As Raízes",
+ "chamada": "O Mundo das Manifestações",
+ "banner": "/midia/b-istrava.svg",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>Gentílico: istraviano. Em Istrava, determinadas condições permitem que a imaginação adquira existência própria. Uma pintura pode tornar-se passagem, uma escultura pode desenvolver consciência e uma composição musical pode produzir experiências compartilhadas. A Raiz abriga cidades, universidades, centros culturais, indústrias criativas e sociedades cuja produção artística não se limita à magia. Os Monteluce estão entre seus nomes mais importantes.</p>\n"
+  }
+ ]
+}

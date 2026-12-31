@@ -1,0 +1,12 @@
+{
+ "titulo": "O Primeiro Refúgio",
+ "rotulo": "Domínios Exteriores",
+ "chamada": "",
+ "banner": "/midia/b-refugio.svg",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>Primeira Raiz criada por Realidade e Ordem, conhecida através das tradições da Primeira Era. É descrita como um lugar que preserva estruturas anteriores à organização convencional dos mundos.</p>\n"
+  }
+ ]
+}

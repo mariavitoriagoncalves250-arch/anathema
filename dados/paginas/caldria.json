@@ -1,0 +1,12 @@
+{
+ "titulo": "Caldria",
+ "rotulo": "As Raízes",
+ "chamada": "O Mundo dos Colossos",
+ "banner": "/midia/b-caldria.svg",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>Gentílico: caldriano. As paisagens de Caldria incorporam estruturas de criaturas colossais ancestrais. Montanhas, cavernas e formações subterrâneas preservam materiais orgânicos e minerais extraordinários. A Raiz possui cidades, centros de pesquisa e atividades industriais relacionadas ao estudo dessas estruturas. Os Reinhardt são referência em exploração e paleobiologia essencial.</p>\n"
+  }
+ ]
+}

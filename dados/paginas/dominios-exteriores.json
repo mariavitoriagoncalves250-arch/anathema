@@ -1,0 +1,38 @@
+{
+ "titulo": "Domínios Exteriores",
+ "rotulo": "Atlas",
+ "chamada": "",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "links",
+   "estilo": "roots",
+   "itens": [
+    {
+     "nome": "Dresk",
+     "texto": "",
+     "destino": "dresk"
+    },
+    {
+     "nome": "Netherys",
+     "texto": "",
+     "destino": "netherys"
+    },
+    {
+     "nome": "Vhaldris",
+     "texto": "",
+     "destino": "vhaldris"
+    },
+    {
+     "nome": "O Primeiro Refúgio",
+     "texto": "",
+     "destino": "primeiro-refugio"
+    }
+   ]
+  },
+  {
+   "_block": "texto",
+   "html": "<h2>A Coleção de Namûr</h2>\n<hr>\n<p>Domínio particular descrito nas lendas como uma coleção de regiões, criaturas, cidades e manifestações raras. Sua natureza distingue-se das Raízes habitadas convencionalmente.</p>\n<h2>A Raiz das Cinzas</h2>\n<hr>\n<p>Mundo devastado cuja destruição originou Therys, Divindade da Entropia. Ruínas, fragmentos e materiais de propriedades incomuns sobreviveram à catástrofe. A tradição dos Marković está relacionada à preservação e ao estudo desses vestígios.</p>\n"
+  }
+ ]
+}

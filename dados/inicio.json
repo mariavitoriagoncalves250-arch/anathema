@@ -1,0 +1,111 @@
+{
+ "vitral": "/midia/nave.svg",
+ "titulo": "ANATHEMA",
+ "subtitulo": "THE DEATH OF ETERNITY",
+ "slogan": "Eternity has never seemed so fragile.",
+ "atalhos": [
+  {
+   "numero": "I",
+   "nome": "O Universo",
+   "destino": "cosmologia"
+  },
+  {
+   "numero": "II",
+   "nome": "Entidades",
+   "destino": "primordiais"
+  },
+  {
+   "numero": "III",
+   "nome": "Atlas",
+   "destino": "eden"
+  },
+  {
+   "numero": "IV",
+   "nome": "Famílias",
+   "destino": "familias"
+  },
+  {
+   "numero": "V",
+   "nome": "Sistemas",
+   "destino": "regras-gerais"
+  },
+  {
+   "numero": "VI",
+   "nome": "Personagens",
+   "destino": "players"
+  }
+ ],
+ "intro": {
+  "rotulo": "Antes de entrar",
+  "titulo": "A eternidade é frágil",
+  "texto": "<p>Em torno de Eden, a Matriz, estendem-se as Raízes da existência. Divindades, criaturas sobrenaturais e antigas linhagens convivem em civilizações onde a magia integra o cotidiano e o poder se concentra nas mãos de uma aristocracia privilegiada. Meridiana, capital da Sinarquia, é o centro de um universo tão opulento quanto desigual.</p>\n<p>ANATHEMA é um RPG narrativo de fantasia sombria, investigação, intriga política e ascensão divina, ambientado em uma mitologia original. Entre as naturezas que sustentam a existência e aqueles que aspiram a transcendê-las, a eternidade nunca pareceu tão frágil.</p>"
+ },
+ "hierarquia": {
+  "rotulo": "Hierarquia cosmológica",
+  "titulo": "Os degraus do que existe",
+  "itens": [
+   {
+    "numero": "VI",
+    "nome": "Primordiais",
+    "destino": "primordiais"
+   },
+   {
+    "numero": "VIII",
+    "nome": "Potestades",
+    "destino": "potestades"
+   },
+   {
+    "numero": "XV",
+    "nome": "Divindades Ancestrais",
+    "destino": "divindades-ancestrais"
+   },
+   {
+    "numero": "XV",
+    "nome": "Divindades Superiores",
+    "destino": "divindades-superiores"
+   },
+   {
+    "numero": "III",
+    "nome": "Divindades Menores",
+    "destino": "divindades-menores"
+   }
+  ]
+ },
+ "matriz": {
+  "imagem": "/midia/b-sinarquia.svg",
+  "rotulo": "A Matriz",
+  "titulo": "Eden",
+  "texto": "Em Meridiana, universidades, tribunais, mercados de relíquias e propriedades aristocráticas dividem a mesma cidade. A Sinarquia chama de estabilidade aquilo que sustenta com vigilância, censura e desigualdade.",
+  "botoes": [
+   {
+    "nome": "Meridiana",
+    "destino": "meridiana"
+   },
+   {
+    "nome": "A Sinarquia",
+    "destino": "sinarquia"
+   }
+  ]
+ },
+ "familias": {
+  "rotulo": "Treze casas",
+  "titulo": "As Grandes Famílias"
+ },
+ "portas": [
+  {
+   "titulo": "As Raízes",
+   "texto": "Os mundos em torno da Matriz",
+   "destino": "as-raizes"
+  },
+  {
+   "titulo": "Regras e sistemas",
+   "texto": "Turnos, dados e apadrinhamento",
+   "destino": "regras-gerais"
+  },
+  {
+   "titulo": "O registro",
+   "texto": "Os personagens dos jogadores",
+   "destino": "players"
+  }
+ ]
+}

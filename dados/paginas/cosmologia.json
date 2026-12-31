@@ -1,0 +1,48 @@
+{
+ "titulo": "Cosmologia",
+ "rotulo": "O Universo",
+ "chamada": "",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p><em>Antes do tempo, do espaço e dos nomes</em></p>\n<p>Não houve um primeiro dia. Antes do tempo, do espaço e de qualquer nome, existiam duas Presenças: A Origem, também chamada A Inexistência ou O Absoluto, e o Indiviso, a Totalidade. A primeira não corresponde simplesmente ao vazio físico, nem o segundo à matéria. São condições anteriores às categorias que suas criações viriam a conhecer. Sua consciência, forma e destino permanecem desconhecidos. O Estranhamento entre ambas precedeu a Ruptura, acontecimento do qual emergiram as seis existências fundamentais.</p>\n<p>Da Origem vieram Alma e Ordem. Do Indiviso nasceram Realidade e Fim. Da fusão das duas Presenças emergiram Caos e Destino, superiores aos demais em potência cosmológica, embora não seus governantes. Nenhum dos seis é um deus. Cada qual possui uma natureza absoluta, capaz de manifestar-se simultaneamente de maneiras diferentes, mas nenhuma é onisciente. Suas escolhas, paixões e conflitos constituem parte da história da própria existência.</p>\n<p>Os Primordiais precedem as Divindades; as Potestades ocupam uma condição intermediária, sem hierarquia rígida entre si. A essência define o que uma existência é, enquanto a autoridade divina define o fenômeno que ela exerce ou governa. Uma autoridade pode mudar de detentor; as criações fundamentais não desaparecem simplesmente porque uma divindade perde sua posição. Espécies, mortais e híbridos possuem suas próprias naturezas, não uma escala linear de valor moral.</p>\n<h2>A Primeira Era</h2>\n<hr>\n"
+  },
+  {
+   "_block": "links",
+   "estilo": "portals",
+   "itens": [
+    {
+     "nome": "As Duas Presenças",
+     "texto": "",
+     "destino": "duas-presencas"
+    },
+    {
+     "nome": "A Ruptura",
+     "texto": "",
+     "destino": "ruptura"
+    },
+    {
+     "nome": "A Criação",
+     "texto": "",
+     "destino": "criacao"
+    },
+    {
+     "nome": "Hierarquia",
+     "texto": "",
+     "destino": "hierarquia-cosmologica"
+    },
+    {
+     "nome": "Grandes Lendas",
+     "texto": "",
+     "destino": "grandes-lendas"
+    },
+    {
+     "nome": "Cronologia",
+     "texto": "",
+     "destino": "cronologia"
+    }
+   ]
+  }
+ ]
+}

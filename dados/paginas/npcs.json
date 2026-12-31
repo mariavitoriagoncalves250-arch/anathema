@@ -1,0 +1,30 @@
+{
+ "titulo": "NPCs",
+ "rotulo": "Personagens",
+ "chamada": "",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "filtro",
+   "rotulo": "Filtrar por nome"
+  },
+  {
+   "_block": "npcs_das_familias"
+  },
+  {
+   "_block": "perfis",
+   "estilo": "npc",
+   "indice": false,
+   "lista": [
+    {
+     "nome": "Adrien Locke",
+     "epiteto": "Diretor da Universidade de Meridiana · Independente",
+     "ator": "Sam Heughan",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Culto, elegante, carismático e intelectualmente curioso, Adrien é professor e diretor universitário. Mantém relações profissionais com pesquisadores e diferentes famílias, e dedica-se ao desenvolvimento acadêmico das novas gerações.</p>"
+    }
+   ]
+  }
+ ]
+}

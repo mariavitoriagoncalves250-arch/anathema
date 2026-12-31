@@ -1,0 +1,430 @@
+{
+ "familias": [
+  {
+   "slug": "valcourt",
+   "nome": "Valcourt",
+   "raiz": "Eden",
+   "simbolo": "",
+   "vagas": "2 filhos.",
+   "historia": "<p>Os Valcourt estão entre as famílias mais prestigiadas da Matriz. Sua residência em Meridiana recebe governantes, pesquisadores, artistas e Divindades; seu patrimônio reúne propriedades e coleções de interesse sobrenatural. Dorian e Camille têm dois filhos adultos.</p>",
+   "integrantes": [
+    {
+     "nome": "Dorian Valcourt",
+     "papel": "Grão-Soberano da Sinarquia",
+     "ator": "Jude Law",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Culto, carismático, refinado, persuasivo e exigente. Publicamente celebrado como representante da estabilidade edeniana e da continuidade da Sinarquia. Sua imagem de estadista convive com o caráter autoritário do regime. Como pai, valoriza a educação e a responsabilidade.</p>"
+    },
+    {
+     "nome": "Camille Valcourt",
+     "papel": "Diretora da Fundação Valcourt",
+     "ator": "Anne Hathaway",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Elegante, perceptiva, diplomática e protetora, dirige uma instituição que atende populações atingidas por catástrofes sobrenaturais. Possui carreira e influência próprias.</p>"
+    }
+   ]
+  },
+  {
+   "slug": "kessler",
+   "nome": "Kessler",
+   "raiz": "Orsena",
+   "simbolo": "",
+   "vagas": "1 filho.",
+   "historia": "<p>A linhagem preserva a tradição de interpretar vestígios históricos materializados. Mantém residência em Orsena e em Meridiana. Raphael e Naomi têm um filho único, criado em um ambiente de pesquisa, história e cultura.</p>",
+   "integrantes": [
+    {
+     "nome": "Raphael Kessler",
+     "papel": "Primeiro Conselheiro da Sinarquia",
+     "ator": "Brad Pitt",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Culto, diplomático, discreto e sentimental, é um colaborador de longa data do Grão-Soberano e uma figura respeitada pela capacidade de conduzir negociações delicadas.</p>"
+    },
+    {
+     "nome": "Naomi Kessler",
+     "papel": "Diretora do Instituto de Vestígios",
+     "ator": "Nicole Kidman",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Sofisticada, espirituosa, observadora e exigente, é especialista na interpretação de manifestações históricas. Valoriza a independência intelectual e sua família.</p>"
+    }
+   ]
+  },
+  {
+   "slug": "reinhardt",
+   "nome": "Reinhardt",
+   "raiz": "Caldria",
+   "simbolo": "",
+   "vagas": "2 filhos de Magnus e Helena.",
+   "historia": "<p>Exploradores e pesquisadores de organismos colossais, administram o Instituto de Paleobiologia Essencial. A residência familiar fica próxima a uma estrutura ancestral. Magnus e Helena são divorciados e mantêm uma relação amistosa de colaboração e coparentalidade.</p>",
+   "integrantes": [
+    {
+     "nome": "Magnus Reinhardt",
+     "papel": "Diretor de expedições",
+     "ator": "Jeffrey Dean Morgan",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Aventureiro, expansivo, carismático e imprudente. É afetuoso com os filhos, embora as longas expedições o mantenham frequentemente distante.</p>"
+    },
+    {
+     "nome": "Helena Reinhardt",
+     "papel": "Paleobióloga essencial",
+     "ator": "Lena Headey",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Brilhante, independente, metódica e protetora, dedica-se ao estudo dos tecidos de organismos ancestrais.</p>"
+    },
+    {
+     "nome": "Freya Reinhardt",
+     "papel": "Diretora do instituto; irmã de Magnus",
+     "ator": "a definir",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Reservada, sarcástica, pragmática e competente. É uma tia protetora e uma pesquisadora experiente.</p>"
+    }
+   ]
+  },
+  {
+   "slug": "fairchild",
+   "nome": "Fairchild",
+   "raiz": "Aldhéra",
+   "simbolo": "",
+   "vagas": "2 primos: um filho de Julian e Amara e um de Cassandra.",
+   "historia": "<p>O Instituto Fairchild de Medicina e Transfiguração recebe espécies de diferentes Raízes. Sua tradição envolve tratamentos essenciais, jardins, estufas e pesquisas sobre a diversidade sobrenatural. Julian e Amara são casados; Cassandra é irmã de Julian.</p>",
+   "integrantes": [
+    {
+     "nome": "Julian Fairchild",
+     "papel": "Médico e diretor do instituto",
+     "ator": "James McAvoy",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Paciente, gentil e intelectualmente brilhante, tornou-se conhecido por cuidar de criaturas com condições sobrenaturais complexas.</p>"
+    },
+    {
+     "nome": "Amara Fairchild",
+     "papel": "Feiticeira e pesquisadora",
+     "ator": "Simone Ashley",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Sofisticada, ambiciosa e meticulosa, dedica-se à compreensão da hereditariedade e das propriedades essenciais.</p>"
+    },
+    {
+     "nome": "Cassandra Fairchild",
+     "papel": "Médica de crianças sobrenaturais",
+     "ator": "Emily Blunt",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Afetuosa, prática e determinada, é dedicada à família e à proteção dos pacientes.</p>"
+    }
+   ]
+  },
+  {
+   "slug": "daubigny",
+   "nome": "D’Aubigny",
+   "raiz": "Thessara",
+   "simbolo": "",
+   "vagas": "2 primos adultos.",
+   "historia": "<p>Uma família multigeracional ligada à investigação de maldições, à restauração de artefatos e ao estudo de encantamentos permanentes. Sua residência gótica reúne objetos antigos e tradições familiares. Os vínculos de adoção têm a mesma importância dos biológicos.</p>",
+   "integrantes": [
+    {
+     "nome": "Margot D’Aubigny",
+     "papel": "Matriarca; especialista em maldições",
+     "ator": "Helena Bonham Carter",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Excêntrica, extravagante e mordaz, trata fenômenos sobrenaturais com naturalidade e protege os netos.</p>"
+    },
+    {
+     "nome": "Lucien D’Aubigny",
+     "papel": "Restaurador de artefatos",
+     "ator": "Louis Garrel",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Reservado, culto, delicado e melancólico. Criou seu filho com o apoio da mãe e da irmã após perder o cônjuge.</p>"
+    },
+    {
+     "nome": "Delphine D’Aubigny",
+     "papel": "Investigadora de propriedades e encantamentos",
+     "ator": "Léa Seydoux",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Corajosa, expansiva e sarcástica, é filha adotiva de Margot e também constituiu família por adoção.</p>"
+    }
+   ]
+  },
+  {
+   "slug": "farouk",
+   "nome": "Farouk",
+   "raiz": "Meren",
+   "simbolo": "",
+   "vagas": "2 dos quatro filhos; Malik e Nicolás são NPCs.",
+   "historia": "<p>Cartógrafos, exploradores e especialistas em resgate entre as Raízes, mantêm observatórios, estações de travessia e acervos cartográficos. Idris e Mateo são casados e têm quatro filhos. Os pais encontram-se em uma expedição profissional, e os irmãos assumem as responsabilidades habituais da família durante a ausência.</p>",
+   "integrantes": [
+    {
+     "nome": "Idris Farouk",
+     "papel": "Cartógrafo das Raízes",
+     "ator": "Joseph Zada",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Culto, meticuloso, cauteloso e aventureiro, dedica-se à localização de trajetórias entre mundos.</p>"
+    },
+    {
+     "nome": "Mateo Cortés",
+     "papel": "Arqueólogo e especialista em resgates",
+     "ator": "Diego Luna",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Expansivo, bem-humorado, espontâneo e impulsivo, equilibra a cautela do marido.</p>"
+    },
+    {
+     "nome": "Malik Farouk",
+     "papel": "Primogênito; administrador interino",
+     "ator": "Julio Peña",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Organizado, responsável e protetor, preocupa-se com a administração familiar e o bem-estar dos irmãos.</p>"
+    },
+    {
+     "nome": "Nicolás Farouk",
+     "papel": "Explorador independente",
+     "ator": "Arón Piper",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Irreverente, sedutor, aventureiro e curioso, tem uma relação cúmplice com os irmãos.</p>"
+    }
+   ]
+  },
+  {
+   "slug": "matsuda",
+   "nome": "Matsuda",
+   "raiz": "Tervan",
+   "simbolo": "",
+   "vagas": "2 vagas; parentescos a definir.",
+   "historia": "<p>A família atua em resgates, investigação e contenção de incidentes sobrenaturais. Sua organização trabalha com criaturas de outras Raízes, artefatos perigosos e regiões de instabilidade. A composição atual tem dois NPCs.</p>",
+   "integrantes": [
+    {
+     "nome": "Akira Matsuda",
+     "papel": "Patriarca, avô e fundador da organização",
+     "ator": "Simu Liu",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Disciplinado, experiente e espirituoso, é respeitado por sua atuação em incidentes sobrenaturais.</p>"
+    },
+    {
+     "nome": "Kenji Matsuda",
+     "papel": "Herdeiro; especialista em criaturas",
+     "ator": "Mackenyu",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Excêntrico, corajoso e curioso, prefere estudar criaturas antes de classificá-las como ameaças.</p>"
+    }
+   ]
+  },
+  {
+   "slug": "monteluce",
+   "nome": "Monteluce",
+   "raiz": "Istrava",
+   "simbolo": "",
+   "vagas": "2 filhos do antigo casal.",
+   "historia": "<p>Artistas e criadores vinculados a galerias, teatros e estúdios de manifestações sobrenaturais. Sua residência combina pinturas, instrumentos, fotografias e ambientes de propriedades mágicas. Opaline e Étienne são divorciados e preservam uma relação afetuosa.</p>",
+   "integrantes": [
+    {
+     "nome": "Opaline Monteluce",
+     "papel": "Matriarca; artista e proprietária de galerias",
+     "ator": "Angela Bassett",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Magnética, extravagante, sofisticada e afetuosa, incentiva a liberdade individual dos filhos.</p>"
+    },
+    {
+     "nome": "Étienne Monteluce",
+     "papel": "Compositor e feiticeiro",
+     "ator": "Giancarlo Esposito",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Sensível, sedutor e contemplativo, produz experiências compartilhadas por meio de suas composições.</p>"
+    },
+    {
+     "nome": "Adèle Monteluce",
+     "papel": "Atriz e diretora artística; primogênita",
+     "ator": "Zoë Kravitz",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Carismática, provocadora e cúmplice dos irmãos, frequenta ambientes artísticos e festividades de diferentes mundos.</p>"
+    }
+   ]
+  },
+  {
+   "slug": "devereux",
+   "nome": "Devereux",
+   "raiz": "Dresk",
+   "simbolo": "",
+   "vagas": "2 jovens adultos, filhos de Damon e Dante.",
+   "historia": "<p>Os Devereux administram o The Velvet, estabelecimento de entretenimento que reúne boate, hotel, bares, espetáculos e bordel exclusivo para adultos. A família valoriza liberdade, prazer voluntário, influência social e a autonomia de seus integrantes.</p>",
+   "integrantes": [
+    {
+     "nome": "Damon Devereux",
+     "papel": "Proprietário do The Velvet",
+     "ator": "Theo James",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Sedutor, irreverente, vaidoso e carismático, combina sofisticação com humor provocador. É liberal e protetor com os filhos.</p>"
+    },
+    {
+     "nome": "Dante Devereux",
+     "papel": "Administrador; irmão de Damon",
+     "ator": "Alfonso Herrera",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Reservado, sarcástico, calculista e leal, administra as atividades do estabelecimento e protege seu filho adotivo.</p>"
+    },
+    {
+     "nome": "Delilah Devereux",
+     "papel": "Diretora artística; filha de Damon",
+     "ator": "Sydney Sweeney",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Provocadora, inteligente, sociável e cúmplice, conhece a vida noturna de Dresk e suas personalidades.</p>"
+    }
+   ]
+  },
+  {
+   "slug": "morrow",
+   "nome": "Morrow",
+   "raiz": "Netherys",
+   "simbolo": "",
+   "vagas": "2 filhos de Lenore e Thomas.",
+   "historia": "<p>Família de tradição espiritual, ligada à convivência entre vivos e mortos e à orientação de consciências desencarnadas. Lenore e Thomas constituíram uma família afetuosa; Thomas permanece na Necrópole Viva após sua morte física, mantendo contato com esposa e filhos.</p>",
+   "integrantes": [
+    {
+     "nome": "Lenore Morrow",
+     "papel": "Supervisora de travessias espirituais",
+     "ator": "Amy Adams",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Elegante, compassiva, afetuosa e dotada de humor sutil, acolhe existências que enfrentam perdas.</p>"
+    },
+    {
+     "nome": "Thomas Morrow",
+     "papel": "Antigo médico; habitante da Necrópole Viva",
+     "ator": "Hugh Jackman",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Gentil, paciente e bem-humorado, mantém vínculos familiares através da convivência espiritual.</p>"
+    },
+    {
+     "nome": "Sebastian Morrow",
+     "papel": "Pesquisador espiritual; filho mais velho",
+     "ator": "Thomas Doherty",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Jovem, espirituoso, inteligente e querido pelos irmãos, dedica-se ao estudo de manifestações espirituais.</p>"
+    }
+   ]
+  },
+  {
+   "slug": "everhart",
+   "nome": "Everhart",
+   "raiz": "Eden",
+   "simbolo": "",
+   "vagas": "2 jovens adultos criados por Miriam.",
+   "historia": "<p>Os Everhart preservam patrimônio arquitetônico, objetos antigos e manifestações de interesse cosmológico. Suas propriedades apresentam geometrias incomuns, e a família mantém uma tradição de pesquisa e conservação.</p>",
+   "integrantes": [
+    {
+     "nome": "Aurelia Everhart",
+     "papel": "Matriarca; curadora de patrimônio",
+     "ator": "Tilda Swinton",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Refinada, intelectualmente curiosa e jovial, dedica-se à preservação de estruturas e objetos antigos.</p>"
+    },
+    {
+     "nome": "Edmund Everhart",
+     "papel": "Pesquisador de estruturas e geometrias",
+     "ator": "Tom Hardy",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Reservado, excêntrico e contemplativo, interessa-se por problemas arquitetônicos e fenômenos incomuns.</p>"
+    },
+    {
+     "nome": "Miriam Everhart",
+     "papel": "Guardiã e tutora",
+     "ator": "Carla Gugino",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Disciplinada, elegante e protetora, assumiu a criação de dois jovens integrantes da família.</p>"
+    }
+   ]
+  },
+  {
+   "slug": "okafor",
+   "nome": "Okafor",
+   "raiz": "Eden",
+   "simbolo": "",
+   "vagas": "2 primos adultos.",
+   "historia": "<p>A família possui uma tradição de acolhimento e preservação de criaturas raras e populações deslocadas. Sua história pública remonta a povos que encontraram refúgio em Meren antes de estabelecer-se em Eden. A família valoriza os vínculos adotivos e afetivos.</p>",
+   "integrantes": [
+    {
+     "nome": "Nkiru Okafor",
+     "papel": "Matriarca; diretora da instituição de preservação",
+     "ator": "a definir",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Acolhedora, expansiva, determinada e protetora, considera a família um vínculo estabelecido pelo afeto.</p>"
+    },
+    {
+     "nome": "Ade Okafor",
+     "papel": "Pesquisador de espécies",
+     "ator": "Paapa Essiedu",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Paciente, gentil e inteligente, dedica-se à diversidade sobrenatural e à investigação de parentescos entre espécies.</p>"
+    },
+    {
+     "nome": "Imani Okafor",
+     "papel": "Exploradora e resgatista; filha adotiva de Nkiru",
+     "ator": "Sophie Wilde",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Aventureira, bem-humorada e corajosa, participa de expedições de resgate e acolhimento.</p>"
+    }
+   ]
+  },
+  {
+   "slug": "markovic",
+   "nome": "Marković",
+   "raiz": "Raiz das Cinzas / Eden",
+   "simbolo": "",
+   "vagas": "2 primos adultos.",
+   "historia": "<p>Descendentes de sobreviventes de uma catástrofe entre mundos, são reconhecidos por recuperar ruínas, conservar relíquias e estudar manifestações entrópicas. Mantêm propriedades e atividades em Eden.</p>",
+   "integrantes": [
+    {
+     "nome": "Viktor Marković",
+     "papel": "Patriarca; explorador de ruínas",
+     "ator": "Ralph Fiennes",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Austero, culto e reservado, possui humor seco e grande experiência na conservação de territórios antigos.</p>"
+    },
+    {
+     "nome": "Yelena Marković",
+     "papel": "Especialista em conservação essencial",
+     "ator": "Amanda Seyfried",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Sofisticada, pragmática e meticulosa, é uma mãe dedicada e pesquisadora respeitada.</p>"
+    },
+    {
+     "nome": "Irina Marković",
+     "papel": "Feiticeira; especialista em relíquias",
+     "ator": "Sarah Gadon",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>Extravagante, irreverente e curiosa, interessa-se por arte, antiguidades e fenômenos extraordinários.</p>"
+    }
+   ]
+  }
+ ]
+}

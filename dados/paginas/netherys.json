@@ -1,0 +1,12 @@
+{
+ "titulo": "Netherys",
+ "rotulo": "Domínios Exteriores",
+ "chamada": "O Labirinto Eterno",
+ "banner": "/midia/b-netherys.svg",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>Gentílico: netheryano. Netherys desenvolveu-se a partir do primeiro plano espiritual criado por Alma e Realidade. Neral acompanha a morte e Serevan orienta a existência desencarnada. A Raiz não possui mapa permanente: seus corredores conectam cidades, florestas, rios, bibliotecas, templos e territórios maiores que muitos mundos. Há sociedades de mortos, criaturas nativas e existências vivas ou híbridas capazes de atravessar suas passagens. Nem todos os habitantes já experimentaram a morte. O Limiar recebe, identifica e orienta os recém-desencarnados. A Necrópole Viva é habitada por espíritos que escolhem permanecer. O Mnemosyne preserva identidades, registros e trajetórias, e pode possuir mecanismos próprios de reconhecimento. Os Corredores Extraviados abrigam almas perdidas, fragmentadas e criaturas que abandonaram caminhos convencionais. O Ossuário das Essências contém consciências submetidas a condições perigosas ou excepcionais, não uma punição automática por maldade.</p>\n"
+  }
+ ]
+}

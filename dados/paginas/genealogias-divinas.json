@@ -1,0 +1,221 @@
+{
+ "titulo": "Genealogias Divinas",
+ "rotulo": "Entidades",
+ "chamada": "Origens, descendências e vínculos conhecidos",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>Descendência biológica, criação deliberada, germinação e emanação são relações distintas. A genealogia não determina automaticamente a autoridade, a natureza moral ou os poderes dos descendentes.</p>\n<p>Exemplos adicionais: Bastian emanou da promessa rompida de Nakhar a Destino; Odessa emanou das últimas memórias de uma espécie exterminada; Therys emanou das cinzas de um mundo destruído; Lysenne emanou de um eclipse extraordinário; Naevia emanou de um pesadelo coletivo; Adriel e Kadar ascenderam de naturezas mortais; Evangeline germinou de um coração preservado por Eiravel; Verena reconstituiu-se a partir de fragmentos da antiga Justiça.</p>\n"
+  },
+  {
+   "_block": "genealogia",
+   "vinculos": [
+    {
+     "pais": [
+      "Destino",
+      "Realidade"
+     ],
+     "tipo": "concebida",
+     "filhos": [
+      "Aevran"
+     ]
+    },
+    {
+     "pais": [
+      "Realidade",
+      "Ordem"
+     ],
+     "tipo": "concebida",
+     "filhos": [
+      "Ilyr"
+     ]
+    },
+    {
+     "pais": [
+      "Ordem",
+      "Caos"
+     ],
+     "tipo": "concebida",
+     "filhos": [
+      "Vespera"
+     ]
+    },
+    {
+     "pais": [
+      "Sangue de Ordem"
+     ],
+     "tipo": "emanada",
+     "filhos": [
+      "Maëra"
+     ]
+    },
+    {
+     "pais": [
+      "Estrela de Realidade"
+     ],
+     "tipo": "germinada",
+     "filhos": [
+      "Astraea"
+     ]
+    },
+    {
+     "pais": [
+      "Árvore de Alma"
+     ],
+     "tipo": "germinada",
+     "filhos": [
+      "Eiravel"
+     ]
+    },
+    {
+     "pais": [
+      "Primeira morte"
+     ],
+     "tipo": "emanada",
+     "filhos": [
+      "Neral"
+     ]
+    },
+    {
+     "pais": [
+      "Alma"
+     ],
+     "tipo": "constituida",
+     "filhos": [
+      "Serevan"
+     ]
+    },
+    {
+     "pais": [
+      "Lemnur",
+      "Kasûr"
+     ],
+     "tipo": "constituida",
+     "filhos": [
+      "Nymeris"
+     ]
+    },
+    {
+     "pais": [
+      "Akalûth",
+      "Eklath"
+     ],
+     "tipo": "concebida",
+     "filhos": [
+      "Aurelian"
+     ]
+    },
+    {
+     "pais": [
+      "Aevran",
+      "Maëra"
+     ],
+     "tipo": "concebida",
+     "filhos": [
+      "Samir"
+     ]
+    },
+    {
+     "pais": [
+      "Astraea",
+      "Othran"
+     ],
+     "tipo": "concebida",
+     "filhos": [
+      "Nisara"
+     ]
+    },
+    {
+     "pais": [
+      "Lágrimas de Alma"
+     ],
+     "tipo": "emanada",
+     "filhos": [
+      "Nerissa"
+     ]
+    },
+    {
+     "pais": [
+      "Samir",
+      "Nerissa"
+     ],
+     "tipo": "concebida",
+     "filhos": [
+      "Liora",
+      "Marek"
+     ]
+    },
+    {
+     "pais": [
+      "Eiravel",
+      "Neral"
+     ],
+     "tipo": "concebida",
+     "filhos": [
+      "Soren"
+     ]
+    },
+    {
+     "pais": [
+      "Naevia",
+      "Kasûr"
+     ],
+     "tipo": "concebida",
+     "filhos": [
+      "Lazren"
+     ]
+    },
+    {
+     "pais": [
+      "Vespera",
+      "Lemnur"
+     ],
+     "tipo": "concebida",
+     "filhos": [
+      "Zeraphine"
+     ]
+    },
+    {
+     "pais": [
+      "Nakhar",
+      "Zêlath"
+     ],
+     "tipo": "concebida",
+     "filhos": [
+      "Cressida"
+     ]
+    },
+    {
+     "pais": [
+      "Aurelian",
+      "Maëra"
+     ],
+     "tipo": "concebida",
+     "filhos": [
+      "Ophelia"
+     ]
+    },
+    {
+     "pais": [
+      "Aurelian"
+     ],
+     "tipo": "constituida",
+     "filhos": [
+      "Hadrian"
+     ]
+    },
+    {
+     "pais": [
+      "Naevia",
+      "Othran"
+     ],
+     "tipo": "concebida",
+     "filhos": [
+      "Silas"
+     ]
+    }
+   ]
+  }
+ ]
+}

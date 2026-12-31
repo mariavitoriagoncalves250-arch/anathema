@@ -1,0 +1,31 @@
+{
+ "titulo": "Players",
+ "rotulo": "Personagens",
+ "chamada": "",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>Diretório dos personagens jogadores.</p>\n"
+  },
+  {
+   "_block": "filtro",
+   "rotulo": "Filtrar por nome"
+  },
+  {
+   "_block": "perfis",
+   "estilo": "npc",
+   "indice": false,
+   "lista": [
+    {
+     "nome": "Nome do personagem",
+     "epiteto": "",
+     "ator": "",
+     "legenda": "Retrato ou GIF",
+     "retrato": "",
+     "texto": "<div class=\"an-scroll\"><table class=\"an-table\"><tr><th>Photo player</th><td>A preencher</td></tr><tr><th>Família</th><td>A preencher</td></tr><tr><th>Linhagem</th><td>A preencher</td></tr><tr><th>Natureza sobrenatural</th><td>A preencher</td></tr><tr><th>Ocupação</th><td>A preencher</td></tr><tr><th>Personalidade</th><td>A preencher</td></tr><tr><th>História</th><td>A preencher</td></tr><tr><th>Ficha</th><td>A preencher</td></tr></table></div>"
+    }
+   ]
+  }
+ ]
+}

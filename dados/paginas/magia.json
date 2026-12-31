@@ -1,0 +1,12 @@
+{
+ "titulo": "Magia",
+ "rotulo": "Sistemas",
+ "chamada": "",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p>A magia nasceu da oposição entre Ordem e Caos.</p>\n<p>Espécie, linhagem, condição adquirida, híbrido e praticante de magia são conceitos diferentes.</p>\n<p>Fontes de poder podem incluir hereditariedade, natureza essencial, estudo, pactos, rituais e artefatos.</p>\n<p>O uso de magia de outro ramo por meio de pergaminhos tem como consequência necrose localizada; possuir dois ramos naturalmente implica uma marca ou alteração física ou mental.</p>\n<p>A organização de referência distingue espécie, subespécie, linhagem, híbrido, condição adquirida, praticante de magia, entidade singular e criatura.</p>\n<p>Um praticante de magia não constitui necessariamente uma espécie.</p>\n<p>A magia é uma manifestação que nasceu da oposição entre Ordem e Caos.</p>\n<p>Fontes de poder poderão incluir a natureza de uma espécie, a herança familiar, aprendizado, rituais e artefatos.</p>\n"
+  }
+ ]
+}
