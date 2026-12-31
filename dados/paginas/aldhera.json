@@ -1,12 +1,12 @@
 {
- "titulo": "Aldhéra",
- "rotulo": "As Raízes",
- "chamada": "O Mundo das Múltiplas Naturezas",
- "banner": "/midia/b-aldhera.svg",
- "blocos": [
-  {
-   "_block": "texto",
-   "html": "<p>Gentílico: aldheriano. Aldhéra recebeu populações e espécies resgatadas de mundos ameaçados, e desenvolveu uma diversidade de ecossistemas que interagem diretamente com a essência. Organismos estabelecem simbioses, criaturas manifestam diferentes capacidades ao longo da vida e condições biológicas podem transformar-se por circunstâncias sobrenaturais. Suas metrópoles, hospitais, regiões agrícolas, reservas naturais e laboratórios tornaram-se referências em medicina e hereditariedade. Os Fairchild ocupam posição de destaque nesse campo. As intervenções de Nymeris e Eiravel contrastam com a influência histórica de Lemnur e Kasûr.</p>\n"
-  }
- ]
+  "titulo": "Aldhéra",
+  "rotulo": "As Raízes",
+  "chamada": "O Mundo das Múltiplas Naturezas",
+  "banner": "/midia/b-aldhera.svg",
+  "blocos": [
+    {
+      "html": "<p>Gentílico: aldheriano. </p><p>Aldhéra recebeu populações e espécies resgatadas de mundos ameaçados, e desenvolveu uma diversidade de ecossistemas que interagem diretamente com a essência. Organismos estabelecem simbioses, criaturas manifestam diferentes capacidades ao longo da vida e condições biológicas podem transformar-se por circunstâncias sobrenaturais. Suas metrópoles, hospitais, regiões agrícolas, reservas naturais e laboratórios tornaram-se referências em medicina e hereditariedade.</p>",
+      "_block": "texto"
+    }
+  ]
 }
