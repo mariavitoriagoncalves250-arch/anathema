@@ -153,6 +153,9 @@ content:
   - name: chamada
     label: Frase de abertura
     type: string
+  - name: banner_link
+    label: Link do GIF horizontal (topo da página)
+    type: string
   - name: banner
     label: Banner
     type: image
@@ -449,6 +452,51 @@ content:
       - name: nota
         label: Deixe em branco
         type: string
+    - name: zona
+      label: Zona (local jogável ou sociedade)
+      fields:
+      - name: titulo
+        label: Nome
+        type: string
+      - name: subtitulo
+        label: Subtítulo
+        type: string
+      - name: lema
+        label: Frase em itálico
+        type: string
+      - name: link
+        label: Link do GIF horizontal
+        type: string
+      - name: imagem
+        label: Ou envie o arquivo
+        type: image
+      - name: texto
+        label: Descrição
+        type: rich-text
+        options:
+          format: html
+      - name: locais
+        label: Pontos importantes (GIF lateral)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.nome}'
+        fields:
+        - name: nome
+          label: Nome
+          type: string
+        - name: link
+          label: Link do GIF lateral
+          type: string
+        - name: imagem
+          label: Ou envie o arquivo
+          type: image
+        - name: texto
+          label: Descrição
+          type: rich-text
+          options:
+            format: html
 - name: familias
   label: Famílias
   type: file
@@ -467,6 +515,9 @@ content:
       type: string
     - name: raiz
       label: Raiz
+      type: string
+    - name: banner_link
+      label: Link do GIF horizontal (topo da página)
       type: string
     - name: simbolo
       label: Símbolo próprio (opcional)
