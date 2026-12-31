@@ -202,8 +202,11 @@ content:
         - name: legenda
           label: Legenda do retrato (opcional)
           type: string
+        - name: link
+          label: Link do GIF ou imagem (cole o endereço)
+          type: string
         - name: retrato
-          label: Retrato ou GIF
+          label: Ou envie o arquivo
           type: image
         - name: texto
           label: Texto
@@ -492,8 +495,11 @@ content:
       - name: legenda
         label: Legenda do retrato (opcional)
         type: string
+      - name: link
+        label: Link do GIF ou imagem (cole o endereço)
+        type: string
       - name: retrato
-        label: Retrato ou GIF
+        label: Ou envie o arquivo
         type: image
       - name: texto
         label: Texto
