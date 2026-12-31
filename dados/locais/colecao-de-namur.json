@@ -1,0 +1,58 @@
+{
+ "nome": "A Coleção de Namûr",
+ "subtitulo": "",
+ "lema": "The Museum of Lost Wonders.",
+ "link": "",
+ "imagem": "/midia/b-colecao-de-namur.svg",
+ "intro": "<p>A Coleção reúne criaturas, objetos, paisagens e manifestações cuja raridade despertou o interesse de Namûr. Embora frequentemente descrita como um museu, sua extensão ultrapassa as convenções de uma instituição dedicada à preservação, abrigando verdadeiros ambientes sobrenaturais. Qualquer visita depende da vontade de sua proprietária.</p>",
+ "distritos": [
+  {
+   "nome": "",
+   "texto": "",
+   "locais": [
+    {
+     "nome": "A Galeria das Espécies Perdidas",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um conjunto de galerias e ambientes preparados para preservar criaturas consideradas raras ou extintas nas demais Raízes. Algumas podem ser observadas através de estruturas protegidas, enquanto outras habitam espaços que reproduzem seus ecossistemas naturais. O acesso às espécies depende das condições estabelecidas pelos responsáveis pela Coleção.</p>"
+    },
+    {
+     "nome": "O Salão das Últimas Testemunhas",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma galeria dedicada a artefatos, vestimentas, ferramentas e manifestações culturais provenientes de civilizações desaparecidas. Determinadas peças representam os últimos exemplares conhecidos de suas respectivas tradições. Visitantes autorizados podem contemplar coleções selecionadas, embora a remoção de qualquer objeto dependa da vontade de Namûr.</p>"
+    },
+    {
+     "nome": "O Jardim dos Ecossistemas Impossíveis",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um complexo formado por ambientes que preservam condições naturais incompatíveis entre si. Florestas, regiões glaciais, pequenos oceanos e formações rochosas podem encontrar-se separados por estruturas transparentes ou fronteiras sobrenaturais. Cada ambiente reproduz características específicas necessárias à preservação das espécies que o habitam.</p>"
+    },
+    {
+     "nome": "A Galeria dos Mundos em Miniatura",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma coleção de esferas, relicários e estruturas envidraçadas que apresentam paisagens de extraordinária complexidade. Algumas reproduzem cidades, montanhas ou territórios de origem desconhecida com detalhes que desafiam os conhecimentos convencionais sobre representação. Sua contemplação constitui uma das experiências mais singulares oferecidas aos convidados da Potestade.</p>"
+    },
+    {
+     "nome": "O Conservatório das Memórias",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma área destinada à preservação de experiências, sensações e manifestações relacionadas às lembranças. Seus objetos podem reproduzir aromas, sons e imagens associados a acontecimentos distantes. A consulta depende da autorização de Namûr e não garante acesso irrestrito às experiências de outras criaturas.</p>"
+    },
+    {
+     "nome": "O Salão Particular da Colecionadora",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma residência cerimonial na qual Namûr recebe convidados selecionados, estudiosos, comerciantes e personalidades que despertam seu interesse. Parte da decoração é composta por peças provenientes de sua própria Coleção. A natureza da audiência depende exclusivamente das intenções da anfitriã e das circunstâncias do convite.</p>"
+    }
+   ]
+  }
+ ]
+}

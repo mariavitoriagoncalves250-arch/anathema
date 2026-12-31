@@ -1,0 +1,58 @@
+{
+ "nome": "Tenebris",
+ "subtitulo": "O Reino da Noite Eterna",
+ "lema": "Where dawn has never come.",
+ "link": "",
+ "imagem": "/midia/b-tenebris.svg",
+ "intro": "<p>Sob um firmamento permanentemente noturno, Tenebris desenvolveu uma civilização de metrópoles góticas, universidades antigas e linhagens cuja influência atravessa séculos. A ausência do amanhecer moldou sua arquitetura, seus hábitos e a diversidade das criaturas que habitam seus territórios.</p>",
+ "distritos": [
+  {
+   "nome": "",
+   "texto": "",
+   "locais": [
+    {
+     "nome": "Vespera Nocturna — A Cidade das Mil Luas",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma das principais metrópoles de Tenebris, construída ao redor de canais que refletem permanentemente o firmamento. Seus bairros mais antigos são ocupados por mansões, catedrais e estabelecimentos tradicionais, enquanto os distritos modernos abrigam universidades, edifícios comerciais e uma vida noturna particularmente movimentada.</p>"
+    },
+    {
+     "nome": "O Instituto de Estudos da Longevidade",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma instituição acadêmica especializada na compreensão das espécies longevas, nas transformações corporais e nas propriedades da essência. Recebe pesquisadores de diferentes Raízes, promove conferências públicas e mantém programas de investigação relacionados ao envelhecimento sobrenatural. Suas coleções científicas e bibliotecas especializadas podem ser consultadas mediante credenciamento.</p>"
+    },
+    {
+     "nome": "A Catedral do Último Sol",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Construída por uma civilização fascinada pelos relatos de mundos onde existe o amanhecer, a catedral possui vitrais que reproduzem diferentes formas de luminosidade solar através de encantamentos. Em determinadas celebrações, seu interior simula um nascer do sol sem necessariamente reproduzir as propriedades nocivas da luz verdadeira. Visitantes podem frequentá-la para contemplação, cerimônias e concertos.</p>"
+    },
+    {
+     "nome": "Sanguinarium",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um restaurante e clube especializado em atender criaturas cujas necessidades alimentares não são contempladas por estabelecimentos convencionais. Sua cozinha trabalha com substitutos sanguíneos, ingredientes sobrenaturais e produtos obtidos através de fornecedores autorizados. Possui ambientes privativos, salões de degustação e uma programação musical que atrai diferentes públicos.</p>"
+    },
+    {
+     "nome": "O Jardim das Flores Noturnas",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma vasta propriedade botânica dedicada ao cultivo de espécies que florescem exclusivamente na escuridão. Seus jardins apresentam fungos luminosos, plantas de propriedades medicinais, lagos prateados e estufas que reproduzem diferentes condições ambientais. É frequentado por herbalistas, pesquisadores, artistas e visitantes interessados em passeios noturnos.</p>"
+    },
+    {
+     "nome": "A Ópera dos Imortais",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma casa de espetáculos cuja programação reúne artistas de diferentes gerações, incluindo intérpretes que permanecem em atividade há séculos. Certas produções recuperam composições perdidas nas demais Raízes, enquanto outras apresentam manifestações artísticas desenvolvidas especialmente para públicos longevos. Seus bailes de gala estão entre os acontecimentos sociais mais aguardados de Tenebris.</p>"
+    }
+   ]
+  }
+ ]
+}

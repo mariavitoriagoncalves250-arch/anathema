@@ -1,0 +1,58 @@
+{
+ "nome": "Orion",
+ "subtitulo": "O Reino das Constelações",
+ "lema": "The heavens whisper your fate.",
+ "link": "",
+ "imagem": "/midia/b-orion.svg",
+ "intro": "<p>Em Orion, os movimentos celestes possuem influência direta sobre a magia e os organismos vivos. Suas civilizações aprenderam a orientar construções, calendários e práticas sobrenaturais conforme a trajetória das estrelas. Observatórios monumentais e paisagens iluminadas pelo firmamento compõem um dos territórios mais extraordinários da existência conhecida.</p>",
+ "distritos": [
+  {
+   "nome": "",
+   "texto": "",
+   "locais": [
+    {
+     "nome": "O Grande Observatório de Sidera",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma construção monumental erguida acima das nuvens, equipada com lentes encantadas e instrumentos capazes de observar fenômenos celestes invisíveis em outras Raízes. Recebe pesquisadores, estudantes e visitantes durante noites de observação pública. Seus especialistas também oferecem consultas relacionadas a acontecimentos astrais, embora não garantam previsões individuais infalíveis.</p>"
+    },
+    {
+     "nome": "O Jardim das Estrelas Caídas",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma região onde pequenos fragmentos de matéria celeste são encontrados entre formações rochosas e vegetação prateada. Alguns produzem luminosidade própria, enquanto outros respondem a manifestações mágicas específicas. As áreas destinadas à visitação permitem contemplação, caminhadas e a coleta autorizada de determinados materiais.</p>"
+    },
+    {
+     "nome": "A Cidade dos Doze Signos",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma metrópole construída ao redor de doze grandes torres, orientadas de acordo com antigas constelações. Cada distrito desenvolveu tradições arquitetônicas, celebrações e atividades comerciais relacionadas à sua respectiva formação astral. Festivais transformam a cidade durante determinados alinhamentos, reunindo artistas, comerciantes e visitantes.</p>"
+    },
+    {
+     "nome": "A Casa dos Destinos Possíveis",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma instituição que reúne astrólogos, videntes e especialistas na interpretação de presságios. Seus profissionais oferecem consultas particulares, elaboração de cartas astrais sobrenaturais e acompanhamento de fenômenos proféticos. As leituras apresentam possibilidades e interpretações, não determinações absolutas sobre o futuro de seus visitantes.</p>"
+    },
+    {
+     "nome": "O Mar de Prata",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um vasto lago cuja superfície reflete constelações mesmo durante o dia. Em períodos específicos, determinadas formações luminosas parecem mover-se abaixo das águas, atraindo estudiosos e embarcações turísticas. Suas margens possuem pequenos hotéis, restaurantes, áreas de banho e plataformas utilizadas para a observação astronômica.</p>"
+    },
+    {
+     "nome": "A Forja das Constelações",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um conjunto de oficinas especializadas na fabricação de instrumentos, joias e artefatos a partir de materiais de origem celeste. Os artesãos utilizam períodos específicos de alinhamento para executar determinados trabalhos. Visitantes podem encomendar peças, acompanhar demonstrações públicas e solicitar avaliações de objetos cuja composição apresenta características astrais.</p>"
+    }
+   ]
+  }
+ ]
+}

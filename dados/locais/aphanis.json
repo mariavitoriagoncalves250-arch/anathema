@@ -1,0 +1,58 @@
+{
+ "nome": "Aphanis",
+ "subtitulo": "A Raiz Perdida",
+ "lema": "A world that forgot itself.",
+ "link": "",
+ "imagem": "/midia/b-aphanis.svg",
+ "intro": "<p>Após permanecer completamente inacessível durante anos, Aphanis retornou à existência conhecida trazendo consigo uma população incapaz de recordar aquilo que ocorreu durante o isolamento. Suas cidades foram reabertas à circulação, embora as consequências do desaparecimento ainda estejam presentes em praticamente todas as regiões do território.</p>",
+ "distritos": [
+  {
+   "nome": "",
+   "texto": "",
+   "locais": [
+    {
+     "nome": "A Avenida dos Ausentes",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma grande avenida comercial onde moradores passaram a expor fotografias e registros de pessoas cujo paradeiro não conseguiram estabelecer após o retorno da Raiz. Cafés, restaurantes e pequenos estabelecimentos voltaram a funcionar entre os murais memoriais. A região tornou-se um importante ponto de encontro entre habitantes locais, visitantes e famílias que procuram reconstruir vínculos interrompidos.</p>"
+    },
+    {
+     "nome": "O Arquivo dos Anos Vazios",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma instituição dedicada à reunião de documentos produzidos durante o período desaparecido. Fotografias, correspondências, gravações, escrituras e registros hospitalares são preservados e analisados por pesquisadores. Parte do material pode ser consultada pelos cidadãos que desejam compreender acontecimentos de suas próprias vidas, respeitando as limitações de acesso aos registros particulares.</p>"
+    },
+    {
+     "nome": "A Estação sem Destino",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma estação ferroviária encontrada em funcionamento quando as comunicações com Aphanis foram restabelecidas. Seus painéis ainda apresentam destinos que não puderam ser identificados pelos responsáveis pela rede de transporte. As plataformas públicas recebem exposições e visitas investigativas, enquanto as antigas linhas não reconhecidas permanecem interditadas.</p>"
+    },
+    {
+     "nome": "O Bairro das Chaves Trocadas",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma região residencial onde numerosas famílias descobriram alterações inexplicáveis em suas propriedades e condições de vida. Algumas encontraram novos cômodos, móveis desconhecidos ou documentos de posse incompatíveis com suas lembranças. Os moradores convivem com as consequências cotidianas do fenômeno, tornando o bairro um espaço particularmente interessante para pesquisas sociais e encontros comunitários.</p>"
+    },
+    {
+     "nome": "O Centro Mnêmico",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma instituição especializada no acompanhamento das alterações de memória experimentadas pela população. Profissionais de diferentes áreas oferecem consultas, avaliações e técnicas sobrenaturais de investigação do inconsciente. Seus tratamentos não garantem a recuperação do período desaparecido, e manifestações obtidas através de determinados procedimentos precisam ser cuidadosamente interpretadas.</p>"
+    },
+    {
+     "nome": "O Parque do Último Dia",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Construído ao redor de um antigo centro recreativo, o parque tornou-se conhecido pela preservação de decorações referentes a uma celebração que ninguém consegue recordar. Parte de suas instalações foi restaurada e novamente aberta ao público, incluindo brinquedos, jardins e pequenos estabelecimentos. Os espaços ainda não recuperados recebem visitantes apenas mediante acompanhamento.</p>"
+    }
+   ]
+  }
+ ]
+}

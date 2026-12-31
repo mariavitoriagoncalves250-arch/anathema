@@ -1,0 +1,58 @@
+{
+ "nome": "Perpetuum",
+ "subtitulo": "O Mundo das Eras Fragmentadas",
+ "lema": "Time is the cruelest illusion.",
+ "link": "",
+ "imagem": "/midia/b-perpetuum.svg",
+ "intro": "<p>A passagem do tempo em Perpetuum apresenta proporções diferentes daquelas experimentadas nas demais Raízes. Seus habitantes desenvolveram instrumentos e rotas destinados a administrar essas variações, enquanto exploradores continuam sendo atraídos pela antiga lenda das três relíquias capazes de alterar o passado, restaurar a existência e conceder a imortalidade.</p>",
+ "distritos": [
+  {
+   "nome": "",
+   "texto": "",
+   "locais": [
+    {
+     "nome": "A Estação dos Dois Relógios",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Principal ponto de recepção de viajantes. Cada salão apresenta dois sistemas de medição: um correspondente ao tempo local e outro sincronizado com Eden. Funcionários orientam os visitantes sobre as proporções temporais conhecidas, registram horários de chegada e oferecem informações sobre as regiões consideradas adequadas à circulação.</p>"
+    },
+    {
+     "nome": "A Cidade de Aevum",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um centro urbano construído em uma das regiões temporalmente mais previsíveis de Perpetuum. Abriga residências, universidades, hotéis, restaurantes e estabelecimentos comerciais adaptados às necessidades de habitantes e estrangeiros. Agências especializadas auxiliam visitantes a organizar estadias, comunicações e deslocamentos de acordo com os compromissos mantidos em outras Raízes.</p>"
+    },
+    {
+     "nome": "A Costa das Marés Titânicas",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um litoral marcado por imensas ondas que se deslocam sobre extensões oceânicas aparentemente intermináveis. Suas regiões mais afastadas apresentam algumas das variações temporais mais significativas conhecidas. Plataformas de observação e instalações de pesquisa permitem contemplar parte do fenômeno sem ingressar nas áreas consideradas críticas.</p>"
+    },
+    {
+     "nome": "A Torre dos Milênios",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um observatório temporal erguido entre regiões submetidas a proporções distintas. Pesquisadores acompanham as alterações através de instrumentos distribuídos pelos diferentes níveis da construção. Visitas supervisionadas permitem observar relógios que apresentam ritmos divergentes e conhecer experimentos relacionados à conservação da matéria.</p>"
+    },
+    {
+     "nome": "O Vale das Eras",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma extensa região onde paisagens próximas podem apresentar diferenças consideráveis na velocidade de envelhecimento de seus organismos. Expedições encontram florestas jovens ao lado de árvores cuja idade ultrapassa a história de determinadas civilizações. O território possui trilhas delimitadas e pontos de descanso preparados para viajantes acompanhados.</p>"
+    },
+    {
+     "nome": "O Santuário das Três Relíquias",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um antigo complexo de pedra associado às lendas sobre os três artefatos da eternidade. Peregrinos e exploradores deixam inscrições, mapas, dedicatórias e registros de suas expedições entre suas galerias. O santuário não é reconhecido como local comprovado de armazenamento das relíquias, mas tornou-se ponto de partida tradicional para aqueles que desejam procurá-las.</p>"
+    }
+   ]
+  }
+ ]
+}

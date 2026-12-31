@@ -44,6 +44,8 @@ var B={
  npcs_das_familias:function(){return FAM.map(function(f){return L(f.integrantes).map(function(m){return card(Object.assign({},m,{papel:(m.papel||'')+' · '+f.nome}),'npc')}).join('')}).join('')},
  vagas:function(){return table([['Família','Vagas previstas']].concat(FAM.map(function(f){return[f.nome,f.vagas]})))},
  zona:function(b){var id=slug(b.titulo||'');return '<section class="an-zone"><h2 id="'+id+'">'+$(b.titulo)+'</h2>'+(b.subtitulo?'<p class="an-zsub">'+$(b.subtitulo)+'</p>':'')+(b.lema?'<p class="an-zmotto">'+$(b.lema)+'</p>':'')+pic('an-banner an-gif',b.link||b.imagem,b.titulo)+'<div class="an-ztext">'+rich(b.texto)+'</div>'+L(b.locais).map(function(l){return '<article class="an-spot">'+pic('an-shot',l.link||l.imagem,l.nome)+'<div><h3 id="'+slug(id+' '+(l.nome||''))+'">'+$(l.nome)+'</h3>'+rich(l.texto)+'</div></article>'}).join('')+'</section>'},
+ territorios:function(b){return '<h2 id="'+slug(b.nome||'')+'">'+$(b.nome)+'</h2><i class="an-div"></i>'+L(b.itens).map(function(t){return '<section class="an-world" id="'+$(t.slug)+'">'+pic('an-banner an-gif',t.link||t.imagem,t.nome)+'<h3 id="t-'+$(t.slug)+'">'+$(t.nome)+'</h3>'+(t.epiteto?'<p class="an-zsub">'+$(t.epiteto)+'</p>':'')+(t.lema?'<p class="an-zmotto">'+$(t.lema)+'</p>':'')+'<div class="an-ztext">'+rich(t.texto)+'</div><p class="an-go"><a href="#/ambientacao-'+$(t.slug)+'">Locais para cenas →</a></p></section>'}).join('')},
+ mapa:function(b,ctx){return '<nav class="an-cards">'+L(ctx.lugares).map(function(t){var n=L(t[1].distritos).reduce(function(s,d){return s+L(d.locais).length},0);return '<a href="#/ambientacao-'+$(t[0])+'">'+pic('an-card-img',t[1].link||t[1].imagem,t[1].nome)+'<b>'+$(t[1].nome)+'</b>'+(t[1].subtitulo?'<em>'+$(t[1].subtitulo)+'</em>':'')+'<span>'+n+' locais</span></a>'}).join('')+'</nav>'},
  casas:function(){return '<nav class="an-houses">'+FAM.map(function(f){return '<a href="#/'+$(f.slug)+'"><i>'+$(crest(f))+'</i><b>'+$(f.nome)+'</b><span>'+$(f.raiz)+'</span></a>'}).join('')+'</nav>'}
 };
 function chapter(s){var out='';SITE.menu.forEach(function(m){var c=L(m.itens),i=c.map(function(x){return x.destino}).indexOf(s);if(i<0||out)return;
@@ -69,12 +71,26 @@ function shellData(){
  document.querySelector('.an-foot').innerHTML='<i class="an-mark"></i><p class="an-fname">'+$(SITE.marca)+'</p><p class="an-fsub">'+$(SITE.subtitulo)+'</p><p><em>'+$(SITE.slogan)+'</em></p><i class="an-div"></i><nav>'+L(SITE.rodape).map(function(x){return '<a href="'+to(x.destino)+'">'+$(x.nome)+'</a>'}).join('')+'</nav>'}
 var turn=0;
 function show(html,anchor){view.innerHTML=html;ANATHEMA(view);window.scrollTo(0,0);if(anchor){var e=document.getElementById(anchor);if(e){if(e.tagName==='DETAILS')e.open=true;e.scrollIntoView()}}view.dataset.ready=location.hash}
-function go(){var h=location.hash;if(h&&h.indexOf('#/')!==0)return;var p=h.slice(2).split('~'),s=p[0]||'inicio',a=p[1],n=++turn,done=function(x){if(n===turn)show(x,a)};
+function lugar(f){return get('locais/'+f).then(function(t){return[f,t]},function(){return null})}
+function order(){return get('paginas/ambientacao').then(function(p){var m=L(p.blocos).filter(function(b){return b._block==='mapa'})[0];return L(m&&m.territorios)})}
+function place(l){var head=l.destaque||l.link||l.imagem,n=slug((l.nome||'')+' '+String(l.texto||'').replace(/<[^>]+>/g,' '));
+ return head?'<article class="an-place an-spot" data-name="'+n+'">'+pic('an-shot',l.link||l.imagem,l.nome)+'<div><b class="an-pname">'+$(l.nome)+'</b>'+rich(l.texto)+'</div></article>':'<details class="an-place" data-name="'+n+'"><summary>'+$(l.nome)+'</summary>'+rich(l.texto)+'</details>'}
+function territorio(t,id,list){var ds=L(t.distritos),grid=function(d){return (d.texto?'<div class="an-ztext">'+rich(d.texto)+'</div>':'')+'<div class="an-places">'+L(d.locais).map(place).join('')+'</div>'};
+ var i=list.indexOf(id),nav=function(j,label){return list[j]?'<a href="#/ambientacao-'+$(list[j])+'">'+label+'</a>':'<span></span>'};
+ return (t.lema?'<p class="an-zmotto">'+$(t.lema)+'</p>':'')+pic('an-banner an-gif',t.link||t.imagem,t.nome)+'<div class="an-ztext">'+rich(t.intro)+'</div><div class="an-compendium"><input class="an-search" aria-label="Buscar local" placeholder="Buscar um local">'+(ds.length>1?'<div class="an-tabs" data-tabs>'+ds.map(function(d){return '<section data-tab="'+$(d.nome)+'">'+grid(d)+'</section>'}).join('')+'</div>':ds.map(grid).join(''))+'</div><nav class="an-steps">'+nav(i-1,'← Anterior')+'<a href="#/ambientacao">Todos os territórios</a>'+nav(i+1,'Próximo →')+'</nav>'}
+function search(){var i=view.querySelector('.an-search');if(!i)return;var box=i.parentNode,was;
+ i.addEventListener('input',function(){var q=slug(i.value),tabs=box.querySelector('[role=tablist]');
+  if(tabs){var secs=box.querySelectorAll('[data-tab]');if(q){if(!was)was=[].map.call(secs,function(s){return s.hidden});[].forEach.call(secs,function(s){s.hidden=false});tabs.hidden=true}else if(was){[].forEach.call(secs,function(s,k){s.hidden=was[k]});tabs.hidden=false;was=null}}
+  [].forEach.call(box.querySelectorAll('.an-place'),function(e){e.style.display=e.dataset.name.indexOf(q)>-1?'':'none'})})}
+function go(){var h=location.hash;if(h&&h.indexOf('#/')!==0)return;var p=h.slice(2).split('~'),s=p[0]||'inicio',a=p[1],n=++turn,done=function(x){if(n===turn){show(x,a);search()}};
+ if(s==='dominios-exteriores'){location.replace('#/as-raizes');return}
+ if(s.indexOf('ambientacao-')===0){var id=s.slice(12);return Promise.all([get('locais/'+id),order()]).then(function(r){var t=r[0];done(frame(s,{rotulo:'Ambientação',titulo:t.nome,chamada:t.subtitulo},territorio(t,id,r[1])))},function(){done(frame(s,{rotulo:'',titulo:'Página não encontrada'},''))})}
  var f=FAM.filter(function(x){return x.slug===s})[0];
  if(s==='inicio')return get('inicio').then(function(d){done(home(d))});
  if(f){var P=familia(f);return done(frame(s,P,P.html))}
  get('paginas/'+s).then(function(P){var need=L(P.blocos).some(function(b){return b._block==='genealogia'});
-  return (need?where():Promise.resolve({})).then(function(w){done(frame(s,P,(P.banner_link?pic('an-banner an-gif',P.banner_link,P.titulo):P.banner?'<div class="an-banner '+motif(P.banner)+'" role="presentation" style="background-image:url(\''+path(P.banner)+'\')"></div>':'')+L(P.blocos).map(function(b){return B[b._block]?B[b._block](b,{where:w}):''}).join('')))})
+  var mp=L(P.blocos).filter(function(b){return b._block==='mapa'})[0];
+  return Promise.all([need?where():{},mp?Promise.all(L(mp.territorios).map(lugar)):[]]).then(function(r){var w=r[0],lugares=r[1].filter(Boolean);done(frame(s,P,(P.banner_link?pic('an-banner an-gif',P.banner_link,P.titulo):P.banner?'<div class="an-banner '+motif(P.banner)+'" role="presentation" style="background-image:url(\''+path(P.banner)+'\')"></div>':'')+L(P.blocos).map(function(b){return B[b._block]?B[b._block](b,{where:w,lugares:lugares}):''}).join('')))})
  },function(){delete cache['paginas/'+s];done(frame(s,{rotulo:'',titulo:'Página não encontrada'},''))})}
 Promise.all([get('site'),get('familias')]).then(function(r){SITE=r[0];FAM=L(r[1].familias);FAM.forEach(function(f){f.nome=f.nome||'';f.slug=f.slug||slug(f.nome)});shellData();addEventListener('hashchange',go);go()}).catch(function(){view.innerHTML='<p style="text-align:center;padding:80px 20px">Não foi possível carregar os dados do site. Confira se o último arquivo editado em "dados" está correto.</p>'});
 })();

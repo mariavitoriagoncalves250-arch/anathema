@@ -1,0 +1,58 @@
+{
+ "nome": "Lothéria",
+ "subtitulo": "As Cortes do Encantamento",
+ "lema": "Not all fairy tales end in wonder.",
+ "link": "",
+ "imagem": "/midia/b-lotheria.svg",
+ "intro": "<p>Lothéria é uma terra de florestas encantadas, palácios exuberantes e antigas cortes sobrenaturais. A hospitalidade, a palavra concedida e os acordos entre seus habitantes possuem uma importância que ultrapassa as convenções sociais. Sob a beleza de suas paisagens desenvolveu-se uma sociedade na qual favores, promessas e alianças podem determinar o destino de uma linhagem.</p>",
+ "distritos": [
+  {
+   "nome": "",
+   "texto": "",
+   "locais": [
+    {
+     "nome": "O Palácio das Quatro Estações",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um complexo palaciano dividido em quatro grandes alas, cada qual preservando permanentemente as condições de uma estação do ano. Seus jardins atravessam florescimentos, nevascas, colheitas e crepúsculos outonais independentemente do calendário exterior. Recebe representantes das cortes, celebrações diplomáticas e grandes bailes, mantendo seus aposentos particulares reservados aos respectivos anfitriões.</p>"
+    },
+    {
+     "nome": "O Jardim dos Amantes Impossíveis",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um labirinto de roseiras cultivadas a partir de antigas manifestações de afeto, saudade e desejo. Suas flores apresentam perfumes distintos para cada visitante, e determinadas espécies florescem apenas diante de sentimentos particularmente intensos. O jardim abriga fontes, bancos escondidos e pavilhões reservados, tornando-se um destino tradicional de encontros amorosos e pedidos de casamento.</p>"
+    },
+    {
+     "nome": "O Mercado dos Favores",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Em suas pequenas lojas, é possível encontrar objetos cuja aquisição não depende necessariamente de dinheiro. Alguns comerciantes aceitam histórias, serviços, promessas ou pequenos compromissos futuros em troca de suas mercadorias. Os acordos devem ser compreendidos e aceitos por ambas as partes, embora sua interpretação possa tornar-se objeto de disputas entre compradores e vendedores.</p>"
+    },
+    {
+     "nome": "O Salão dos Nomes Velados",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma casa de espetáculos e bailes de máscaras onde os frequentadores podem apresentar-se sob identidades fictícias durante as celebrações. A decoração e os figurinos mudam conforme a temática de cada evento, e determinadas noites recebem apresentações de artistas provenientes de diferentes Raízes. Revelar espontaneamente o próprio nome constitui uma demonstração de confiança particularmente significativa.</p>"
+    },
+    {
+     "nome": "A Floresta da Caçada Branca",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma extensa propriedade florestal habitada por animais encantados, criaturas feéricas e espécies de comportamento incomum. Competições tradicionais de rastreamento, corridas a cavalo e expedições são realizadas em determinadas épocas. As caçadas nem sempre possuem finalidade letal: algumas competições valorizam exclusivamente a capacidade de encontrar, acompanhar ou compreender uma criatura sem capturá-la.</p>"
+    },
+    {
+     "nome": "O Lago de Nácar",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Cercado por pequenas residências de veraneio e pavilhões aristocráticos, o lago é conhecido por suas águas peroladas e pela delicada luminosidade das margens durante a noite. Passeios de barco, serenatas, banquetes ao ar livre e pequenas celebrações são comuns na região. Antigas tradições recomendam prudência ao pronunciar juramentos sobre suas águas.</p>"
+    }
+   ]
+  }
+ ]
+}

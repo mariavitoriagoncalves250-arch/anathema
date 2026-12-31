@@ -1,0 +1,58 @@
+{
+ "nome": "Vhaldris",
+ "subtitulo": "O Abismo dos Condenados",
+ "lema": "The Abyss of the Condemned.",
+ "link": "",
+ "imagem": "/midia/b-vhaldris.svg",
+ "intro": "<p>Vhaldris é um território de montanhas congeladas, tempestades e precipícios, conhecido principalmente pela construção de uma gigantesca ponte sobre um abismo de profundidade desconhecida. Sob sua estrutura encontra-se uma das maiores instituições penitenciárias da existência, destinada à contenção de criminosos cujas capacidades sobrenaturais dificultam seu confinamento convencional.</p>",
+ "distritos": [
+  {
+   "nome": "",
+   "texto": "",
+   "locais": [
+    {
+     "nome": "A Ponte dos Condenados",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma estrutura monumental que conecta as duas extremidades do abismo. Seu pavimento abriga torres de vigilância, postos de fiscalização e áreas destinadas ao transporte de funcionários, visitantes e condenados. Ventos violentos e nevascas frequentes tornam a travessia particularmente desconfortável, mesmo nos períodos considerados favoráveis.</p>"
+    },
+    {
+     "nome": "O Posto da Última Fronteira",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma pequena concentração de construções situada antes do acesso à ponte. Abriga alojamentos, enfermarias, escritórios administrativos e estabelecimentos destinados aos profissionais que trabalham em Vhaldris. Visitantes aguardam ali a liberação de suas autorizações, enquanto equipes de transporte e funcionários preparam-se para ingressar no complexo.</p>"
+    },
+    {
+     "nome": "O Salão das Visitações",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma ala preparada para permitir encontros entre determinados prisioneiros, familiares, representantes jurídicos e autoridades. As condições de cada visita dependem da natureza do condenado e das determinações penitenciárias. Algumas salas utilizam barreiras físicas, enquanto outras são protegidas por mecanismos de contenção sobrenatural.</p>"
+    },
+    {
+     "nome": "O Cárcere Suspenso",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>A principal estrutura penitenciária encontra-se abaixo da ponte, sustentada por colunas, correntes monumentais e construções incorporadas às paredes do abismo. Sua organização vertical divide-se em quatro setores: a Vigília, responsável pela administração; os Grilhões, destinados ao confinamento sobrenatural; o Silêncio, preparado para criaturas de poder extraordinário; e o Sepulcro, reservado às existências consideradas extremamente perigosas. A circulação interna é rigorosamente controlada.</p>"
+    },
+    {
+     "nome": "A Capela dos Últimos Nomes",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma pequena construção de pedra situada entre os edifícios administrativos. Seu interior recebe familiares, funcionários e representantes religiosos que desejam realizar cerimônias, orações ou despedidas. Placas memoriais registram nomes de pessoas falecidas durante o cumprimento de suas sentenças, conforme os registros autorizados pela instituição.</p>"
+    },
+    {
+     "nome": "A Garganta de Vhaldris",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma região montanhosa que acompanha a extensão do abismo, conhecida pela intensidade das tempestades e pelas formações de gelo que se acumulam entre as encostas. Equipes especializadas realizam expedições para estudar suas condições ambientais e manter instalações externas. O acesso às regiões mais profundas não é considerado uma atividade recreativa.</p>"
+    }
+   ]
+  }
+ ]
+}

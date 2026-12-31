@@ -1,0 +1,58 @@
+{
+ "nome": "Netherys",
+ "subtitulo": "O Labirinto Eterno",
+ "lema": "The Everlasting Labyrinth.",
+ "link": "",
+ "imagem": "/midia/b-netherys.svg",
+ "intro": "<p>Netherys é o território das existências espirituais, constituído por corredores, cidades e paisagens cuja verdadeira extensão permanece desconhecida. A morte física não representa necessariamente o encerramento das relações estabelecidas em vida, e aqueles capazes de atravessar suas fronteiras podem encontrar sociedades inteiras habitadas por consciências desencarnadas.</p>",
+ "distritos": [
+  {
+   "nome": "",
+   "texto": "",
+   "locais": [
+    {
+     "nome": "O Limiar",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>A primeira região encontrada por grande parte das essências recém-desencarnadas. Seus salões e plataformas são atravessados por criaturas responsáveis por orientar os mortos acerca de sua nova condição. Existem ambientes destinados ao repouso, à identificação espiritual e às despedidas. Visitantes vivos podem ingressar mediante formas autorizadas de travessia.</p>"
+    },
+    {
+     "nome": "A Necrópole Viva",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma verdadeira metrópole habitada pelos mortos. Possui residências, estabelecimentos comerciais, restaurantes, teatros, jardins e instituições administradas por criaturas de natureza espiritual. Alguns de seus habitantes preservam profissões, hábitos e relações anteriores à morte, enquanto outros estabeleceram novas identidades. É um dos principais destinos daqueles que procuram reencontrar pessoas falecidas.</p>"
+    },
+    {
+     "nome": "O Mnemosyne",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um gigantesco arquivo espiritual dedicado à preservação de registros relacionados à existência das criaturas. Seus documentos encontram-se organizados através de sistemas que desafiam as convenções de uma biblioteca comum. Pesquisadores e visitantes podem solicitar informações específicas, embora a consulta a determinados registros dependa da autorização de seus responsáveis.</p>"
+    },
+    {
+     "nome": "Os Corredores Extraviados",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma extensa região formada por passagens cuja configuração se modifica de maneira pouco previsível. Portas podem conduzir a lugares distantes, e determinados caminhos apresentam vestígios de essências que perderam suas referências anteriores. A exploração costuma ocorrer mediante acompanhamento de guias espirituais familiarizados com as condições do Labirinto.</p>"
+    },
+    {
+     "nome": "A Passagem dos Renascimentos",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um território associado aos processos pelos quais determinadas essências retornam à existência física. Seus jardins silenciosos, câmaras de preparação e salões de despedida recebem aqueles que se encontram diante dessa possibilidade. Visitantes podem acompanhar cerimônias autorizadas, embora a decisão de retornar não esteja sujeita exclusivamente à vontade daqueles que permanecem vivos.</p>"
+    },
+    {
+     "nome": "O Ossuário das Essências",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma construção de proporções monumentais destinada à contenção de manifestações espirituais cuja instabilidade representa perigo para si mesmas ou para outras existências. Seus corredores são protegidos por diferentes estruturas de contenção, adaptadas à natureza de cada essência. O ingresso em suas dependências depende de autorização das autoridades espirituais.</p>"
+    }
+   ]
+  }
+ ]
+}

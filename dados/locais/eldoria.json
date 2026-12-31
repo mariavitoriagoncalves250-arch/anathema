@@ -1,0 +1,58 @@
+{
+ "nome": "Eldoria",
+ "subtitulo": "O Reino da Magia Viva",
+ "lema": "Where magic breathes.",
+ "link": "",
+ "imagem": "/midia/b-eldoria.svg",
+ "intro": "<p>Em Eldoria, a magia encontra-se incorporada à própria natureza. Cidades erguidas através de encantamentos, criaturas de origem arcana e fenômenos sobrenaturais espontâneos fazem parte do cotidiano de seus habitantes. O território abriga algumas das mais importantes instituições de formação mágica, além de tradições de feitiçaria que antecedem a organização das atuais civilizações.</p>",
+ "distritos": [
+  {
+   "nome": "",
+   "texto": "",
+   "locais": [
+    {
+     "nome": "A Academia de Arcanum",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Erguida sobre plataformas de pedra que flutuam acima de um lago, a Academia recebe feiticeiros, pesquisadores e aprendizes de diferentes naturezas. Seus edifícios são conectados por passarelas encantadas, e determinadas salas modificam suas dimensões conforme a atividade realizada. Abriga espaços destinados à conjuração, ao estudo de grimórios, à transfiguração e à prática supervisionada de manifestações mágicas.</p>"
+    },
+    {
+     "nome": "O Mercado dos Mil Encantos",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um extenso mercado coberto por toldos encantados que se deslocam de acordo com o clima. Entre suas bancas encontram-se ingredientes que precisam ser mantidos adormecidos, pergaminhos que recitam suas próprias instruções, criaturas familiares e objetos capazes de executar pequenas tarefas. Alquimistas, artesãos e comerciantes oferecem encomendas personalizadas, avaliações e demonstrações públicas de suas criações.</p>"
+    },
+    {
+     "nome": "A Biblioteca Inacabada",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma biblioteca construída ao redor de um encantamento que continua produzindo novas salas, corredores e estantes. Os bibliotecários dedicam parte de seu trabalho a catalogar ambientes que não existiam no dia anterior. Seu acervo acessível reúne obras de diferentes tradições mágicas, enquanto determinados setores permanecem isolados até que suas propriedades sejam devidamente compreendidas.</p>"
+    },
+    {
+     "nome": "A Floresta das Bruxas Adormecidas",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma floresta na qual antigas conjuradoras depositaram parte de seus conhecimentos através de rituais realizados nas raízes das árvores. Em determinadas clareiras, visitantes podem encontrar manifestações residuais desses ensinamentos sob a forma de vozes, inscrições ou imagens. A mata é frequentada por herbalistas, feiticeiros e criaturas que estabeleceram relações ancestrais com suas propriedades mágicas.</p>"
+    },
+    {
+     "nome": "A Cascata de Mercúrio",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma sequência de cachoeiras prateadas cujas águas apresentam propriedades particularmente sensíveis à magia. Pequenas conjurações realizadas em suas margens podem produzir efeitos visuais incomuns, fazendo do lugar um destino popular entre estudantes e praticantes. Há piscinas naturais, pedras utilizadas para meditação e instalações destinadas ao descanso dos visitantes.</p>"
+    },
+    {
+     "nome": "A Taverna do Feitiço Errante",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>O estabelecimento tornou-se famoso após um encantamento doméstico adquirir autonomia e passar a administrar parte de suas atividades. Copos deslocam-se sozinhos, mesas mudam de posição e pequenos objetos discutem entre si durante o expediente. A taverna recebe estudantes, aventureiros e viajantes, oferecendo hospedagem, refeições e um mural onde são anunciados serviços relacionados à prática mágica.</p>"
+    }
+   ]
+  }
+ ]
+}

@@ -73,12 +73,12 @@
    ]
   },
   {
-   "nome": "Atlas",
-   "destino": "eden",
+   "nome": "Raízes",
+   "destino": "as-raizes",
    "itens": [
     {
-     "nome": "Eden — A Matriz",
-     "destino": "eden"
+     "nome": "Enciclopédia das Raízes",
+     "destino": "as-raizes"
     },
     {
      "nome": "Meridiana",
@@ -91,30 +91,6 @@
     {
      "nome": "O Empíreo",
      "destino": "empireo"
-    },
-    {
-     "nome": "As Raízes",
-     "destino": "as-raizes"
-    },
-    {
-     "nome": "Domínios Exteriores",
-     "destino": "dominios-exteriores"
-    },
-    {
-     "nome": "Netherys",
-     "destino": "netherys"
-    },
-    {
-     "nome": "Dresk",
-     "destino": "dresk"
-    },
-    {
-     "nome": "Vhaldris",
-     "destino": "vhaldris"
-    },
-    {
-     "nome": "O Primeiro Refúgio",
-     "destino": "primeiro-refugio"
     }
    ]
   },

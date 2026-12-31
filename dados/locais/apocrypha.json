@@ -1,0 +1,58 @@
+{
+ "nome": "Apocrypha",
+ "subtitulo": "O Reino dos Deuses Proibidos",
+ "lema": "Your gods are not our gods.",
+ "link": "",
+ "imagem": "/midia/b-apocrypha.svg",
+ "intro": "<p>Apocrypha preserva tradições religiosas que contradizem a cosmologia reconhecida pelas demais Raízes. Seus habitantes veneram entidades ausentes das genealogias convencionais e rejeitam a autoridade atribuída aos Primordiais. Entre templos, comunidades religiosas e instituições teológicas, desenvolveu-se uma civilização frequentemente considerada herética ou incompreensível pelos estrangeiros.</p>",
+ "distritos": [
+  {
+   "nome": "",
+   "texto": "",
+   "locais": [
+    {
+     "nome": "A Catedral dos Deuses sem Rosto",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um enorme templo dedicado às entidades reverenciadas pelas antigas tradições de Apocrypha. Suas esculturas não apresentam feições reconhecíveis, e as inscrições que cobrem seus altares pertencem a diferentes sistemas de escrita. Cerimônias públicas, celebrações religiosas e períodos de contemplação são realizados no interior do edifício, enquanto determinados recintos permanecem reservados ao sacerdócio.</p>"
+    },
+    {
+     "nome": "O Mosteiro da Palavra Primeira",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um conjunto de construções isoladas entre montanhas, habitado por estudiosos dedicados à tradução das mais antigas escrituras locais. Seus integrantes recebem viajantes interessados em conhecer suas tradições, oferecendo alojamento temporário e acesso supervisionado a parte do acervo. As divergências entre traduções constituem objeto de debates particularmente intensos.</p>"
+    },
+    {
+     "nome": "O Mercado das Heresias",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Livros religiosos, pequenas imagens, relicários, vestimentas cerimoniais e objetos devocionais são comercializados entre as estreitas ruas do mercado. Vendedores apresentam interpretações variadas acerca da origem de suas mercadorias, e determinadas lojas também oferecem obras censuradas em outras Raízes. Nem todos os produtos vendidos possuem propriedades sobrenaturais verificáveis.</p>"
+    },
+    {
+     "nome": "A Praça das Escrituras",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um grande espaço público destinado a debates teológicos, discursos e manifestações religiosas. Sacerdotes, filósofos, estudiosos e cidadãos defendem suas interpretações diante daqueles que se dispõem a escutá-los. Estrangeiros podem participar das discussões, embora algumas opiniões provoquem reações particularmente hostis.</p>"
+    },
+    {
+     "nome": "A Floresta dos Altares Abandonados",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma região ocupada por antigos santuários cuja utilização foi interrompida ao longo das eras. Diferentes comunidades deixaram esculturas, inscrições e oferendas entre as árvores, formando uma extensa paisagem arqueológica. Parte da floresta encontra-se aberta a estudiosos e peregrinos; determinadas construções permanecem interditadas devido à instabilidade de suas estruturas.</p>"
+    },
+    {
+     "nome": "A Estalagem dos Peregrinos",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um estabelecimento mantido por uma comunidade religiosa que oferece hospedagem e refeições a viajantes de diferentes origens. Seus frequentadores podem ouvir histórias, participar de conversas com moradores e conhecer tradições que raramente são apresentadas nos grandes templos. A hospitalidade oferecida não exige necessariamente a conversão dos hóspedes.</p>"
+    }
+   ]
+  }
+ ]
+}

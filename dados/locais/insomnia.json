@@ -1,0 +1,58 @@
+{
+ "nome": "Insomnia",
+ "subtitulo": "O Reino dos Sonhos",
+ "lema": "Even nightmares dream.",
+ "link": "",
+ "imagem": "/midia/b-insomnia.svg",
+ "intro": "<p>Em Insomnia, a fronteira entre aquilo que é imaginado e aquilo que possui existência física torna-se extraordinariamente tênue. Sonhos, pesadelos e desejos podem manifestar-se como paisagens, criaturas e objetos. Embora determinadas regiões sofram transformações constantes, seus habitantes estabeleceram cidades e instituições capazes de preservar uma relativa estabilidade.</p>",
+ "distritos": [
+  {
+   "nome": "",
+   "texto": "",
+   "locais": [
+    {
+     "nome": "A Cidade das Pálpebras Fechadas",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma metrópole que se transforma discretamente durante o repouso de seus habitantes. Uma praça pode amanhecer com uma fonte que não existia na noite anterior, enquanto fachadas adquirem detalhes provenientes de sonhos recentes. Seus distritos mais estáveis abrigam residências, hotéis, restaurantes e estabelecimentos utilizados pelos viajantes que precisam de um ponto de referência durante suas estadias.</p>"
+    },
+    {
+     "nome": "O Hotel Hypnos",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Cada suíte do hotel permite ao hóspede experimentar ambientes oníricos mediante acompanhamento especializado. É possível descansar sob um céu inexistente, visitar uma paisagem imaginada ou compartilhar um sonho previamente preparado com outros convidados. As experiências não constituem necessariamente lembranças verdadeiras, e o estabelecimento não garante controle absoluto sobre todas as manifestações do inconsciente.</p>"
+    },
+    {
+     "nome": "O Mercado dos Sonhos Engarrafados",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Sonhos são preservados em recipientes de vidro, pequenos espelhos, tecidos e outros objetos preparados por artesãos oníricos. Alguns produtos oferecem sensações temporárias, enquanto outros permitem contemplar paisagens ou experimentar narrativas imaginárias. Existem colecionadores interessados em sonhos particularmente raros e profissionais dedicados à elaboração de experiências personalizadas.</p>"
+    },
+    {
+     "nome": "O Teatro do Inconsciente",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um teatro no qual as apresentações incorporam pensamentos e emoções dos espectadores que consentem em participar. Seus artistas são capazes de transformar lembranças, desejos e temores em elementos cênicos. Algumas produções são delicadas e contemplativas; outras exploram manifestações perturbadoras da imaginação, exigindo preparação prévia daqueles que desejam assisti-las.</p>"
+    },
+    {
+     "nome": "A Praia das Coisas Esquecidas",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma extensão de areia escura onde as ondas depositam objetos provenientes de sonhos antigos: brinquedos, cartas, peças de vestuário e fragmentos de construções imaginadas. Visitantes percorrem a praia em busca de curiosidades ou passam horas observando um oceano cujas marés não obedecem a nenhum calendário conhecido. Reconhecer um objeto não significa necessariamente compreender sua origem.</p>"
+    },
+    {
+     "nome": "O Bosque dos Pesadelos",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma região na qual manifestações do medo adquiriram relativa autonomia. Trilhas podem modificar-se conforme o estado emocional daqueles que as percorrem, e determinadas criaturas respondem à presença de visitantes. O ingresso nas regiões mais profundas é desaconselhado sem acompanhamento, embora pesquisadores e exploradores frequentemente organizem expedições para estudar suas propriedades.</p>"
+    }
+   ]
+  }
+ ]
+}

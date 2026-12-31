@@ -1,0 +1,58 @@
+{
+ "nome": "Dresk",
+ "subtitulo": "O Domínio Irrestrito",
+ "lema": "The Unrestricted Realm.",
+ "link": "",
+ "imagem": "/midia/b-dresk.svg",
+ "intro": "<p>Dresk é o território das liberdades extremas, dos excessos e das negociações que dificilmente encontrariam espaço nas demais Raízes. Desprovido de uma autoridade política central, reúne propriedades independentes, estabelecimentos luxuosos e os domínios particulares das oito Potestades. Sua hospitalidade depende menos de leis universais do que das condições estabelecidas por cada anfitrião.</p>",
+ "distritos": [
+  {
+   "nome": "",
+   "texto": "",
+   "locais": [
+    {
+     "nome": "The Velvet — House of Indulgence",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Administrado pela família Devereux, o estabelecimento reúne hotelaria de luxo, gastronomia, entretenimento adulto, apresentações artísticas e ambientes destinados a experiências particulares. Seus salões recebem criaturas de diferentes origens, enquanto os funcionários prezam pela discrição e pelo respeito às condições acordadas entre os frequentadores.</p>"
+    },
+    {
+     "nome": "O Palácio das Oito Cadeiras",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma propriedade cerimonial associada à realização do Banquete das Oito Cadeiras, célebre celebração frequentada por Divindades, Potestades, aristocratas e convidados selecionados. Possui galerias, jardins, salões de recepção e uma ampla área destinada a banquetes. O ingresso em eventos particulares depende exclusivamente de convite.</p>"
+    },
+    {
+     "nome": "O Mercado dos Inomináveis",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um distrito comercial onde relíquias, substâncias raras, informações e objetos de procedência incomum circulam entre comerciantes independentes. Existem lojas convencionais, antiquários, casas de leilões e estabelecimentos cujos proprietários negociam diretamente com o público. A inexistência de uma fiscalização central exige cautela quanto à autenticidade e às condições das mercadorias.</p>"
+    },
+    {
+     "nome": "O Teatro Carmesim",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma casa de espetáculos conhecida pela liberdade artística concedida aos seus intérpretes. Apresentações musicais, peças dramáticas, danças, ilusões e manifestações sobrenaturais ocupam seus palcos durante praticamente todo o ano. Algumas produções oferecem experiências sensoriais extraordinárias, enquanto outras exploram temas cuja apresentação seria proibida em territórios mais conservadores.</p>"
+    },
+    {
+     "nome": "O Cassino Fortuna Mortis",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um complexo de entretenimento composto por mesas de jogos, restaurantes, salões privativos e áreas de hospedagem. Além das apostas convencionais, determinados torneios aceitam artefatos, informações e outros bens previamente acordados entre os participantes. As regras dependem da modalidade escolhida, e sua administração exige o cumprimento dos compromissos assumidos.</p>"
+    },
+    {
+     "nome": "Os Domínios das Potestades",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>As oito Potestades possuem propriedades particulares espalhadas pelos territórios de Dresk. Palácios, jardins, galerias, fortalezas e residências apresentam características relacionadas às personalidades de seus proprietários. Algumas recebem convidados com frequência, enquanto outras raramente permitem a presença de visitantes. O ingresso depende da vontade de cada anfitrião.</p>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "nome": "O Primeiro Refúgio",
+ "subtitulo": "",
+ "lema": "The First Sanctuary.",
+ "link": "",
+ "imagem": "/midia/b-refugio.svg",
+ "intro": "<p>Constituído por Realidade e Ordem nas primeiras eras da existência, o Refúgio preserva estruturas anteriores a grande parte das leis que atualmente sustentam as Raízes. Sua arquitetura de mármore, jardins suspensos e geometrias impossíveis permanece entre os mais extraordinários vestígios da intimidade primordial. Não constitui um território de circulação pública regular.</p>",
+ "distritos": [
+  {
+   "nome": "",
+   "texto": "",
+   "locais": [
+    {
+     "nome": "O Pórtico da Primeira Distância",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma sequência de colunas que parece prolongar-se de maneira distinta conforme a posição do observador. Considerado um dos pontos de referência do Refúgio, permite aos visitantes autorizados reconhecer as particularidades espaciais que diferenciam o território das demais Raízes.</p>"
+    },
+    {
+     "nome": "A Escadaria sem Destino",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma construção composta por escadas que se entrelaçam em diferentes direções, algumas sustentadas por plataformas aparentemente desprovidas de apoio. Sua estrutura preserva propriedades espaciais ancestrais, tornando a exploração de seus percursos um importante objeto de interesse para estudiosos do Espaço.</p>"
+    },
+    {
+     "nome": "O Jardim da Primeira Primavera",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma extensa área de vegetação ornamental preservada entre colunas, fontes e pavilhões de mármore. Suas espécies apresentam configurações incomuns, aparentemente relacionadas às primeiras experimentações realizadas por Realidade. Determinados espaços são procurados para contemplação e estudo durante visitas autorizadas.</p>"
+    },
+    {
+     "nome": "O Salão das Geometrias Impossíveis",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma galeria cuja arquitetura apresenta ângulos, proporções e perspectivas incompatíveis com as construções convencionais. Suas paredes conservam inscrições e padrões associados à organização das primeiras estruturas materiais. O ambiente desperta particular interesse entre estudiosos da Ordem, da Realidade e do Espaço.</p>"
+    },
+    {
+     "nome": "A Fonte da Matéria Primeira",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma construção circular que abriga manifestações materiais de comportamento extraordinariamente instável. Observá-las permite reconhecer propriedades pouco comuns nas formas de matéria encontradas nas civilizações contemporâneas. A manipulação direta dos materiais permanece restrita às circunstâncias estabelecidas durante a visita.</p>"
+    },
+    {
+     "nome": "O Palácio Branco",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>A principal construção do Refúgio, formada por salões, galerias, terraços e aposentos preservados ao longo das eras. Sua arquitetura apresenta características associadas às naturezas de Realidade e Ordem, reunindo ornamentação artística e precisão geométrica. Determinadas dependências permanecem reservadas, independentemente das condições gerais de ingresso no território.</p>"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,312 @@
+{
+ "nome": "Eden",
+ "subtitulo": "A Matriz",
+ "lema": "All roots bend before the crown.",
+ "link": "",
+ "imagem": "/midia/b-eden.svg",
+ "intro": "<p>Eden concentra a maior parte da influência política, econômica e institucional da existência conhecida. Sua capital, Meridiana, é uma metrópole de arquitetura monumental, tecnologia avançada e tradições aristocráticas, onde a extravagância das classes privilegiadas contrasta com a severidade das instituições governamentais. A cidade encontra-se dividida em distritos cujas diferenças não são apenas arquitetônicas: o endereço de um cidadão pode determinar seus privilégios, sua reputação e até mesmo a maneira como será tratado pelas autoridades.</p>",
+ "distritos": [
+  {
+   "nome": "O Distrito Soberano",
+   "texto": "<p>O coração administrativo da Sinarquia. Grandes avenidas de mármore, edifícios ministeriais, monumentos e jardins perfeitamente simétricos compõem uma região permanentemente vigiada, onde a arquitetura foi concebida para lembrar aos visitantes a dimensão do poder edeniano.</p>",
+   "locais": [
+    {
+     "nome": "Palácio da Soberania",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Residência oficial da família Valcourt e sede das principais atividades do Grão-Soberano. O palácio abriga salões diplomáticos, galerias de arte, bibliotecas particulares, aposentos familiares e jardins reservados. Banquetes de Estado, recepções aristocráticas e cerimônias governamentais ocorrem em suas dependências, enquanto as alas residenciais permanecem restritas à família, aos funcionários e aos convidados autorizados.</p>"
+    },
+    {
+     "nome": "A Praça das Seis Coroas",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma extensa praça cerimonial ornamentada por seis esculturas colossais representando os Primordiais. Seu centro é ocupado por um monumento dedicado à fundação da Sinarquia, diante do qual são realizadas proclamações, desfiles militares, homenagens públicas e grandes celebrações nacionais. Durante acontecimentos oficiais, telas monumentais transmitem os discursos do governo para toda a capital.</p>"
+    },
+    {
+     "nome": "O Salão da Sinarquia",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Edifício destinado às reuniões governamentais, negociações diplomáticas e encontros entre representantes das Raízes. A disposição circular de seu salão principal sugere uma igualdade que dificilmente se manifesta nas deliberações políticas. Além da câmara central, possui gabinetes, salas de conferências e ambientes destinados a conversas reservadas.</p>"
+    },
+    {
+     "nome": "O Tribunal Superior",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma construção austera de pedra negra, com uma representação de Verena, Divindade da Justiça, posicionada acima de sua entrada. Abriga julgamentos, audiências e processos de interesse governamental. Determinadas sessões são abertas ao público, especialmente quando a Sinarquia considera conveniente transformar uma sentença em demonstração de autoridade.</p>"
+    },
+    {
+     "nome": "A Cidadela da Vigília",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Quartel-general das forças de segurança da Sinarquia. Seus pátios recebem treinamentos militares, exercícios de contenção sobrenatural e avaliações de agentes. O complexo também possui gabinetes de investigação, enfermarias, arquivos operacionais e áreas de confinamento temporário. O acesso às dependências internas exige autorização.</p>"
+    },
+    {
+     "nome": "A Galeria dos Benfeitores",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um museu estatal dedicado às grandes personalidades da história edeniana. Retratos de antigos governantes, uniformes cerimoniais, relíquias diplomáticas e documentos históricos encontram-se organizados em uma exposição cuidadosamente supervisionada pelo governo. A galeria recebe visitas acadêmicas, eventos políticos e recepções exclusivas da aristocracia.</p>"
+    }
+   ]
+  },
+  {
+   "nome": "O Distrito Aristocrático",
+   "texto": "<p>Também conhecido como Coroa Alta, reúne as residências das grandes famílias, hotéis de luxo, clubes particulares e estabelecimentos frequentados pelas personalidades mais influentes da Sinarquia. Suas ruas arborizadas e fachadas imponentes são preservadas por rigorosas determinações municipais.</p>",
+   "locais": [
+    {
+     "nome": "A Avenida dos Magnólios",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma das regiões residenciais mais prestigiadas da capital, composta por casarões, propriedades muradas e edifícios de apartamentos luxuosos. Grande parte das famílias provenientes de outras Raízes mantém residências na avenida, utilizadas durante temporadas em Meridiana. É comum que seus jardins recebam pequenas confraternizações, encontros familiares e celebrações particulares.</p>"
+    },
+    {
+     "nome": "Maison de Minuit",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um clube social de acesso reservado, frequentado por membros da aristocracia, diplomatas, artistas e figuras de influência sobrenatural. Possui um restaurante intimista, salas de jogos, uma biblioteca, ambientes reservados para negociações e um terraço com vista para o Distrito Soberano. Seu prestígio está associado à discrição dos funcionários e à possibilidade de estabelecer relações longe dos olhos da imprensa.</p>"
+    },
+    {
+     "nome": "O Conservatório das Rosas",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma construção de ferro e vidro que abriga espécies vegetais provenientes de diferentes Raízes. Entre seus jardins existem estufas climatizadas, fontes, pequenos cafés e espaços destinados a exposições florais. Algumas espécies encantadas reagem à música ou às alterações de luminosidade, transformando o conservatório em um dos destinos mais procurados para encontros românticos.</p>"
+    },
+    {
+     "nome": "L'Opaline",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Restaurante instalado nos últimos andares de uma torre histórica, especializado em gastronomia proveniente das diferentes Raízes. Suas mesas distribuem-se entre ambientes privativos e uma grande varanda envidraçada. Jantares diplomáticos, comemorações familiares e encontros discretos fazem parte de sua rotina.</p>"
+    },
+    {
+     "nome": "Hotel Belladonna",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um dos hotéis mais tradicionais de Meridiana, conhecido pelas suítes luxuosas, pelo serviço reservado e pelos salões utilizados em eventos particulares. O edifício possui um spa, piscinas internas, restaurante, bar e apartamentos destinados a hóspedes de longa permanência. Seus corredores recebem viajantes, aristocratas e personalidades estrangeiras durante praticamente todo o ano.</p>"
+    },
+    {
+     "nome": "La Galerie des Miracles",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma galeria comercial especializada em joalheria, alta-costura, perfumaria e objetos encantados de origem certificada. Seus ateliês produzem vestimentas para cerimônias, amuletos personalizados e acessórios capazes de apresentar pequenas manifestações mágicas. Algumas lojas oferecem serviços particulares mediante agendamento.</p>"
+    }
+   ]
+  },
+  {
+   "nome": "O Distrito Acadêmico",
+   "texto": "<p>Uma região de universidades, institutos de pesquisa, museus e hospitais, frequentada por estudantes e profissionais de praticamente todas as Raízes. Suas construções preservam a arquitetura das primeiras instituições edenianas, embora sejam equipadas com tecnologias contemporâneas e sistemas de proteção sobrenatural.</p>",
+   "locais": [
+    {
+     "nome": "Universidade de Meridiana",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Sob a direção de Adrien Locke, a Universidade reúne diferentes áreas do conhecimento, incluindo história cosmológica, estudos sobrenaturais, medicina, direito, artes, ciências e disciplinas arcanas. Seu campus possui salas de aula, auditórios, laboratórios, alojamentos, cafés e áreas de convivência. É frequentado tanto por estudantes regulares quanto por pesquisadores visitantes e profissionais interessados em formação complementar.</p>"
+    },
+    {
+     "nome": "A Biblioteca das Primeiras Palavras",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma biblioteca de vários andares, construída ao redor de uma enorme escadaria central. Seu acervo reúne grimórios, tratados religiosos, genealogias, obras literárias e registros provenientes de diferentes Raízes. Algumas salas dispõem de encantamentos de tradução, enquanto outras preservam manuscritos cuja consulta exige acompanhamento especializado.</p>"
+    },
+    {
+     "nome": "Instituto de Estudos Essenciais",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Centro de pesquisa dedicado à compreensão das diferentes naturezas sobrenaturais, à hereditariedade e às propriedades da essência. Suas instalações incluem laboratórios, salas de avaliação, equipamentos de análise e ambientes preparados para observar manifestações incomuns. Atende pesquisadores, famílias interessadas em exames especializados e indivíduos que procuram compreender a origem de suas capacidades.</p>"
+    },
+    {
+     "nome": "Hospital Saint-Vesper",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um complexo hospitalar especializado no atendimento de criaturas de diferentes naturezas. Além da medicina convencional, oferece tratamentos relacionados a maldições, alterações essenciais, intoxicações arcanas e ferimentos sobrenaturais. Seus corredores são adaptados às necessidades de espécies que não toleram determinadas substâncias, temperaturas ou formas de iluminação.</p>"
+    },
+    {
+     "nome": "A Fundação Valcourt",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Instituição humanitária dirigida por Camille Valcourt, dedicada à assistência de populações afetadas por catástrofes sobrenaturais e à recuperação de comunidades vulneráveis. Sua sede possui centros de atendimento, gabinetes administrativos, espaços de acolhimento e salões utilizados em eventos beneficentes. Recebe voluntários, pesquisadores, doadores e representantes de diferentes Raízes.</p>"
+    },
+    {
+     "nome": "O Pavilhão da Convergência",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um complexo de treinamento construído para suportar manifestações mágicas de diferentes intensidades. Possui arenas protegidas, salas de meditação, espaços de conjuração e ambientes nos quais os usuários podem praticar habilidades sob supervisão. Algumas instalações reproduzem condições ambientais específicas, permitindo treinamentos que seriam perigosos em outros locais da capital.</p>"
+    },
+    {
+     "nome": "O Museu das Origens",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Instituição dedicada à história natural e cosmológica. Seu acervo inclui fósseis de criaturas sobrenaturais, reconstruções de civilizações antigas, artefatos religiosos e representações das primeiras criações primordiais. Uma de suas maiores atrações é uma instalação que reproduz, através de luz e magia, diferentes interpretações sobre a Ruptura.</p>"
+    }
+   ]
+  },
+  {
+   "nome": "Comércio e Entretenimento",
+   "texto": "<p>É nesta região que a vida cotidiana da capital se torna mais evidente. Ruas movimentadas, cafés, cinemas, livrarias, restaurantes, bares e estabelecimentos noturnos permanecem abertos até altas horas, reunindo públicos provenientes de diferentes classes sociais.</p>",
+   "locais": [
+    {
+     "nome": "A Passagem Mercurial",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Principal centro comercial de Meridiana, construído sob uma sequência de grandes cúpulas de vidro. Abriga lojas de vestuário, livrarias, perfumarias, restaurantes e estabelecimentos especializados em produtos mágicos de uso cotidiano. Nas galerias superiores encontram-se pequenos ateliês e comerciantes independentes, enquanto as áreas centrais recebem exposições e apresentações artísticas.</p>"
+    },
+    {
+     "nome": "The Black Hour",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um bar de atmosfera intimista, conhecido por sua iluminação avermelhada, apresentações de jazz e uma extensa carta de bebidas provenientes das Raízes. Algumas de suas especialidades produzem efeitos sensoriais temporários, devidamente informados aos clientes. O estabelecimento recebe desde estudantes universitários até funcionários governamentais que desejam frequentar um ambiente menos cerimonial.</p>"
+    },
+    {
+     "nome": "The Seventh Sin",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma das casas noturnas mais populares da capital. Distribuída em diferentes andares, possui pistas de dança, camarotes, bares, áreas de convivência e apresentações que incorporam ilusões mágicas à música. Seu público é conhecido pela diversidade de espécies e estilos, embora as noites mais disputadas sejam reservadas mediante convites.</p>"
+    },
+    {
+     "nome": "O Teatro de Ónix",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma antiga casa de ópera posteriormente adaptada para receber espetáculos contemporâneos, concertos, peças teatrais e manifestações artísticas sobrenaturais. Determinadas produções utilizam encantamentos capazes de transformar o palco em paisagens tridimensionais. Seus camarotes são disputados pelas famílias mais influentes da capital.</p>"
+    },
+    {
+     "nome": "Café das Onze",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um pequeno café situado nas proximidades da Universidade, conhecido por permanecer aberto durante toda a madrugada. Suas mesas são ocupadas por estudantes, escritores, pesquisadores e profissionais que trabalham em horários pouco convencionais. Há estantes de livros usados, jogos de tabuleiro e uma tradição de deixar mensagens anônimas entre as páginas das obras disponíveis.</p>"
+    },
+    {
+     "nome": "A Casa das Pequenas Maravilhas",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma loja de antiguidades, curiosidades e objetos mágicos de procedência variada. Suas prateleiras abrigam caixas de música encantadas, espelhos, baralhos, relicários, brinquedos e peças adquiridas em expedições. O proprietário oferece avaliações particulares, embora a origem de determinados artigos seja conhecida apenas através das histórias de seus antigos donos.</p>"
+    },
+    {
+     "nome": "O Jardim das Lanternas",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um parque urbano atravessado por canais e pequenas pontes, iluminado ao anoitecer por centenas de lanternas suspensas. Possui áreas de caminhada, quiosques, espaços para piqueniques e embarcações utilizadas em passeios pelos canais. Durante festividades, os visitantes podem lançar lanternas encantadas contendo desejos ou dedicatórias.</p>"
+    },
+    {
+     "nome": "O Cinema Lumière",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um antigo cinema reformado que exibe produções cinematográficas de diferentes Raízes. Algumas salas utilizam projeções imersivas capazes de incorporar aromas, sensações térmicas e ilusões ambientais à experiência. Além das sessões convencionais, recebe festivais, estreias, mostras independentes e encontros com artistas.</p>"
+    }
+   ]
+  },
+  {
+   "nome": "A Coroa Baixa",
+   "texto": "<p>Abaixo dos grandes distritos da capital, estende-se uma região cuja realidade raramente aparece nas campanhas publicitárias da Sinarquia. Formada por bairros operários, construções antigas, mercados populares e instalações industriais, a Coroa Baixa abriga parte significativa dos trabalhadores responsáveis por sustentar a prosperidade de Meridiana.</p>",
+   "locais": [
+    {
+     "nome": "O Mercado das Últimas Horas",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um mercado popular instalado sob antigas arcadas ferroviárias. Funciona até a madrugada, oferecendo alimentos, roupas, ferramentas, ingredientes mágicos e mercadorias importadas por pequenos comerciantes. Nem todos os artigos possuem documentação regular, e determinados negociantes aceitam pagamentos através de favores ou serviços.</p>"
+    },
+    {
+     "nome": "O Pátio dos Deserdados",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma antiga praça industrial transformada em ponto de convivência comunitária. Seus muros são cobertos por pinturas, mensagens e manifestações artísticas frequentemente removidas pelas autoridades. Feiras independentes, apresentações musicais e reuniões de moradores ocorrem entre as construções abandonadas que cercam o pátio.</p>"
+    },
+    {
+     "nome": "A Estação Zero",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma estação desativada que já integrou a primeira rede de transporte subterrâneo de Meridiana. Parte de suas plataformas foi convertida informalmente em ateliês, estúdios musicais e espaços de reunião. Os túneis mais antigos permanecem interditados, embora histórias sobre suas extensões continuem circulando entre os moradores.</p>"
+    },
+    {
+     "nome": "O Fosso",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma antiga instalação esportiva utilizada atualmente para competições clandestinas, desafios físicos e confrontos entre praticantes de diferentes artes de combate. Nem todas as disputas envolvem manifestações sobrenaturais, e parte do público comparece exclusivamente para apostar ou assistir. Sua programação não possui reconhecimento oficial da Sinarquia.</p>"
+    },
+    {
+     "nome": "A Clínica da Misericórdia",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma pequena instituição mantida por profissionais voluntários e doações particulares. Atende principalmente aqueles que não conseguem arcar com os custos dos grandes centros médicos da capital, oferecendo cuidados básicos e acompanhamento de manifestações sobrenaturais. Seus recursos são limitados, mas o estabelecimento tornou-se indispensável à comunidade local.</p>"
+    }
+   ]
+  },
+  {
+   "nome": "Estações, Templos e Arredores",
+   "texto": "",
+   "locais": [
+    {
+     "nome": "O Terminal das Raízes",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>A principal estação de travessia entre Eden e os demais mundos. Seu grande salão abriga plataformas de passagem, postos de fiscalização, serviços de transporte, áreas de espera e estabelecimentos comerciais. Cada portal possui condições específicas de funcionamento, e determinadas viagens exigem documentação, autorizações ou agendamento prévio.</p>"
+    },
+    {
+     "nome": "O Panteão das Autoridades",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um complexo religioso composto por santuários dedicados às Divindades reconhecidas. Seus visitantes podem realizar oferendas, consultar sacerdotes, participar de cerimônias ou procurar orientação acerca de seus vínculos divinos. Nem todas as manifestações religiosas praticadas no Panteão recebem a mesma consideração por parte das autoridades edenianas.</p>"
+    },
+    {
+     "nome": "O Cemitério de Santa Eternidade",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um extenso cemitério situado nas colinas que cercam a capital. Mausoléus aristocráticos, sepulturas comuns, jardins memoriais e capelas ocupam diferentes setores do território. Alguns espaços são preparados para cerimônias de despedida espiritual, embora a passagem direta para Netherys não esteja ao alcance de todos os visitantes.</p>"
+    },
+    {
+     "nome": "O Bosque de Ébano",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Uma reserva florestal preservada nos arredores de Meridiana. Trilhas, lagos, antigas construções e clareiras utilizadas para atividades recreativas encontram-se distribuídos entre suas regiões acessíveis. As áreas mais afastadas abrigam espécies sobrenaturais e manifestações naturais que justificam a realização de expedições acompanhadas.</p>"
+    },
+    {
+     "nome": "A Represa dos Espelhos",
+     "destaque": false,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Um grande reservatório de águas escuras, cercado por montanhas e propriedades de veraneio. Durante o verão, recebe visitantes interessados em natação, navegação, piqueniques e pequenas celebrações. Suas margens mais afastadas são procuradas por aqueles que desejam escapar temporariamente da agitação da capital.</p>"
+    },
+    {
+     "nome": "O Empíreo",
+     "destaque": true,
+     "link": "",
+     "imagem": "",
+     "texto": "<p>Morada das seis naturezas primordiais, situada em um plano de existência independente das estruturas convencionais de Eden. Seu acesso não está disponível à circulação pública. As audiências e demais possibilidades de ingresso dependem exclusivamente das circunstâncias estabelecidas pelas entidades e pelas narrações.</p>"
+    }
+   ]
+  }
+ ]
+}
