@@ -98,7 +98,7 @@ content:
     - name: botoes
       label: Botões
       type: object
-      fields: &id003
+      fields: &id005
       - *id001
       - *id002
       list:
@@ -497,6 +497,121 @@ content:
           type: rich-text
           options:
             format: html
+    - name: territorios
+      label: Categoria de territórios
+      fields:
+      - name: nome
+        label: Nome da categoria
+        type: string
+      - name: itens
+        label: Territórios
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.nome}'
+        fields:
+        - name: slug
+          label: Endereço (não mude)
+          type: string
+        - name: nome
+          label: Nome
+          type: string
+        - name: epiteto
+          label: Epíteto
+          type: string
+        - name: lema
+          label: Assinatura em inglês
+          type: string
+        - &id003
+          name: link
+          label: Link do GIF horizontal
+          type: string
+        - &id004
+          name: imagem
+          label: Ou envie o arquivo
+          type: image
+        - name: texto
+          label: Descrição completa
+          type: rich-text
+          options:
+            format: html
+    - name: mapa
+      label: Cartões da Ambientação
+      fields:
+      - name: territorios
+        label: Territórios (nome do arquivo)
+        type: string
+        list: true
+- name: locais
+  label: 'Ambientação: territórios e locais'
+  type: collection
+  path: dados/locais
+  format: json
+  filename: '{primary}.json'
+  view:
+    primary: nome
+    fields:
+    - nome
+    - subtitulo
+  fields:
+  - name: nome
+    label: Nome
+    type: string
+  - name: subtitulo
+    label: Subtítulo
+    type: string
+  - name: lema
+    label: Assinatura em inglês
+    type: string
+  - *id003
+  - *id004
+  - name: intro
+    label: Introdução
+    type: rich-text
+    options:
+      format: html
+  - name: distritos
+    label: Distritos
+    type: object
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.nome}'
+    fields:
+    - name: nome
+      label: Nome (deixe vazio se não houver divisão)
+      type: string
+    - name: texto
+      label: Texto do distrito
+      type: rich-text
+      options:
+        format: html
+    - name: locais
+      label: Locais
+      type: object
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.nome}'
+      fields:
+      - name: nome
+        label: Nome
+        type: string
+      - name: destaque
+        label: Ponto importante (com GIF lateral)
+        type: boolean
+      - name: link
+        label: Link do GIF lateral
+        type: string
+      - name: imagem
+        label: Ou envie o arquivo
+        type: image
+      - name: texto
+        label: Descrição
+        type: rich-text
+        options:
+          format: html
 - name: familias
   label: Famílias
   type: file
@@ -589,7 +704,7 @@ content:
     - name: itens
       label: Submenu
       type: object
-      fields: *id003
+      fields: *id005
       list:
         collapsible:
           collapsed: true
@@ -601,7 +716,7 @@ content:
   - name: rodape
     label: Links do rodapé
     type: object
-    fields: *id003
+    fields: *id005
     list:
       collapsible:
         collapsed: true
