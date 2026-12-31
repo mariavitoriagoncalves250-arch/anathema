@@ -1,0 +1,551 @@
+media:
+  input: midia
+  output: /midia
+  categories:
+  - image
+content:
+- name: inicio
+  label: Página inicial
+  type: file
+  path: dados/inicio.json
+  format: json
+  fields:
+  - name: vitral
+    label: Arte dos vitrais
+    type: image
+  - name: titulo
+    label: Título
+    type: string
+  - name: subtitulo
+    label: Subtítulo
+    type: string
+  - name: slogan
+    label: Slogan
+    type: string
+  - name: atalhos
+    label: Seis atalhos
+    type: object
+    fields:
+    - name: numero
+      label: Número
+      type: string
+    - &id001
+      name: nome
+      label: Nome
+      type: string
+    - &id002
+      name: destino
+      label: Destino (endereço da página)
+      type: string
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.nome}'
+  - name: intro
+    label: Introdução
+    type: object
+    fields:
+    - name: rotulo
+      label: Rótulo
+      type: string
+    - name: titulo
+      label: Título
+      type: string
+    - name: texto
+      label: Texto
+      type: rich-text
+      options:
+        format: html
+  - name: hierarquia
+    label: Hierarquia
+    type: object
+    fields:
+    - name: rotulo
+      label: Rótulo
+      type: string
+    - name: titulo
+      label: Título
+      type: string
+    - name: itens
+      label: Linhas
+      type: object
+      fields:
+      - name: numero
+        label: Número
+        type: string
+      - *id001
+      - *id002
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.nome}'
+  - name: matriz
+    label: A Matriz
+    type: object
+    fields:
+    - name: imagem
+      label: Imagem
+      type: image
+    - name: rotulo
+      label: Rótulo
+      type: string
+    - name: titulo
+      label: Título
+      type: string
+    - name: texto
+      label: Texto
+      type: text
+    - name: botoes
+      label: Botões
+      type: object
+      fields: &id003
+      - *id001
+      - *id002
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.nome}'
+  - name: familias
+    label: Bloco das famílias
+    type: object
+    fields:
+    - name: rotulo
+      label: Rótulo
+      type: string
+    - name: titulo
+      label: Título
+      type: string
+  - name: portas
+    label: Três portais
+    type: object
+    fields:
+    - name: titulo
+      label: Título
+      type: string
+    - name: texto
+      label: Texto
+      type: string
+    - name: destino
+      label: Destino
+      type: string
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.titulo}'
+- name: paginas
+  label: Páginas
+  type: collection
+  path: dados/paginas
+  format: json
+  filename: '{primary}.json'
+  view:
+    primary: titulo
+    fields:
+    - titulo
+    - rotulo
+  fields:
+  - name: titulo
+    label: Título
+    type: string
+  - name: rotulo
+    label: Rótulo acima do título
+    type: string
+  - name: chamada
+    label: Frase de abertura
+    type: string
+  - name: banner
+    label: Banner
+    type: image
+  - name: blocos
+    label: Conteúdo
+    type: block
+    list: true
+    blocks:
+    - name: texto
+      label: Texto
+      fields:
+      - name: html
+        label: Texto
+        type: rich-text
+        options:
+          format: html
+    - name: perfis
+      label: Perfis
+      fields:
+      - name: estilo
+        label: Símbolo da moldura
+        type: select
+        options:
+          values:
+          - prim
+          - pot
+          - anc
+          - sup
+          - men
+          - npc
+      - name: indice
+        label: Mostrar índice de nomes
+        type: boolean
+      - name: lista
+        label: Perfis
+        type: object
+        fields:
+        - name: nome
+          label: Nome
+          type: string
+        - name: epiteto
+          label: Autoridade / epíteto
+          type: string
+        - name: ator
+          label: Photo player
+          type: string
+        - name: legenda
+          label: Legenda do retrato (opcional)
+          type: string
+        - name: retrato
+          label: Retrato ou GIF
+          type: image
+        - name: texto
+          label: Texto
+          type: rich-text
+          options:
+            format: html
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.nome}'
+    - name: imagem
+      label: Imagem
+      fields:
+      - name: imagem
+        label: Imagem
+        type: image
+      - name: legenda
+        label: Legenda
+        type: string
+    - name: nota
+      label: Nota
+      fields:
+      - name: selo
+        label: Selo
+        type: string
+      - name: texto
+        label: Texto
+        type: text
+    - name: cronologia
+      label: Cronologia
+      fields:
+      - name: itens
+        label: Eventos
+        type: object
+        fields:
+        - name: numero
+          label: Número
+          type: string
+        - name: titulo
+          label: Título
+          type: string
+        - name: texto
+          label: Texto
+          type: rich-text
+          options:
+            format: html
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.numero} {fields.titulo}'
+    - name: expansiveis
+      label: Itens expansíveis
+      fields:
+      - name: itens
+        label: Itens
+        type: object
+        fields:
+        - name: numero
+          label: Número
+          type: string
+        - name: titulo
+          label: Título
+          type: string
+        - name: texto
+          label: Texto
+          type: rich-text
+          options:
+            format: html
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.titulo}'
+    - name: abas
+      label: Abas
+      fields:
+      - name: abas
+        label: Abas
+        type: object
+        fields:
+        - name: titulo
+          label: Título da aba
+          type: string
+        - name: html
+          label: Texto
+          type: rich-text
+          options:
+            format: html
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.titulo}'
+    - name: genealogia
+      label: Genealogia
+      fields:
+      - name: vinculos
+        label: Vínculos
+        type: object
+        fields:
+        - name: pais
+          label: Origem
+          type: string
+          list: true
+        - name: tipo
+          label: Tipo
+          type: select
+          options:
+            values:
+            - concebida
+            - constituida
+            - germinada
+            - emanada
+        - name: filhos
+          label: Descendentes
+          type: string
+          list: true
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.filhos}'
+    - name: glossario
+      label: Glossário
+      fields:
+      - name: termos
+        label: Termos
+        type: object
+        fields:
+        - name: termo
+          label: Termo
+          type: string
+        - name: definicao
+          label: Definição
+          type: text
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.termo}'
+    - name: links
+      label: Links
+      fields:
+      - name: estilo
+        label: Estilo
+        type: select
+        options:
+          values:
+          - portals
+          - roots
+      - name: itens
+        label: Links
+        type: object
+        fields:
+        - name: nome
+          label: Nome
+          type: string
+        - name: texto
+          label: Descrição
+          type: string
+        - name: destino
+          label: Destino
+          type: string
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.nome}'
+    - name: escada
+      label: Hierarquia
+      fields:
+      - name: itens
+        label: Degraus
+        type: object
+        fields:
+        - name: nome
+          label: Nome
+          type: string
+        - name: detalhe
+          label: Detalhe
+          type: string
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.nome}'
+    - name: presencas
+      label: Dois círculos
+      fields:
+      - name: itens
+        label: Círculos
+        type: object
+        fields:
+        - name: titulo
+          label: Título
+          type: string
+        - name: texto
+          label: Texto
+          type: text
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.titulo}'
+    - name: ficha_poder
+      label: Ficha de poder
+      fields:
+      - name: campos
+        label: Campos
+        type: string
+        list: true
+      - name: estagios
+        label: Estágios
+        type: object
+        fields:
+        - name: nome
+          label: Nome
+          type: string
+        - name: texto
+          label: Texto
+          type: text
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{fields.nome}'
+    - name: filtro
+      label: Campo de busca
+      fields:
+      - name: rotulo
+        label: Texto do campo
+        type: string
+    - name: npcs_das_familias
+      label: NPCs das famílias (automático)
+      fields:
+      - name: nota
+        label: Deixe em branco
+        type: string
+    - name: vagas
+      label: Tabela de vagas (automática)
+      fields:
+      - name: nota
+        label: Deixe em branco
+        type: string
+    - name: casas
+      label: Lista das famílias (automática)
+      fields:
+      - name: nota
+        label: Deixe em branco
+        type: string
+- name: familias
+  label: Famílias
+  type: file
+  path: dados/familias.json
+  format: json
+  fields:
+  - name: familias
+    label: Famílias
+    type: object
+    fields:
+    - name: slug
+      label: Endereço (não mude)
+      type: string
+    - name: nome
+      label: Nome
+      type: string
+    - name: raiz
+      label: Raiz
+      type: string
+    - name: simbolo
+      label: Símbolo próprio (opcional)
+      type: image
+    - name: vagas
+      label: Vagas
+      type: string
+    - name: historia
+      label: História
+      type: rich-text
+      options:
+        format: html
+    - name: integrantes
+      label: Integrantes
+      type: object
+      fields:
+      - name: nome
+        label: Nome
+        type: string
+      - name: papel
+        label: Papel
+        type: string
+      - name: ator
+        label: Photo player
+        type: string
+      - name: legenda
+        label: Legenda do retrato (opcional)
+        type: string
+      - name: retrato
+        label: Retrato ou GIF
+        type: image
+      - name: texto
+        label: Texto
+        type: rich-text
+        options:
+          format: html
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.nome}'
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.nome}'
+- name: site
+  label: Menu e rodapé
+  type: file
+  path: dados/site.json
+  format: json
+  fields:
+  - name: marca
+    label: Nome no topo
+    type: string
+  - name: subtitulo
+    label: Subtítulo
+    type: string
+  - name: slogan
+    label: Slogan
+    type: string
+  - name: menu
+    label: Menu
+    type: object
+    fields:
+    - *id001
+    - *id002
+    - name: itens
+      label: Submenu
+      type: object
+      fields: *id003
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{fields.nome}'
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.nome}'
+  - name: rodape
+    label: Links do rodapé
+    type: object
+    fields: *id003
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{fields.nome}'
