@@ -1,67 +1,65 @@
 {
- "titulo": "Cronologia",
- "rotulo": "O Universo",
- "chamada": "",
- "banner": "",
- "blocos": [
-  {
-   "_block": "texto",
-   "html": "<p>Os acontecimentos da Primeira Era, na ordem em que as tradições os relatam.</p>\n"
-  },
-  {
-   "_block": "cronologia",
-   "itens": [
+  "titulo": "Cronologia",
+  "rotulo": "O Universo",
+  "blocos": [
     {
-     "numero": "I",
-     "titulo": "A primeira convivência",
-     "texto": "<p>Destino e Realidade aproximaram-se afetivamente, enquanto Alma e Fim desenvolveram uma intimidade própria. Ordem e Caos, desde o início, alternaram hostilidade e fascinação. Antes da matéria organizada, os seis aprenderam a reconhecer-se através de seus contrastes. Suas relações não foram o resultado de uma sociedade anterior: foram parte da origem de tudo aquilo que posteriormente chamariam de sociedade.</p>"
+      "html": "<p>Os acontecimentos da Primeira Era, na ordem em que as tradições os relatam.</p>\n",
+      "_block": "texto"
     },
     {
-     "numero": "II",
-     "titulo": "A Primeira Promessa",
-     "texto": "<p>Destino prometeu à Realidade um reencontro. Para que uma promessa pudesse possuir um antes e um depois, a continuidade tornou-se possível. Da união entre manifestação e causalidade surgiu o Tempo. Aevran, concebido naquela relação e nascido após seu rompimento, herdaria uma profunda ligação com essa primeira criação.</p>"
-    },
-    {
-     "numero": "III",
-     "titulo": "O Primeiro Refúgio",
-     "texto": "<p>Realidade ressentiu-se da tendência de Destino de antecipar e condicionar suas criações. Aproximou-se secretamente de Ordem, e os dois estabeleceram um lugar próprio, anterior aos demais mundos: o Espaço e a primeira Raiz. Ilyr foi concebido nessa relação. A revelação da traição alterou definitivamente o equilíbrio entre os três.</p>"
-    },
-    {
-     "numero": "IV",
-     "titulo": "Os primeiros mundos",
-     "texto": "<p>Realidade manifestou matéria e energia; Ordem estabeleceu coerência; Caos introduziu movimento, variação e possibilidade; Fim tornou possível a dissolução. Dessa interação surgiram elementos e diferentes Raízes. A relação entre Realidade e Ordem começou a deteriorar-se, enquanto as novas criações tornavam-se progressivamente mais complexas.</p>"
-    },
-    {
-     "numero": "V",
-     "titulo": "A primeira confrontação",
-     "texto": "<p>A oposição entre Ordem e Caos deu origem à Magia, uma forma de transgressão estruturada. A hostilidade transformou-se em intimidade, contribuindo para o fim da relação anterior de Ordem com Realidade. Vespera seria concebida depois do surgimento da magia. As Potestades começaram a manifestar-se em momentos distintos dessas primeiras eras, não como uma geração simultânea.</p>"
-    },
-    {
-     "numero": "VI",
-     "titulo": "A primeira vida",
-     "texto": "<p>Alma e Realidade desenvolveram uma relação amorosa e criaram existências dotadas de essência individual, independentes de seus criadores. Naquele momento, a morte ainda não constituía uma condição natural. Alma envolveu-se profundamente com suas criaturas; Fim, cuja natureza representava o encerramento, passou a ressentir-se de uma criação que parecia excluí-lo.</p>"
-    },
-    {
-     "numero": "VII",
-     "titulo": "A primeira morte",
-     "texto": "<p>Fim matou deliberadamente uma criatura amada por Alma, inaugurando a morte e o conflito entre as existências superiores. Alma preservou sua essência; Realidade reagiu com indignação. Ordem posteriormente organizou a mortalidade como condição natural. Neral nasceu da primeira morte, sem ser a própria criatura falecida nem filho biológico de Fim.</p>"
-    },
-    {
-     "numero": "VIII",
-     "titulo": "O primeiro plano espiritual",
-     "texto": "<p>Alma e Realidade criaram um plano para a preservação das consciências desencarnadas, em meio a uma trégua com Fim. A morte física deixou de significar necessariamente o desaparecimento da individualidade. Serevan seria constituído por Alma para lidar com as existências espirituais. O plano evoluiria até o atual Netherys.</p>"
-    },
-    {
-     "numero": "IX",
-     "titulo": "Os sonhos",
-     "texto": "<p>Alma e Caos exploraram a capacidade da consciência de experimentar possibilidades que não dependiam da realidade física. Os sonhos constituíram novas formas de existência e permitiram o nascimento de manifestações autônomas.</p>"
-    },
-    {
-     "numero": "X–XI",
-     "titulo": "Humanidade e sobrenatural",
-     "texto": "<p>Alma e Realidade criaram a humanidade, com contribuições indiretas dos outros quatro. O sobrenatural, anterior aos humanos, diversificou-se em novas espécies, linhagens, híbridos e fenômenos.</p>"
+      "itens": [
+        {
+          "numero": "I",
+          "titulo": "A Primeira Convivência",
+          "texto": "<p></p>"
+        },
+        {
+          "numero": "II",
+          "titulo": "A Primeira Promessa",
+          "texto": "<p></p>"
+        },
+        {
+          "numero": "III",
+          "titulo": "O Primeiro Refúgio",
+          "texto": "<p></p>"
+        },
+        {
+          "numero": "IV",
+          "titulo": "As Primeiras Raízes",
+          "texto": "<p></p>"
+        },
+        {
+          "numero": "V",
+          "titulo": "O Primeiro Confronto",
+          "texto": "<p></p>"
+        },
+        {
+          "numero": "VI",
+          "titulo": "A Primeira Vida",
+          "texto": "<p></p>"
+        },
+        {
+          "numero": "VII",
+          "titulo": "A Primeira Morte",
+          "texto": "<p></p>"
+        },
+        {
+          "numero": "VIII",
+          "titulo": "O Primeiro Plano Espiritual",
+          "texto": "<p></p>"
+        },
+        {
+          "numero": "IX",
+          "titulo": "Os Sonhos",
+          "texto": "<p></p>"
+        },
+        {
+          "numero": "X–XI",
+          "titulo": "Humanidade e Sobrenatural",
+          "texto": "<p></p><p></p>"
+        }
+      ],
+      "_block": "cronologia"
     }
-   ]
-  }
- ]
+  ]
 }
