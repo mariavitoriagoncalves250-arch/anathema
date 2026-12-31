@@ -1,41 +1,35 @@
 {
- "titulo": "Hierarquia Cosmológica",
- "rotulo": "O Universo",
- "chamada": "",
- "banner": "",
- "blocos": [
-  {
-   "_block": "escada",
-   "itens": [
+  "titulo": "Hierarquia Cosmológica",
+  "rotulo": "O Universo",
+  "blocos": [
     {
-     "nome": "A Origem e O Indiviso",
-     "detalhe": "fora da escala divina"
-    },
-    {
-     "nome": "Seis Primordiais",
-     "detalhe": "fundamentos da existência"
-    },
-    {
-     "nome": "Oito Potestades",
-     "detalhe": "naturezas autônomas malignas"
-    },
-    {
-     "nome": "Quinze Divindades Ancestrais",
-     "detalhe": "alcance cosmológico"
-    },
-    {
-     "nome": "Quinze Divindades Superiores",
-     "detalhe": "autoridades específicas"
-    },
-    {
-     "nome": "Três Divindades Menores",
-     "detalhe": "posição inferior na hierarquia"
+      "itens": [
+        {
+          "nome": "A Origem e O Indiviso",
+          "detalhe": "fora da escala divina"
+        },
+        {
+          "nome": "Seis Primordiais",
+          "detalhe": "fundamentos da existência"
+        },
+        {
+          "nome": "Oito Potestades",
+          "detalhe": "naturezas autônomas malignas"
+        },
+        {
+          "nome": "Quinze Divindades Ancestrais",
+          "detalhe": "alcance cosmológico"
+        },
+        {
+          "nome": "Quinze Divindades Superiores",
+          "detalhe": "autoridades específicas"
+        },
+        {
+          "nome": "Três Divindades Menores",
+          "detalhe": "posição inferior na hierarquia"
+        }
+      ],
+      "_block": "escada"
     }
-   ]
-  },
-  {
-   "_block": "texto",
-   "html": "<table><tr><th>Degrau</th><th>Categoria</th><th>Natureza</th></tr><tr><td>Fora da escala divina</td><td>A Origem e O Indiviso</td><td>Duas Presenças anteriores à existência organizada; condição atual desconhecida.</td></tr><tr><td>1</td><td>Seis Primordiais</td><td>Fundamentos da existência; Caos e Destino têm potência superior aos demais quatro, não autoridade governamental sobre eles.</td></tr><tr><td>2</td><td>Oito Potestades</td><td>Naturezas autônomas malignas, superiores às divindades, sem hierarquia fixa interna.</td></tr><tr><td>3</td><td>Divindades Ancestrais (15)</td><td>Autoridades divinas de alcance cosmológico.</td></tr><tr><td>4</td><td>Divindades Superiores (15)</td><td>Autoridades divinas específicas.</td></tr><tr><td>5</td><td>Divindades Menores (3)</td><td>Autoridades de posição hierárquica inferior, sem que isso determine idade ou valor moral.</td></tr><tr><td>Outras naturezas</td><td>Mortais, espécies sobrenaturais, híbridos, feiticeiros etc.</td><td>Diversidade de origens e condições; não uma classificação uniforme de poder.</td></tr></table>\n<p>A hierarquia cosmológica é independente da posição política. Um Grão-Soberano não é automaticamente superior a uma divindade. Diferenciar natureza essencial, autoridade exercida, capacidade de manifestação e cargo político.</p>\n"
-  }
- ]
+  ]
 }
