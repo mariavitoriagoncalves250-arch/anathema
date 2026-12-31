@@ -3,6 +3,8 @@ var view=document.getElementById('view'),cache={},SITE,FAM;
 var $=function(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
 var slug=function(t){return String(t).replace(/’/g,'').replace(/ḫ/g,'h').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9_]+/g,'-').replace(/^-+|-+$/g,'')};
 var path=function(p){return $(String(p||'').replace(/^\//,''))};
+var src=function(u){return path(String(u||'').trim().replace(/\.gifv(?=$|\?)/i,'.gif'))};
+var pic=function(cls,u,alt){return '<div class="'+cls+'">'+(u?'<img src="'+src(u)+'" alt="'+$(alt)+'" referrerpolicy="no-referrer">':'')+'</div>'};
 var motif=function(p){var m=/b-(\w+)\.svg$/.exec(p||'');return m?'an-m-'+m[1]:''};
 var L=function(a){return (a||[])};
 var to=function(d){return /^(https?:|mailto:|#)/.test(d||'')?$(d):'#/'+$(d)};
@@ -17,7 +19,7 @@ function rich(h){var d=document.createElement('div');d.innerHTML=h||'';
  d.querySelectorAll('h2,h3,h4').forEach(function(x){if(!x.id)x.id=slug(x.textContent)});
  return d.innerHTML.trim()}
 function card(p,cat){var id=slug(p.nome),ep=p.epiteto||p.papel;
- return '<article class="an-entity an-'+cat+'" id="'+id+'" data-name="'+id+'"><figure><div class="an-portrait">'+(p.link||p.retrato?'<img src="'+path(String(p.link||p.retrato).trim())+'" alt="'+$(p.nome)+'" referrerpolicy="no-referrer">':'')+'</div><figcaption>'+(p.ator?'Photo player<br><b>'+$(p.ator)+'</b>':$(p.legenda||'Retrato'))+'</figcaption></figure><div><h3>'+$(p.nome)+'</h3>'+(ep?'<p class="an-epithet">'+$(ep)+'</p>':'')+rich(p.texto)+'</div></article>'}
+ return '<article class="an-entity an-'+cat+'" id="'+id+'" data-name="'+id+'"><figure><div class="an-portrait">'+(p.link||p.retrato?'<img src="'+src(p.link||p.retrato)+'" alt="'+$(p.nome)+'" referrerpolicy="no-referrer">':'')+'</div><figcaption>'+(p.ator?'Photo player<br><b>'+$(p.ator)+'</b>':$(p.legenda||'Retrato'))+'</figcaption></figure><div><h3>'+$(p.nome)+'</h3>'+(ep?'<p class="an-epithet">'+$(ep)+'</p>':'')+rich(p.texto)+'</div></article>'}
 var PERFIS=['primordiais','potestades','divindades-ancestrais','divindades-superiores','divindades-menores'];
 var LAB={concebida:'concepção',emanada:'emanação',germinada:'germinação',constituida:'criação deliberada'};
 function where(){return Promise.all(PERFIS.map(function(s){return get('paginas/'+s).then(function(p){return[s,p]},function(){return null})})).then(function(a){var w={};a.forEach(function(x){if(x)L(x[1].blocos).forEach(function(b){if(b._block==='perfis')L(b.lista).forEach(function(p){w[slug(p.nome)]=x[0]})})});return w})}
@@ -41,13 +43,14 @@ var B={
  filtro:function(b){return '<input class="an-filter" data-filter=".an-entity" aria-label="'+$(b.rotulo)+'" placeholder="'+$(b.rotulo)+'">'},
  npcs_das_familias:function(){return FAM.map(function(f){return L(f.integrantes).map(function(m){return card(Object.assign({},m,{papel:(m.papel||'')+' · '+f.nome}),'npc')}).join('')}).join('')},
  vagas:function(){return table([['Família','Vagas previstas']].concat(FAM.map(function(f){return[f.nome,f.vagas]})))},
+ zona:function(b){var id=slug(b.titulo||'');return '<section class="an-zone"><h2 id="'+id+'">'+$(b.titulo)+'</h2>'+(b.subtitulo?'<p class="an-zsub">'+$(b.subtitulo)+'</p>':'')+(b.lema?'<p class="an-zmotto">'+$(b.lema)+'</p>':'')+pic('an-banner an-gif',b.link||b.imagem,b.titulo)+'<div class="an-ztext">'+rich(b.texto)+'</div>'+L(b.locais).map(function(l){return '<article class="an-spot">'+pic('an-shot',l.link||l.imagem,l.nome)+'<div><h3 id="'+slug(id+' '+(l.nome||''))+'">'+$(l.nome)+'</h3>'+rich(l.texto)+'</div></article>'}).join('')+'</section>'},
  casas:function(){return '<nav class="an-houses">'+FAM.map(function(f){return '<a href="#/'+$(f.slug)+'"><i>'+$(crest(f))+'</i><b>'+$(f.nome)+'</b><span>'+$(f.raiz)+'</span></a>'}).join('')+'</nav>'}
 };
 function chapter(s){var out='';SITE.menu.forEach(function(m){var c=L(m.itens),i=c.map(function(x){return x.destino}).indexOf(s);if(i<0||out)return;
  var a=function(j,t){return c[j]?'<a href="'+to(c[j].destino)+'">'+t+'<b>'+$(c[j].nome)+'</b></a>':''};out='<nav class="an-chapter">'+a(i-1,'Anterior')+a(i+1,'Próximo')+'</nav>'});return out}
 function frame(s,P,html){return '<div class="an-page"><header class="an-phead"><p class="an-kicker">'+$(P.rotulo)+'</p><h1>'+$(P.titulo)+'</h1>'+(P.chamada?'<p class="an-lead">'+$(P.chamada)+'</p>':'')+'<i class="an-div"></i></header><details class="an-toc"><summary>Índice desta página</summary><div data-toc></div></details><div class="an-text">'+html+'</div>'+chapter(s)+'</div>'}
 function familia(f){var n=L(f.integrantes);
- return {rotulo:'As Grandes Famílias · '+f.raiz,titulo:f.nome,html:'<div class="an-crest"><span>'+$(crest(f))+'</span></div>'+table([['Raiz de origem','Integrantes conhecidos'],[f.raiz,String(n.length)]])+H('História','historia')+rich(f.historia)+H('Integrantes')+n.map(function(m){return card(m,'npc')}).join('')+H('Genealogia')+'<figure class="an-tree an-concebida"><div><span>'+$(f.nome)+'</span></div><i></i><div>'+n.map(function(m){return '<a href="#'+slug(m.nome)+'">'+$(m.nome)+'</a>'}).join('')+'</div></figure><p class="an-caption">Os vínculos entre os integrantes estão descritos em cada perfil.</p>'+H('Vagas jogáveis','vagas')+'<aside class="an-note"><span class="an-seal">Vagas</span><p>'+$(f.vagas)+'</p></aside>'}}
+ return {rotulo:'As Grandes Famílias · '+f.raiz,titulo:f.nome,html:(f.banner_link?pic('an-banner an-gif',f.banner_link,f.nome):'')+'<div class="an-crest"><span>'+$(crest(f))+'</span></div>'+table([['Raiz de origem','Integrantes conhecidos'],[f.raiz,String(n.length)]])+H('História','historia')+rich(f.historia)+H('Integrantes')+n.map(function(m){return card(m,'npc')}).join('')+H('Genealogia')+'<figure class="an-tree an-concebida"><div><span>'+$(f.nome)+'</span></div><i></i><div>'+n.map(function(m){return '<a href="#'+slug(m.nome)+'">'+$(m.nome)+'</a>'}).join('')+'</div></figure><p class="an-caption">Os vínculos entre os integrantes estão descritos em cada perfil.</p>'+H('Vagas jogáveis','vagas')+'<aside class="an-note"><span class="an-seal">Vagas</span><p>'+$(f.vagas)+'</p></aside>'}}
 function symbol(f){if(f.simbolo)return '<svg viewBox="0 0 120 170" aria-hidden="true">'+window.QUADRO+'<image href="'+path(f.simbolo)+'" x="24" y="56" width="72" height="80"/></svg>';
  return window.SIMBOLOS[f.slug]||'<svg viewBox="0 0 120 170" aria-hidden="true">'+window.QUADRO+'</svg>'}
 function home(d){
@@ -71,7 +74,7 @@ function go(){var h=location.hash;if(h&&h.indexOf('#/')!==0)return;var p=h.slice
  if(s==='inicio')return get('inicio').then(function(d){done(home(d))});
  if(f){var P=familia(f);return done(frame(s,P,P.html))}
  get('paginas/'+s).then(function(P){var need=L(P.blocos).some(function(b){return b._block==='genealogia'});
-  return (need?where():Promise.resolve({})).then(function(w){done(frame(s,P,(P.banner?'<div class="an-banner '+motif(P.banner)+'" role="presentation" style="background-image:url(\''+path(P.banner)+'\')"></div>':'')+L(P.blocos).map(function(b){return B[b._block]?B[b._block](b,{where:w}):''}).join('')))})
+  return (need?where():Promise.resolve({})).then(function(w){done(frame(s,P,(P.banner_link?pic('an-banner an-gif',P.banner_link,P.titulo):P.banner?'<div class="an-banner '+motif(P.banner)+'" role="presentation" style="background-image:url(\''+path(P.banner)+'\')"></div>':'')+L(P.blocos).map(function(b){return B[b._block]?B[b._block](b,{where:w}):''}).join('')))})
  },function(){delete cache['paginas/'+s];done(frame(s,{rotulo:'',titulo:'Página não encontrada'},''))})}
 Promise.all([get('site'),get('familias')]).then(function(r){SITE=r[0];FAM=L(r[1].familias);FAM.forEach(function(f){f.nome=f.nome||'';f.slug=f.slug||slug(f.nome)});shellData();addEventListener('hashchange',go);go()}).catch(function(){view.innerHTML='<p style="text-align:center;padding:80px 20px">Não foi possível carregar os dados do site. Confira se o último arquivo editado em "dados" está correto.</p>'});
 })();

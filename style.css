@@ -77,3 +77,13 @@ figure{margin:0}figcaption,.an-caption{text-align:center;font-style:italic;font-
 @media(max-width:760px){.an-tsub{font-size:11px;letter-spacing:.32em;padding-left:.32em;white-space:nowrap}.an-kicker{letter-spacing:.24em}}
 
 .an-banner{display:block}
+.an-gif{position:relative;overflow:hidden;background:url(assets/sigil.svg) center/90px no-repeat,radial-gradient(ellipse at 50% 30%,#24101a,#060406 70%)}
+.an-gif img,.an-shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.75) contrast(1.05)}
+.an-zone{padding:30px 0 40px;border-bottom:1px solid #827d8740;scroll-margin-top:70px}.an-zone>h2{text-align:center;margin:30px 0 6px}
+.an-zsub,.an-zmotto{text-align:center;margin:0}.an-zsub{font:13px var(--d);letter-spacing:.3em;text-transform:uppercase;color:var(--hl)}.an-zmotto{font-style:italic;color:var(--s);margin:6px 0 26px}
+.an-ztext{max-width:720px;margin:auto}
+.an-spot{display:grid;grid-template-columns:280px 1fr;gap:34px;align-items:start;margin-top:44px;scroll-margin-top:70px}.an-spot h3{margin-top:0}
+.an-spot:nth-of-type(even){grid-template-columns:1fr 280px}.an-spot:nth-of-type(even)>.an-shot{order:2}
+.an-shot{position:relative;overflow:hidden;aspect-ratio:4/5;border:1px solid #827d8799;outline:1px solid #827d8744;outline-offset:7px;background:url(assets/sigil.svg) center/64px no-repeat,radial-gradient(ellipse at 50% 30%,#24101a,#060406 70%)}
+@media(max-width:760px){.an-spot,.an-spot:nth-of-type(even){grid-template-columns:1fr}.an-spot:nth-of-type(even)>.an-shot{order:0}.an-gif{aspect-ratio:16/9}}
+@media(min-width:1101px) and (max-width:1500px){.an-head{padding:0 18px;gap:10px}.an-brand{letter-spacing:.25em}.an-nav a{padding:18px 7px;font-size:11px;letter-spacing:.09em}}

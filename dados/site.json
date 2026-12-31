@@ -119,6 +119,11 @@
    ]
   },
   {
+   "nome": "Ambientação",
+   "destino": "ambientacao",
+   "itens": []
+  },
+  {
    "nome": "Famílias",
    "destino": "familias",
    "itens": [
@@ -175,6 +180,11 @@
      "destino": "markovic"
     }
    ]
+  },
+  {
+   "nome": "Sociedades",
+   "destino": "sociedades-secretas",
+   "itens": []
   },
   {
    "nome": "Sistemas",
