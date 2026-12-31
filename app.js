@@ -17,7 +17,7 @@ function rich(h){var d=document.createElement('div');d.innerHTML=h||'';
  d.querySelectorAll('h2,h3,h4').forEach(function(x){if(!x.id)x.id=slug(x.textContent)});
  return d.innerHTML.trim()}
 function card(p,cat){var id=slug(p.nome),ep=p.epiteto||p.papel;
- return '<article class="an-entity an-'+cat+'" id="'+id+'" data-name="'+id+'"><figure><div class="an-portrait">'+(p.retrato?'<img src="'+path(p.retrato)+'" alt="'+$(p.nome)+'">':'')+'</div><figcaption>'+(p.ator?'Photo player<br><b>'+$(p.ator)+'</b>':$(p.legenda||'Retrato'))+'</figcaption></figure><div><h3>'+$(p.nome)+'</h3>'+(ep?'<p class="an-epithet">'+$(ep)+'</p>':'')+rich(p.texto)+'</div></article>'}
+ return '<article class="an-entity an-'+cat+'" id="'+id+'" data-name="'+id+'"><figure><div class="an-portrait">'+(p.link||p.retrato?'<img src="'+path(String(p.link||p.retrato).trim())+'" alt="'+$(p.nome)+'" referrerpolicy="no-referrer">':'')+'</div><figcaption>'+(p.ator?'Photo player<br><b>'+$(p.ator)+'</b>':$(p.legenda||'Retrato'))+'</figcaption></figure><div><h3>'+$(p.nome)+'</h3>'+(ep?'<p class="an-epithet">'+$(ep)+'</p>':'')+rich(p.texto)+'</div></article>'}
 var PERFIS=['primordiais','potestades','divindades-ancestrais','divindades-superiores','divindades-menores'];
 var LAB={concebida:'concepção',emanada:'emanação',germinada:'germinação',constituida:'criação deliberada'};
 function where(){return Promise.all(PERFIS.map(function(s){return get('paginas/'+s).then(function(p){return[s,p]},function(){return null})})).then(function(a){var w={};a.forEach(function(x){if(x)L(x[1].blocos).forEach(function(b){if(b._block==='perfis')L(b.lista).forEach(function(p){w[slug(p.nome)]=x[0]})})});return w})}
