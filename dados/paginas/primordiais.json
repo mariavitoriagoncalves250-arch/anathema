@@ -1,71 +1,58 @@
 {
- "titulo": "Primordiais",
- "rotulo": "Entidades",
- "chamada": "Os seis fundamentos da existência",
- "banner": "",
- "blocos": [
-  {
-   "_block": "texto",
-   "html": "<p><em>As existências anteriores às divindades</em></p>\n<h3>Precedência e Absolutismo</h3>\n<p>Os seis são anteriores às demais existências organizadas e não dependem de culto, adoração ou reconhecimento. Cada natureza representa um princípio fundamental, e sua onipotência se manifesta em relação à própria condição. A capacidade de agir não equivale a conhecimento perfeito de todos os acontecimentos. Caos e Destino possuem uma precedência de potência decorrente da dupla origem, mas não governam os outros quatro.</p>\n<h3>Eternidade, Multiplicidade e Onipresença</h3>\n<p>Os Primordiais não envelhecem nem se encerram pelas leis convencionais da vida ou da morte. Podem assumir formas distintas, sem gênero, aparência ou sexualidade fixos; a forma escolhida para determinado relacionamento não limita sua essência. Podem manifestar-se em diversos locais sem permanecer exclusivamente em uma residência. A morada no Empíreo é uma escolha de convivência, jamais uma prisão.</p>\n<h3>Soberania e Inviolabilidade</h3>\n<p>Nenhum Primordial é subordinado a uma autoridade criada por outro. São considerados invioláveis e eternos pelas tradições dos mundos. A soberania de cada um decorre de sua própria natureza.</p>\n"
-  },
-  {
-   "_block": "perfis",
-   "estilo": "prim",
-   "indice": true,
-   "lista": [
+  "titulo": "Primordiais",
+  "rotulo": "Entidades",
+  "chamada": "Os Seis Fundamentos da Existência",
+  "blocos": [
     {
-     "nome": "Alma",
-     "epiteto": "",
-     "ator": "Tessa Thompson",
-     "legenda": "",
-     "retrato": "",
-     "texto": "<p>Nascida da Origem, Alma governa a essência, a individualidade, a consciência, a identidade e a vontade. É intensa, possessiva, sensível, apaixonada e curiosa, capaz de acolher suas criações com ternura e de perder a serenidade quando algo que ama é ameaçado. Sua intimidade inicial com Fim foi alterada pela primeira morte; sua relação com Realidade originou a vida, o plano espiritual e a humanidade. Alma constituiu Serevan e é a origem da árvore da qual Eiravel germinou. Seu amor por Zêlath tornou-a vulnerável a uma Potestade incapaz de correspondê-lo.</p>"
+      "html": "<h3>Precedência e Absolutismo</h3><p>Os seis são anteriores às demais existências organizadas e não dependem de culto, adoração ou reconhecimento. Cada natureza representa um princípio fundamental, e sua onipotência se manifesta em relação à própria condição. A capacidade de agir não equivale a conhecimento perfeito de todos os acontecimentos. Caos e Destino possuem uma precedência de potência decorrente da dupla origem, mas não governam os outros quatro.</p><h3>Eternidade, Multiplicidade e Onipresença</h3><p>Os Primordiais não envelhecem nem se encerram pelas leis convencionais da vida ou da morte. Podem assumir formas distintas, sem gênero, aparência ou sexualidade fixos; a forma escolhida para determinado relacionamento não limita sua essência. A morada no Empíreo é uma escolha de convivência, jamais uma prisão.</p><h3>Soberania e Inviolabilidade</h3><p>Nenhum Primordial é subordinado a uma autoridade criada por outro. São considerados invioláveis e eternos pelas tradições dos mundos. A soberania de cada um decorre de sua própria natureza.</p>",
+      "_block": "texto"
     },
     {
-     "nome": "Ordem",
-     "epiteto": "",
-     "ator": "Bill Skarsgård",
-     "legenda": "",
-     "retrato": "",
-     "texto": "<p>Também originado da Origem, Ordem representa a coerência, a razão, a estrutura e a lei. Autoritário, meticuloso, orgulhoso e controlador, aprecia aquilo que pode compreender e organizar. Sua relação secreta com Realidade produziu o Primeiro Refúgio e Ilyr; sua fascinação por Caos deu origem à Magia e, posteriormente, a Vespera. Maëra surgiu do sangue que perdeu durante um conflito com Caos, sem reconhecê-lo como pai. Sua proximidade com Akalûth é marcada por afinidade estratégica e rivalidade.</p>"
+      "estilo": "prim",
+      "indice": true,
+      "lista": [
+        {
+          "nome": "Alma",
+          "epiteto": "The Essence of All Things",
+          "ator": "Tessa Thompson",
+          "texto": "<p>Nascida da Origem, Alma governa a essência, a individualidade, a consciência, a identidade e a vontade. É intensa, possessiva, sensível, apaixonada e instável, capaz de acolher suas criações com ternura e de perder a serenidade quando algo que ama é ameaçado. Sua intimidade com diversas entidades corre pelas lendas, originando várias das manifestações conhecidas. Dizem que caiu nos encantos de uma Potestade e achou inacreditável que ele fosse incapaz de correspondê-la.</p>"
+        },
+        {
+          "nome": "Ordem",
+          "epiteto": "The Architect of Existence",
+          "ator": "Bill Skarsgård",
+          "texto": "<p>Também originado da Origem, Ordem representa a coerência, a razão, a estrutura e a lei. Autoritário, meticuloso, orgulhoso e controlador, aprecia aquilo que pode compreender e organizar. Sua relação secreta com Realidade produziu o Primeiro Refúgio e Ilyr; sua fascinação por Caos deu origem à Magia e, posteriormente, a Vespera.</p>"
+        },
+        {
+          "nome": "Realidade",
+          "epiteto": "The Artist of Creation",
+          "ator": "Jonathan Bailey",
+          "texto": "<p>Nascido do Indiviso, Realidade representa a manifestação objetiva, a matéria, a energia, o espaço e os mundos. Criativo, sensual, vaidoso e artístico, fascina-se pela diversidade do que pode existir. </p>"
+        },
+        {
+          "nome": "Fim",
+          "epiteto": "The Silence Beyond Eternity",
+          "ator": "Tom Sturridge",
+          "texto": "<p>Nascido do Indiviso, Fim é a cessação absoluta, distinta da morte biológica. Reservado, melancólico, paciente e capaz de vingança, não considera o encerramento inerentemente cruel. Sua relação com Alma foi profundamente alterada pela primeira morte, que provocou deliberadamente, sem remorso.</p>"
+        },
+        {
+          "nome": "Caos",
+          "epiteto": "The Beauty of the Impossible",
+          "ator": "Anya Taylor-Joy",
+          "texto": "<p>Nascida da fusão das duas Presenças, Caos é possibilidade, contradição, transgressão e aquilo que parecia impossível. Sedutora, impulsiva, irreverente e intelectualmente inquieta, desafia convenções sem necessariamente agir por maldade. Sua relação com Ordem originou a Magia e Vespera; sua aproximação de Alma participa da criação dos Sonhos. </p>"
+        },
+        {
+          "nome": "Destino",
+          "epiteto": "The Weaver of All Fates",
+          "ator": "Rebecca Ferguson",
+          "texto": "<p>Nascida da fusão das Presenças, Destino representa causalidade, convergência, trajetórias e consequências, não um roteiro imutável que elimina a escolha. Calculista, elegante, estratégica e manipuladora, aprecia antecipar resultados e conduzir circunstâncias. Destino conhece possibilidades, mas não necessariamente todas as decisões que serão tomadas.</p>"
+        }
+      ],
+      "_block": "perfis"
     },
     {
-     "nome": "Realidade",
-     "epiteto": "",
-     "ator": "Jonathan Bailey",
-     "legenda": "",
-     "retrato": "",
-     "texto": "<p>Nascido do Indiviso, Realidade representa a manifestação objetiva, a matéria, a energia, o espaço e os mundos. Criativo, sensual, vaidoso e artístico, fascina-se pela diversidade do que pode existir. Foi amante de Destino, Ordem e Alma; essas relações originaram criações fundamentais e descendências divinas. É o progenitor de Aevran e Ilyr, e a estrela da qual Astraea germinou é uma de suas criações. Namûr despertou sua fascinação e tornou-se uma ameaça às criaturas que ama.</p>"
-    },
-    {
-     "nome": "Fim",
-     "epiteto": "",
-     "ator": "Tom Sturridge",
-     "legenda": "",
-     "retrato": "",
-     "texto": "<p>Nascido do Indiviso, Fim é a cessação absoluta, distinta da morte biológica. Reservado, melancólico, paciente e capaz de vingança, não considera o encerramento inerentemente cruel. Sua relação com Alma foi profundamente alterada pela primeira morte, que provocou deliberadamente; Neral emanou desse acontecimento. Eklath buscou sua intimidade, identificando na dor uma beleza sagrada que Fim não necessariamente compartilha.</p>"
-    },
-    {
-     "nome": "Caos",
-     "epiteto": "",
-     "ator": "Anya Taylor-Joy",
-     "legenda": "",
-     "retrato": "",
-     "texto": "<p>Nascida da fusão das duas Presenças, Caos é possibilidade, contradição, transgressão e aquilo que parecia impossível. Sedutora, impulsiva, irreverente e intelectualmente inquieta, desafia convenções sem necessariamente agir por maldade. Sua relação com Ordem originou a Magia e Vespera; sua aproximação de Alma participa da criação dos Sonhos. Mantém vínculos com Lemnur e Kasûr, cuja crueldade conhece.</p>"
-    },
-    {
-     "nome": "Destino",
-     "epiteto": "",
-     "ator": "Rebecca Ferguson",
-     "legenda": "",
-     "retrato": "",
-     "texto": "<p>Nascida da fusão das Presenças, Destino representa causalidade, convergência, trajetórias e consequências, não um roteiro imutável que elimina a escolha. Calculista, elegante, estratégica e manipuladora, aprecia antecipar resultados e conduzir circunstâncias. Sua promessa à Realidade inaugurou o Tempo; Aevran é filho dessa união. Sua relação com Nakhar é profundamente desigual no afeto: ela pode amá-lo, enquanto a Potestade jamais pode amar. Bastian emanou de uma promessa que Nakhar lhe fez e rompeu. Destino conhece possibilidades, mas não necessariamente todas as decisões que serão tomadas.</p>"
+      "html": "<p>O Empíreo pertence à Raiz de Eden, mas está separado de sua existência física convencional. Possui aposentos, jardins, propriedades e ambientes privados para os seis, além do salão em que se reúnem formalmente. Não pode ser alcançado por altitude, portais ordinários ou exploração. Os Primordiais não permanecem ali continuamente; suas manifestações podem circular entre os mundos.</p><p>Apenas o Grão-Soberano pode solicitar uma audiência institucional no Empíreo, sempre com um Primordial de cada vez e mediante autorização. As audiências deixam registros administrativos. São reconhecidos quatro Concílios Primordiais na história pública; reuniões sociais dos seis não constituem um Concílio formal.</p>",
+      "_block": "texto"
     }
-   ]
-  },
-  {
-   "_block": "texto",
-   "html": "<p>O Empíreo pertence à Raiz de Eden, mas está separado de sua existência física convencional. Possui aposentos, jardins, propriedades e ambientes privados para os seis, além do salão em que se reúnem formalmente. Não pode ser alcançado por altitude, portais ordinários ou exploração. Os Primordiais não permanecem ali continuamente; suas manifestações podem circular entre os mundos.</p>\n<p>Apenas o Grão-Soberano pode solicitar uma audiência institucional no Empíreo, sempre com um Primordial de cada vez e mediante autorização. Não participa do Concílio. As audiências deixam registros administrativos. São reconhecidos quatro Concílios Primordiais na história pública; reuniões sociais dos seis não constituem um Concílio formal.</p>\n"
-  }
- ]
+  ]
 }
