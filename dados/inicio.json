@@ -37,12 +37,10 @@
   ],
   "intro": {
     "rotulo": "PREFÁCIO",
-    "titulo": "A eternidade é frágil?",
     "texto": "<p>Em torno de Éden, a Matriz, estendem-se as Raízes da existência. Divindades, criaturas sobrenaturais e antigas linhagens convivem em civilizações onde a magia integra o cotidiano e o poder se concentra nas mãos de uma aristocracia privilegiada. Meridiana, capital da Sinarquia, é o centro de um universo tão opulento quanto desigual.</p>"
   },
   "hierarquia": {
-    "rotulo": "Hierarquia cosmológica",
-    "titulo": "Os degraus do que existe",
+    "rotulo": "Hierarquia Cosmológica",
     "itens": [
       {
         "numero": "VI",
@@ -94,7 +92,7 @@
   "portas": [
     {
       "titulo": "As Raízes",
-      "texto": "Os mundos em torno da Matriz",
+      "texto": "As Dimensões em torno da Matriz",
       "destino": "as-raizes"
     },
     {
@@ -104,7 +102,7 @@
     },
     {
       "titulo": "O registro",
-      "texto": "Os personagens dos jogadores",
+      "texto": "Players",
       "destino": "players"
     }
   ]
