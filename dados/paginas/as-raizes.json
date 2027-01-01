@@ -1,166 +1,147 @@
 {
- "titulo": "Raízes",
- "rotulo": "Enciclopédia",
- "chamada": "As Raízes da Existência",
- "banner_link": "",
- "banner": "",
- "blocos": [
-  {
-   "_block": "texto",
-   "html": "<p>A existência jamais esteve restrita a um único mundo. Para além das fronteiras de Eden, estendem-se as Raízes, territórios que desenvolveram suas próprias civilizações, tradições, crenças e formas de compreender o sobrenatural. Embora compartilhem uma origem cosmológica, as particularidades de cada uma desafiam aquilo que, em outros lugares, seria considerado uma lei fundamental da natureza. O tempo, a matéria, a magia e até mesmo a consciência podem comportar-se de maneiras distintas conforme o território em que se manifestam.</p><p>Durante séculos, a descoberta de passagens entre as Raízes possibilitou o intercâmbio de conhecimentos, a expansão das civilizações e a constituição de relações políticas que transformaram profundamente a existência conhecida. Algumas dessas sociedades prosperaram através da aproximação com Eden; outras preservaram suas tradições apesar das pressões exercidas pela Matriz. Existem, ainda, aquelas cujos mistérios permanecem incompreendidos até mesmo pelos mais antigos estudiosos.</p>"
-  },
-  {
-   "_block": "territorios",
-   "nome": "A Matriz",
-   "itens": [
+  "titulo": "Raízes",
+  "rotulo": "Enciclopédia",
+  "chamada": "As Raízes da Existência",
+  "blocos": [
     {
-     "slug": "eden",
-     "nome": "Eden",
-     "epiteto": "A Matriz",
-     "lema": "All roots bend before the crown.",
-     "link": "",
-     "imagem": "/midia/b-eden.svg",
-     "texto": "<p>Eden ergueu sua civilização sobre a convicção de que a existência necessita de um centro, e de que nenhum outro mundo seria suficientemente digno de ocupar essa posição. Berço da Sinarquia e território de maior influência política entre as Raízes conhecidas, a Matriz concentra riquezas, instituições acadêmicas, conhecimentos sobrenaturais e patrimônios acumulados durante gerações de expansão. Sua capital, Meridiana, tornou-se a expressão mais evidente dessa prosperidade: uma metrópole de arquitetura monumental, palácios, avenidas ornamentadas e residências aristocráticas, onde a modernidade convive com tradições cuja origem antecede a memória das atuais civilizações.</p><p>A opulência edeniana, entretanto, possui um preço raramente pago por aqueles que dela desfrutam. Sob a autoridade do Grão-Soberano, a Sinarquia consolidou um regime centralizado e profundamente desigual, sustentado pela exploração econômica, pela vigilância e pela repressão de movimentos considerados ameaçadores à estabilidade governamental. A liberdade constitui um privilégio distribuído de maneira tão seletiva quanto a própria riqueza. Enquanto a aristocracia frequenta bailes, exposições, universidades prestigiadas e cerimônias de extraordinária extravagância, parte considerável da população permanece submetida a restrições que dificilmente alcançam os habitantes dos distritos mais nobres. A ascendência familiar, a reputação e a proximidade com o governo podem determinar o valor atribuído à existência de um indivíduo muito antes de suas próprias realizações.</p><p>É também em Eden que se encontra o acesso ao Empíreo, morada das seis naturezas primordiais. Embora o domínio permaneça independente de qualquer autoridade política, sua associação histórica com a Matriz contribuiu para alimentar o sentimento de superioridade edeniano. Aos olhos de muitos de seus habitantes, pertencer a Eden significa ocupar uma posição naturalmente privilegiada na ordem da existência; para aqueles que observam sua prosperidade de fora, Meridiana representa tanto uma promessa de grandeza quanto um monumento à crueldade de seus governantes.</p><p><a href=\"#/empireo\">O Empíreo</a>: domínio primordial independente, associado a Eden e não submetido à administração política da Matriz.</p>"
+      "html": "<p>A existência jamais esteve restrita a um único mundo. Para além das fronteiras de Eden, estendem-se as Raízes, territórios que desenvolveram suas próprias civilizações, tradições, crenças e formas de compreender o sobrenatural. Embora compartilhem uma origem cosmológica, as particularidades de cada uma desafiam aquilo que, em outros lugares, seria considerado uma lei fundamental da natureza. O tempo, a matéria, a magia e até mesmo a consciência podem comportar-se de maneiras distintas conforme o território em que se manifestam.</p><p>Durante séculos, a descoberta de passagens entre as Raízes possibilitou o intercâmbio de conhecimentos, a expansão das civilizações e a constituição de relações políticas que transformaram profundamente a existência conhecida. Algumas dessas sociedades prosperaram através da aproximação com Eden; outras preservaram suas tradições apesar das pressões exercidas pela Matriz. Existem, ainda, aquelas cujos mistérios permanecem incompreendidos até mesmo pelos mais antigos estudiosos.</p>",
+      "_block": "texto"
+    },
+    {
+      "nome": "A Matriz",
+      "itens": [
+        {
+          "slug": "eden",
+          "nome": "Eden",
+          "epiteto": "A Matriz",
+          "lema": "All roots bend before the crown.",
+          "imagem": "/midia/b-eden.svg",
+          "texto": "<p>Eden ergueu sua civilização sobre a convicção de que a existência necessita de um centro, e de que nenhum outro mundo seria suficientemente digno de ocupar essa posição. Berço da Sinarquia e território de maior influência política entre as Raízes conhecidas, a Matriz concentra riquezas, instituições acadêmicas, conhecimentos sobrenaturais e patrimônios acumulados durante gerações de expansão. Sua capital, Meridiana, tornou-se a expressão mais evidente dessa prosperidade: uma metrópole de arquitetura monumental, palácios, avenidas ornamentadas e residências aristocráticas, onde a modernidade convive com tradições cuja origem antecede a memória das atuais civilizações.</p><p>A opulência edeniana, entretanto, possui um preço raramente pago por aqueles que dela desfrutam. Sob a autoridade do Grão-Soberano, a Sinarquia consolidou um regime centralizado e profundamente desigual, sustentado pela exploração econômica, pela vigilância e pela repressão de movimentos considerados ameaçadores à estabilidade governamental. A liberdade constitui um privilégio distribuído de maneira tão seletiva quanto a própria riqueza. Enquanto a aristocracia frequenta bailes, exposições, universidades prestigiadas e cerimônias de extraordinária extravagância, parte considerável da população permanece submetida a restrições que dificilmente alcançam os habitantes dos distritos mais nobres. A ascendência familiar, a reputação e a proximidade com o governo podem determinar o valor atribuído à existência de um indivíduo muito antes de suas próprias realizações.</p><p>É também em Eden que se encontra o acesso ao Empíreo, morada das seis naturezas primordiais. Embora o domínio permaneça independente de qualquer autoridade política, sua associação histórica com a Matriz contribuiu para alimentar o sentimento de superioridade edeniano. Aos olhos de muitos de seus habitantes, pertencer a Eden significa ocupar uma posição naturalmente privilegiada na ordem da existência; para aqueles que observam sua prosperidade de fora, Meridiana representa tanto uma promessa de grandeza quanto um monumento à crueldade de seus governantes.</p><p><a href=\"#/empireo\">O Empíreo</a>: domínio primordial independente, associado a Eden e não submetido à administração política da Matriz.</p>"
+        }
+      ],
+      "_block": "territorios"
+    },
+    {
+      "nome": "As Raízes",
+      "itens": [
+        {
+          "slug": "eldoria",
+          "nome": "Eldoria",
+          "epiteto": "O Reino da Magia Viva",
+          "lema": "Where magic breathes.",
+          "imagem": "/midia/b-eldoria.svg",
+          "texto": "<p>Em Eldoria, a magia antecede a vontade daqueles que a praticam. Muito antes da constituição das primeiras academias ou da elaboração dos primeiros grimórios, manifestações arcanas já percorriam seus territórios como parte da própria natureza, infiltrando-se nos organismos, alterando paisagens e possibilitando o surgimento de criaturas cuja existência seria inviável em outras Raízes. Seus rios podem transportar propriedades encantatórias, determinadas florestas reagem à presença daqueles que as atravessam, e fenômenos mágicos espontâneos integram o cotidiano de uma população que aprendeu, desde muito cedo, a conviver com o extraordinário.</p><p>A civilização eldoriana desenvolveu-se através de uma relação particularmente íntima com as artes arcanas. Suas cidades abrigam academias de feitiçaria, bibliotecas ancestrais, observatórios, ateliês de encantamento e instituições dedicadas à investigação de manifestações ainda desconhecidas. A arquitetura incorpora estruturas sustentadas por magia, jardins cujas espécies foram cultivadas através de antigos rituais e construções que se modificam conforme as necessidades de seus ocupantes. O conhecimento mágico constitui uma das principais fontes de prestígio social, embora existam profundas divergências entre as tradições acadêmicas e aquelas transmitidas oralmente por linhagens de feiticeiros, comunidades isoladas e praticantes de artes consideradas pouco ortodoxas.</p><p>Eldoria é, sobretudo, um território de possibilidades. Existem encantamentos que sobreviveram à morte de seus criadores, feitiços que desenvolveram comportamentos próprios e manifestações arcanas cuja origem jamais pôde ser atribuída a um conjurador. A possibilidade de que a magia possua alguma forma de consciência permanece entre os debates mais controversos de suas instituições. Para os estudiosos mais ambiciosos, Eldoria representa a oportunidade de compreender aquilo que outras civilizações aprenderam apenas a utilizar; para os menos prudentes, oferece inúmeras maneiras de descobrir que determinados conhecimentos talvez devessem permanecer inacessíveis.</p>"
+        },
+        {
+          "slug": "lotheria",
+          "nome": "Lothéria",
+          "epiteto": "As Cortes do Encantamento",
+          "lema": "Not all fairy tales end in wonder.",
+          "imagem": "/midia/b-lotheria.svg",
+          "texto": "<p>Poucos territórios despertam tanta fascinação quanto Lothéria. Suas paisagens parecem preservar a beleza exagerada das antigas fábulas: florestas cujas árvores florescem sob a luz das estrelas, palácios erguidos entre jardins encantados, lagos de propriedades singulares e cidades nas quais a arquitetura acompanha a exuberância da natureza. Habitada por numerosas espécies sobrenaturais, entre elas antigas linhagens feéricas, Lothéria desenvolveu uma cultura na qual a beleza, a hospitalidade, a palavra e a reputação possuem uma importância extraordinária. Seus habitantes são conhecidos pela sofisticação de suas cerimônias, pela extravagância de suas celebrações e pela complexidade das relações que estabelecem entre si.</p><p>O território encontra-se organizado em cortes, constituídas ao longo das eras por diferentes linhagens aristocráticas, tradições e interesses políticos. Cada corte preserva suas próprias formas de governo, seus costumes e suas interpretações acerca dos compromissos que regem a sociedade lotheriana. Em determinadas circunstâncias, uma promessa pronunciada diante das testemunhas apropriadas pode adquirir propriedades sobrenaturais; um presente aceito pode estabelecer uma dívida, e a revelação de um nome verdadeiro pode possuir consequências que ultrapassam a simples intimidade. A linguagem, portanto, tornou-se uma arte cultivada com a mesma dedicação atribuída à música, à dança e à feitiçaria.</p><p>A reputação encantadora de Lothéria costuma despertar interpretações equivocadas entre os estrangeiros. Suas cortes podem ser tão politicamente cruéis quanto qualquer instituição de Eden, embora prefiram exercer sua influência através de favores, alianças matrimoniais, acordos e manipulações cuidadosamente disfarçadas de cortesia. Uma celebração pode ocultar uma disputa sucessória; um romance pode comprometer gerações de uma mesma linhagem. Em Lothéria, a gentileza raramente é desprovida de significado, e conhecer as intenções por trás de um gesto constitui uma habilidade tão valiosa quanto qualquer manifestação sobrenatural.</p>"
+        },
+        {
+          "slug": "insomnia",
+          "nome": "Insomnia",
+          "epiteto": "O Reino dos Sonhos",
+          "lema": "Even nightmares dream.",
+          "imagem": "/midia/b-insomnia.svg",
+          "texto": "<p>Insomnia ocupa uma posição singular entre as Raízes por apresentar uma fronteira extraordinariamente tênue entre a consciência e a matéria. Sonhos, lembranças, desejos e pesadelos podem adquirir consistência física em seus territórios, originando criaturas, objetos e paisagens que jamais existiram fora do imaginário de alguém. Existem regiões cuja configuração permanece relativamente estável, permitindo o desenvolvimento de cidades e comunidades, enquanto outras sofrem transformações tão profundas que nenhum mapa consegue preservar sua utilidade durante muito tempo. Uma construção pode apresentar detalhes de uma infância esquecida, uma floresta pode nascer de um medo compartilhado, e uma estrada pode conduzir a lugares que seu viajante jamais conheceu enquanto desperto.</p><p>A população desenvolveu diferentes técnicas para interagir com as manifestações oníricas. Há profissionais capazes de interpretar e explorar sonhos, artesãos que trabalham com fragmentos do imaginário e comerciantes especializados em experiências impossíveis de reproduzir nas demais Raízes. Determinados estabelecimentos oferecem aos visitantes a oportunidade de revisitar lembranças, experimentar fantasias ou contemplar acontecimentos que jamais se realizaram. A autenticidade dessas experiências, entretanto, permanece uma questão delicada: aquilo que se manifesta através de um sonho pode refletir uma verdade, uma interpretação distorcida ou simplesmente o desejo de que algo tivesse acontecido de outra maneira.</p><p>Insomnia mantém uma profunda associação com Naevia, Divindade dos Sonhos, e Silas, Divindade dos Pesadelos, cujas autoridades encontram manifestações particularmente expressivas em seus territórios. Nas regiões menos exploradas, existem criaturas que sobreviveram ao desaparecimento daqueles que originalmente as imaginaram, permanecendo livres para desenvolver vontades e identidades próprias. Entre os habitantes, é comum a crença de que nem todo pesadelo pertence a alguém e de que determinadas coisas encontradas durante o sono talvez tenham sonhado conosco muito antes de sabermos de sua existência.</p>"
+        },
+        {
+          "slug": "tenebris",
+          "nome": "Tenebris",
+          "epiteto": "O Reino da Noite Eterna",
+          "lema": "Where dawn has never come.",
+          "imagem": "/midia/b-tenebris.svg",
+          "texto": "<p>O amanhecer é um fenômeno estrangeiro em Tenebris. Desde as primeiras eras registradas por seus habitantes, nenhuma luz solar alcançou sua superfície, permitindo que a vida se desenvolvesse sob a influência permanente das luas, das estrelas e de diferentes fontes sobrenaturais de luminosidade. Suas florestas abrigam organismos bioluminescentes, seus jardins cultivam espécies que florescem exclusivamente na escuridão e suas cidades utilizam formas de iluminação que conferem ao território uma aparência inconfundível. Aquilo que outras civilizações associam ao repouso constitui, para os tenebrianos, a condição natural de toda atividade social.</p><p>Ao contrário das interpretações mais supersticiosas, Tenebris não representa uma civilização entregue à barbárie. Seus centros urbanos estão entre os mais sofisticados das Raízes, reunindo grandes universidades, teatros, catedrais, mansões aristocráticas, hospitais e instituições cuja produção intelectual alcançou reconhecimento internacional. Antigas linhagens vampíricas dividem espaço com feiticeiros, humanos e numerosas criaturas adaptadas à ausência da luz solar. A longevidade de parte considerável de sua população permitiu a formação de círculos intelectuais e famílias cuja influência atravessa séculos, preservando tradições que, em outros territórios, sobreviveram apenas através de documentos históricos.</p><p>Tenebris tornou-se particularmente conhecida por seus estudos acerca da essência, da longevidade, das transformações sobrenaturais e dos limites da condição mortal. A liberdade intelectual reivindicada por determinadas instituições atrai pesquisadores, ocultistas e estudiosos interessados em conhecimentos que encontram resistência nas demais Raízes. Nem todas as investigações realizadas em seus territórios desfrutam, contudo, da mesma respeitabilidade pública. Entre salões aristocráticos, bibliotecas particulares e sociedades de acesso restrito, prosperam interesses cuja verdadeira natureza dificilmente ultrapassa as portas de seus estabelecimentos.</p>"
+        },
+        {
+          "slug": "aphanis",
+          "nome": "Aphanis",
+          "epiteto": "A Raiz Perdida",
+          "lema": "A world that forgot itself.",
+          "imagem": "/midia/b-aphanis.svg",
+          "texto": "<p>Durante um período que marcou profundamente a história das Raízes, Aphanis deixou de existir para o restante do mundo conhecido. As passagens que conduziam aos seus territórios tornaram-se inacessíveis, as comunicações foram interrompidas e nenhuma das expedições organizadas para restabelecer contato conseguiu alcançar suas fronteiras. Com o passar dos anos, sua ausência deixou de representar apenas uma preocupação política e converteu-se em um dos maiores enigmas cosmológicos da existência contemporânea. Famílias perderam o contato com parentes, instituições foram privadas de seus colaboradores e gerações cresceram conhecendo Aphanis exclusivamente através de relatos, fotografias e registros históricos.</p><p>Seu reaparecimento deveria ter encerrado o mistério. Entretanto, quando as primeiras travessias voltaram a ser realizadas, descobriu-se que seus habitantes não possuíam qualquer lembrança do período durante o qual permaneceram desaparecidos. Conservavam suas identidades, seus conhecimentos e suas memórias anteriores ao isolamento, mas eram incapazes de explicar as transformações ocorridas em suas próprias vidas. Encontraram-se construções cuja inauguração ninguém recordava, documentos assinados por pessoas que não se lembravam de tê-los produzido e crianças cujos primeiros anos de existência estavam ausentes da memória de seus familiares. Havia marcas de acontecimentos que jamais poderiam ser reconstruídos integralmente através dos testemunhos disponíveis.</p><p>A sociedade de Aphanis procura restabelecer sua rotina enquanto confronta as consequências de um passado ao qual não possui acesso. Instituições dedicadas à recuperação de memórias, investigações históricas e pesquisas sobrenaturais atraem estudiosos de diferentes Raízes, interessados em compreender a dimensão do fenômeno. Para seus habitantes, entretanto, o desaparecimento constitui uma tragédia profundamente pessoal. Existem relações cuja formação foi esquecida, decisões cujas motivações permanecem desconhecidas e ausências que ninguém consegue explicar. A maior inquietação de Aphanis reside precisamente na impossibilidade de determinar quanto de sua própria história ainda permanece enterrado naquilo que perdeu.</p>"
+        },
+        {
+          "slug": "orion",
+          "nome": "Orion",
+          "epiteto": "O Reino das Constelações",
+          "lema": "The heavens whisper your fate.",
+          "imagem": "/midia/b-orion.svg",
+          "texto": "<p>O firmamento de Orion apresenta uma riqueza que nenhuma outra Raiz conseguiu reproduzir. Mesmo durante as horas mais luminosas do dia, determinados corpos celestes permanecem visíveis, projetando sobre sua superfície manifestações que influenciam a matéria, a magia e os organismos vivos. Constelações percorrem trajetórias reconhecíveis, fenômenos astronômicos modificam temporariamente as propriedades de determinados territórios e períodos de alinhamento estelar podem favorecer manifestações sobrenaturais extraordinárias. Ao longo das eras, a observação do céu deixou de constituir uma atividade exclusivamente contemplativa e tornou-se indispensável à organização da civilização.</p><p>Suas cidades desenvolveram uma arquitetura profundamente influenciada pelos movimentos celestes. Observatórios monumentais, torres de orientação astronômica, templos e instituições acadêmicas foram erguidos de maneira a acompanhar a passagem das estrelas, enquanto calendários complexos orientam celebrações, viagens e práticas mágicas. A astrologia sobrenatural ocupa uma posição respeitada entre seus campos de conhecimento, embora sua interpretação esteja longe de representar uma ciência consensual. Existem diferentes escolas dedicadas à leitura de presságios, à investigação das influências astrais e ao estudo das correspondências entre os acontecimentos celestes e as trajetórias individuais.</p><p>Orion tornou-se um importante destino para aqueles que procuram compreender profecias, despertares e vínculos entre as criaturas e as autoridades cosmológicas. Seus estudiosos, contudo, costumam advertir que interpretar o céu não equivale a possuir conhecimento absoluto sobre o futuro. As estrelas podem revelar convergências, possibilidades e advertências, mas raramente esclarecem todas as circunstâncias que conduzirão à sua realização. Entre os mais antigos observadores de Orion, subsiste a convicção de que o firmamento guarda registros de acontecimentos que ultrapassam a história das civilizações, preservando em sua própria configuração vestígios de eras que nenhuma criatura viva seria capaz de recordar.</p>"
+        },
+        {
+          "slug": "apocrypha",
+          "nome": "Apocrypha",
+          "epiteto": "O Reino dos Deuses Proibidos",
+          "lema": "Your gods are not our gods.",
+          "imagem": "/midia/b-apocrypha.svg",
+          "texto": "<p>Apocrypha ocupa uma posição desconfortável na história da existência conhecida. Seus habitantes reconhecem a presença das seis entidades primordiais, mas recusam-se a atribuir-lhes a autoridade cosmológica e a reverência que lhes são concedidas pelas demais civilizações. Em seu lugar, preservam uma tradição religiosa fundamentada na veneração de outras entidades, cujos nomes, manifestações e histórias não encontram correspondência na genealogia divina reconhecida. Segundo suas escrituras, a compreensão convencional acerca do nascimento da existência é incompleta, e aquilo que as demais Raízes consideram uma verdade absoluta representa apenas uma interpretação cuidadosamente preservada através das eras.</p><p>A religião encontra-se profundamente incorporada à sociedade de Apocrypha. Seus centros urbanos abrigam templos monumentais, santuários particulares, instituições teológicas e antigas comunidades dedicadas à preservação de conhecimentos considerados heréticos em outros territórios. Suas manifestações artísticas representam figuras cujas formas desafiam as convenções estabelecidas pela iconografia divina, enquanto determinados textos sagrados descrevem acontecimentos incompatíveis com a cronologia cosmológica conhecida. Entre seus próprios habitantes existem diferentes correntes de interpretação, ordens religiosas rivais e estudiosos que dedicam a vida à compreensão das entidades veneradas por seus ancestrais.</p><p>Nas demais Raízes, os habitantes de Apocrypha são frequentemente considerados fanáticos, hereges ou indivíduos privados da razão. Seus relatos despertam desconfiança entre pesquisadores e autoridades, sobretudo porque suas crenças colocam em questionamento fundamentos utilizados para legitimar instituições religiosas e políticas. Ainda assim, a persistência de suas tradições e a existência de manifestações sobrenaturais associadas a determinados rituais continuam atraindo visitantes interessados em compreender aquilo que a cosmologia convencional não consegue explicar. Para os habitantes de Apocrypha, a incapacidade de reconhecer seus deuses não constitui uma evidência de que eles não existam, mas uma demonstração das limitações daqueles que insistem em procurar a verdade exclusivamente entre as autoridades que aprenderam a venerar.</p>"
+        },
+        {
+          "slug": "perpetuum",
+          "nome": "Perpetuum",
+          "epiteto": "O Mundo das Eras Fragmentadas",
+          "lema": "Time is the cruelest illusion.",
+          "imagem": "/midia/b-perpetuum.svg",
+          "texto": "<p>Em Perpetuum, a passagem do tempo não acompanha a proporção experimentada pelas demais Raízes. Uma criatura pode permanecer durante algumas horas em determinados territórios e descobrir, ao retornar para casa, que meses ou mesmo anos transcorreram durante sua ausência. O fenômeno apresenta intensidades distintas conforme a região explorada, tornando a duração de uma viagem uma questão consideravelmente mais complexa do que a distância percorrida. As civilizações locais desenvolveram instrumentos próprios de medição temporal, sistemas de comunicação e formas particulares de organização social, procurando administrar uma condição que acompanha sua existência desde os primeiros registros históricos.</p><p>Essa singularidade transformou profundamente as relações entre os habitantes de Perpetuum e os estrangeiros. Permanecer em seu território pode significar afastar-se de acontecimentos cuja evolução não poderá ser acompanhada, perder momentos importantes da vida de pessoas queridas ou retornar a uma sociedade que já não corresponde àquela deixada para trás. Suas instituições dedicadas ao estudo do Tempo procuram compreender as diferentes proporções temporais, oferecendo orientações aos viajantes e organizando expedições para regiões cuja exploração permanece especialmente arriscada. Existem localidades abandonadas justamente pela impossibilidade de estabelecer uma correspondência segura entre o tempo experimentado em seu interior e aquele transcorrido fora de suas fronteiras.</p><p>Apesar dos riscos, Perpetuum continua atraindo aventureiros, estudiosos, aristocratas e criaturas de diferentes naturezas, muitos deles motivados pela antiga lenda das Três Relíquias da Eternidade. Segundo a tradição, encontram-se ocultos em seus territórios três artefatos de propriedades incomparáveis: o primeiro permitiria retornar a um momento já consumado da existência; o segundo seria capaz de curar qualquer enfermidade, ferimento ou deterioração; e o terceiro concederia ao seu portador a imortalidade. As narrativas divergem quanto às suas origens, às suas formas e às circunstâncias necessárias para reivindicá-los, e nenhuma das numerosas expedições organizadas em sua procura apresentou evidências universalmente reconhecidas de sua descoberta.</p><p>Para muitos, as relíquias representam apenas uma alegoria sobre os três maiores anseios das criaturas mortais: desfazer o passado, preservar aquilo que amam e escapar da própria morte. Outros estão dispostos a sacrificar décadas de suas existências em busca da possibilidade de que a lenda seja verdadeira. Em Perpetuum, entretanto, até mesmo uma procura aparentemente breve pode exigir um preço que seu viajante somente compreenderá quando finalmente decidir retornar.</p>"
+        }
+      ],
+      "_block": "territorios"
+    },
+    {
+      "nome": "Os Domínios Exteriores",
+      "itens": [
+        {
+          "slug": "netherys",
+          "nome": "Netherys",
+          "epiteto": "O Labirinto Eterno",
+          "lema": "The Everlasting Labyrinth.",
+          "imagem": "/midia/b-netherys.svg",
+          "texto": "<p>Gentílico: netheryano. Netherys desenvolveu-se a partir do primeiro plano espiritual criado por Alma e Realidade. Neral acompanha a morte e Serevan orienta a existência desencarnada. A Raiz não possui mapa permanente: seus corredores conectam cidades, florestas, rios, bibliotecas, templos e territórios maiores que muitos mundos. Há sociedades de mortos, criaturas nativas e existências vivas ou híbridas capazes de atravessar suas passagens. Nem todos os habitantes já experimentaram a morte. O Limiar recebe, identifica e orienta os recém-desencarnados. A Necrópole Viva é habitada por espíritos que escolhem permanecer. O Mnemosyne preserva identidades, registros e trajetórias, e pode possuir mecanismos próprios de reconhecimento. Os Corredores Extraviados abrigam almas perdidas, fragmentadas e criaturas que abandonaram caminhos convencionais. O Ossuário das Essências contém consciências submetidas a condições perigosas ou excepcionais, não uma punição automática por maldade.</p>"
+        },
+        {
+          "slug": "dresk",
+          "nome": "Dresk",
+          "epiteto": "O Domínio Irrestrito",
+          "lema": "The Unrestricted Realm.",
+          "imagem": "/midia/b-dresk.svg",
+          "texto": "<p>Gentílico: dreskiano. Dresk é a Raiz mais luxuosa e perigosa da existência. Seus hotéis, boates, teatros, restaurantes, cassinos, jardins, praias e estabelecimentos privados atraem mortais, criaturas sobrenaturais e divindades que desejam desfrutar prazeres sem as convenções de seus mundos de origem. Não possui governante, código jurídico universal ou autoridade coletiva das Potestades. Proprietários estabelecem regras particulares apenas onde conseguem sustentá-las. A liberdade de um visitante convive com a liberdade de outras existências de ameaçá-lo. Qualquer pessoa pode entrar ou sair livremente, inclusive os personagens jogáveis. As oito Potestades estão fisicamente exiladas: podem circular em Dresk e projetar-se astralmente em outros mundos, mas não atravessar corpóreamente suas fronteiras. A população é diversa e não é inerentemente maligna. O The Velvet é um de seus estabelecimentos mais conhecidos. O Banquete das Oito Cadeiras é uma tradição própria, não necessariamente ligada a ele.</p>"
+        },
+        {
+          "slug": "vhaldris",
+          "nome": "Vhaldris",
+          "epiteto": "O Abismo dos Condenados",
+          "lema": "The Abyss of the Condemned.",
+          "imagem": "/midia/b-vhaldris.svg",
+          "texto": "<p>Um território glacial e montanhoso, cortado por um abismo de profundidade desconhecida. Uma ponte monumental atravessa o precipício; sob ela, suspensa e parcialmente incrustada nas paredes rochosas, encontra-se uma prisão sobrenatural.</p>"
+        },
+        {
+          "slug": "primeiro-refugio",
+          "nome": "O Primeiro Refúgio",
+          "lema": "The First Sanctuary.",
+          "link": "https://i.pinimg.com/originals/65/da/b5/65dab543c99e62d9a9563a25e3a01743.gif",
+          "imagem": "/midia/b-refugio.svg",
+          "texto": "<p>Primeira Raiz criada por Realidade e Ordem, conhecida através das tradições da Primeira Era. É descrita como um lugar que preserva estruturas anteriores à organização convencional dos mundos.</p>"
+        },
+        {
+          "slug": "colecao-de-namur",
+          "nome": "A Coleção de Namûr",
+          "lema": "The Museum of Lost Wonders.",
+          "imagem": "/midia/b-colecao-de-namur.svg",
+          "texto": "<p>Domínio particular descrito nas lendas como uma coleção de regiões, criaturas, cidades e manifestações raras. Sua natureza distingue-se das Raízes habitadas convencionalmente.</p>"
+        },
+        {
+          "slug": "raiz-das-cinzas",
+          "nome": "A Raiz das Cinzas",
+          "lema": "The Ashen Realm.",
+          "imagem": "/midia/b-raiz-das-cinzas.svg",
+          "texto": "<p>Mundo devastado cuja destruição originou Therys, Divindade da Entropia. Ruínas, fragmentos e materiais de propriedades incomuns sobreviveram à catástrofe. A tradição dos Marković está relacionada à preservação e ao estudo desses vestígios.</p>"
+        }
+      ],
+      "_block": "territorios"
     }
-   ]
-  },
-  {
-   "_block": "territorios",
-   "nome": "As Raízes",
-   "itens": [
-    {
-     "slug": "eldoria",
-     "nome": "Eldoria",
-     "epiteto": "O Reino da Magia Viva",
-     "lema": "Where magic breathes.",
-     "link": "",
-     "imagem": "/midia/b-eldoria.svg",
-     "texto": "<p>Em Eldoria, a magia antecede a vontade daqueles que a praticam. Muito antes da constituição das primeiras academias ou da elaboração dos primeiros grimórios, manifestações arcanas já percorriam seus territórios como parte da própria natureza, infiltrando-se nos organismos, alterando paisagens e possibilitando o surgimento de criaturas cuja existência seria inviável em outras Raízes. Seus rios podem transportar propriedades encantatórias, determinadas florestas reagem à presença daqueles que as atravessam, e fenômenos mágicos espontâneos integram o cotidiano de uma população que aprendeu, desde muito cedo, a conviver com o extraordinário.</p><p>A civilização eldoriana desenvolveu-se através de uma relação particularmente íntima com as artes arcanas. Suas cidades abrigam academias de feitiçaria, bibliotecas ancestrais, observatórios, ateliês de encantamento e instituições dedicadas à investigação de manifestações ainda desconhecidas. A arquitetura incorpora estruturas sustentadas por magia, jardins cujas espécies foram cultivadas através de antigos rituais e construções que se modificam conforme as necessidades de seus ocupantes. O conhecimento mágico constitui uma das principais fontes de prestígio social, embora existam profundas divergências entre as tradições acadêmicas e aquelas transmitidas oralmente por linhagens de feiticeiros, comunidades isoladas e praticantes de artes consideradas pouco ortodoxas.</p><p>Eldoria é, sobretudo, um território de possibilidades. Existem encantamentos que sobreviveram à morte de seus criadores, feitiços que desenvolveram comportamentos próprios e manifestações arcanas cuja origem jamais pôde ser atribuída a um conjurador. A possibilidade de que a magia possua alguma forma de consciência permanece entre os debates mais controversos de suas instituições. Para os estudiosos mais ambiciosos, Eldoria representa a oportunidade de compreender aquilo que outras civilizações aprenderam apenas a utilizar; para os menos prudentes, oferece inúmeras maneiras de descobrir que determinados conhecimentos talvez devessem permanecer inacessíveis.</p>"
-    },
-    {
-     "slug": "lotheria",
-     "nome": "Lothéria",
-     "epiteto": "As Cortes do Encantamento",
-     "lema": "Not all fairy tales end in wonder.",
-     "link": "",
-     "imagem": "/midia/b-lotheria.svg",
-     "texto": "<p>Poucos territórios despertam tanta fascinação quanto Lothéria. Suas paisagens parecem preservar a beleza exagerada das antigas fábulas: florestas cujas árvores florescem sob a luz das estrelas, palácios erguidos entre jardins encantados, lagos de propriedades singulares e cidades nas quais a arquitetura acompanha a exuberância da natureza. Habitada por numerosas espécies sobrenaturais, entre elas antigas linhagens feéricas, Lothéria desenvolveu uma cultura na qual a beleza, a hospitalidade, a palavra e a reputação possuem uma importância extraordinária. Seus habitantes são conhecidos pela sofisticação de suas cerimônias, pela extravagância de suas celebrações e pela complexidade das relações que estabelecem entre si.</p><p>O território encontra-se organizado em cortes, constituídas ao longo das eras por diferentes linhagens aristocráticas, tradições e interesses políticos. Cada corte preserva suas próprias formas de governo, seus costumes e suas interpretações acerca dos compromissos que regem a sociedade lotheriana. Em determinadas circunstâncias, uma promessa pronunciada diante das testemunhas apropriadas pode adquirir propriedades sobrenaturais; um presente aceito pode estabelecer uma dívida, e a revelação de um nome verdadeiro pode possuir consequências que ultrapassam a simples intimidade. A linguagem, portanto, tornou-se uma arte cultivada com a mesma dedicação atribuída à música, à dança e à feitiçaria.</p><p>A reputação encantadora de Lothéria costuma despertar interpretações equivocadas entre os estrangeiros. Suas cortes podem ser tão politicamente cruéis quanto qualquer instituição de Eden, embora prefiram exercer sua influência através de favores, alianças matrimoniais, acordos e manipulações cuidadosamente disfarçadas de cortesia. Uma celebração pode ocultar uma disputa sucessória; um romance pode comprometer gerações de uma mesma linhagem. Em Lothéria, a gentileza raramente é desprovida de significado, e conhecer as intenções por trás de um gesto constitui uma habilidade tão valiosa quanto qualquer manifestação sobrenatural.</p>"
-    },
-    {
-     "slug": "insomnia",
-     "nome": "Insomnia",
-     "epiteto": "O Reino dos Sonhos",
-     "lema": "Even nightmares dream.",
-     "link": "",
-     "imagem": "/midia/b-insomnia.svg",
-     "texto": "<p>Insomnia ocupa uma posição singular entre as Raízes por apresentar uma fronteira extraordinariamente tênue entre a consciência e a matéria. Sonhos, lembranças, desejos e pesadelos podem adquirir consistência física em seus territórios, originando criaturas, objetos e paisagens que jamais existiram fora do imaginário de alguém. Existem regiões cuja configuração permanece relativamente estável, permitindo o desenvolvimento de cidades e comunidades, enquanto outras sofrem transformações tão profundas que nenhum mapa consegue preservar sua utilidade durante muito tempo. Uma construção pode apresentar detalhes de uma infância esquecida, uma floresta pode nascer de um medo compartilhado, e uma estrada pode conduzir a lugares que seu viajante jamais conheceu enquanto desperto.</p><p>A população desenvolveu diferentes técnicas para interagir com as manifestações oníricas. Há profissionais capazes de interpretar e explorar sonhos, artesãos que trabalham com fragmentos do imaginário e comerciantes especializados em experiências impossíveis de reproduzir nas demais Raízes. Determinados estabelecimentos oferecem aos visitantes a oportunidade de revisitar lembranças, experimentar fantasias ou contemplar acontecimentos que jamais se realizaram. A autenticidade dessas experiências, entretanto, permanece uma questão delicada: aquilo que se manifesta através de um sonho pode refletir uma verdade, uma interpretação distorcida ou simplesmente o desejo de que algo tivesse acontecido de outra maneira.</p><p>Insomnia mantém uma profunda associação com Naevia, Divindade dos Sonhos, e Silas, Divindade dos Pesadelos, cujas autoridades encontram manifestações particularmente expressivas em seus territórios. Nas regiões menos exploradas, existem criaturas que sobreviveram ao desaparecimento daqueles que originalmente as imaginaram, permanecendo livres para desenvolver vontades e identidades próprias. Entre os habitantes, é comum a crença de que nem todo pesadelo pertence a alguém e de que determinadas coisas encontradas durante o sono talvez tenham sonhado conosco muito antes de sabermos de sua existência.</p>"
-    },
-    {
-     "slug": "tenebris",
-     "nome": "Tenebris",
-     "epiteto": "O Reino da Noite Eterna",
-     "lema": "Where dawn has never come.",
-     "link": "",
-     "imagem": "/midia/b-tenebris.svg",
-     "texto": "<p>O amanhecer é um fenômeno estrangeiro em Tenebris. Desde as primeiras eras registradas por seus habitantes, nenhuma luz solar alcançou sua superfície, permitindo que a vida se desenvolvesse sob a influência permanente das luas, das estrelas e de diferentes fontes sobrenaturais de luminosidade. Suas florestas abrigam organismos bioluminescentes, seus jardins cultivam espécies que florescem exclusivamente na escuridão e suas cidades utilizam formas de iluminação que conferem ao território uma aparência inconfundível. Aquilo que outras civilizações associam ao repouso constitui, para os tenebrianos, a condição natural de toda atividade social.</p><p>Ao contrário das interpretações mais supersticiosas, Tenebris não representa uma civilização entregue à barbárie. Seus centros urbanos estão entre os mais sofisticados das Raízes, reunindo grandes universidades, teatros, catedrais, mansões aristocráticas, hospitais e instituições cuja produção intelectual alcançou reconhecimento internacional. Antigas linhagens vampíricas dividem espaço com feiticeiros, humanos e numerosas criaturas adaptadas à ausência da luz solar. A longevidade de parte considerável de sua população permitiu a formação de círculos intelectuais e famílias cuja influência atravessa séculos, preservando tradições que, em outros territórios, sobreviveram apenas através de documentos históricos.</p><p>Tenebris tornou-se particularmente conhecida por seus estudos acerca da essência, da longevidade, das transformações sobrenaturais e dos limites da condição mortal. A liberdade intelectual reivindicada por determinadas instituições atrai pesquisadores, ocultistas e estudiosos interessados em conhecimentos que encontram resistência nas demais Raízes. Nem todas as investigações realizadas em seus territórios desfrutam, contudo, da mesma respeitabilidade pública. Entre salões aristocráticos, bibliotecas particulares e sociedades de acesso restrito, prosperam interesses cuja verdadeira natureza dificilmente ultrapassa as portas de seus estabelecimentos.</p>"
-    },
-    {
-     "slug": "aphanis",
-     "nome": "Aphanis",
-     "epiteto": "A Raiz Perdida",
-     "lema": "A world that forgot itself.",
-     "link": "",
-     "imagem": "/midia/b-aphanis.svg",
-     "texto": "<p>Durante um período que marcou profundamente a história das Raízes, Aphanis deixou de existir para o restante do mundo conhecido. As passagens que conduziam aos seus territórios tornaram-se inacessíveis, as comunicações foram interrompidas e nenhuma das expedições organizadas para restabelecer contato conseguiu alcançar suas fronteiras. Com o passar dos anos, sua ausência deixou de representar apenas uma preocupação política e converteu-se em um dos maiores enigmas cosmológicos da existência contemporânea. Famílias perderam o contato com parentes, instituições foram privadas de seus colaboradores e gerações cresceram conhecendo Aphanis exclusivamente através de relatos, fotografias e registros históricos.</p><p>Seu reaparecimento deveria ter encerrado o mistério. Entretanto, quando as primeiras travessias voltaram a ser realizadas, descobriu-se que seus habitantes não possuíam qualquer lembrança do período durante o qual permaneceram desaparecidos. Conservavam suas identidades, seus conhecimentos e suas memórias anteriores ao isolamento, mas eram incapazes de explicar as transformações ocorridas em suas próprias vidas. Encontraram-se construções cuja inauguração ninguém recordava, documentos assinados por pessoas que não se lembravam de tê-los produzido e crianças cujos primeiros anos de existência estavam ausentes da memória de seus familiares. Havia marcas de acontecimentos que jamais poderiam ser reconstruídos integralmente através dos testemunhos disponíveis.</p><p>A sociedade de Aphanis procura restabelecer sua rotina enquanto confronta as consequências de um passado ao qual não possui acesso. Instituições dedicadas à recuperação de memórias, investigações históricas e pesquisas sobrenaturais atraem estudiosos de diferentes Raízes, interessados em compreender a dimensão do fenômeno. Para seus habitantes, entretanto, o desaparecimento constitui uma tragédia profundamente pessoal. Existem relações cuja formação foi esquecida, decisões cujas motivações permanecem desconhecidas e ausências que ninguém consegue explicar. A maior inquietação de Aphanis reside precisamente na impossibilidade de determinar quanto de sua própria história ainda permanece enterrado naquilo que perdeu.</p>"
-    },
-    {
-     "slug": "orion",
-     "nome": "Orion",
-     "epiteto": "O Reino das Constelações",
-     "lema": "The heavens whisper your fate.",
-     "link": "",
-     "imagem": "/midia/b-orion.svg",
-     "texto": "<p>O firmamento de Orion apresenta uma riqueza que nenhuma outra Raiz conseguiu reproduzir. Mesmo durante as horas mais luminosas do dia, determinados corpos celestes permanecem visíveis, projetando sobre sua superfície manifestações que influenciam a matéria, a magia e os organismos vivos. Constelações percorrem trajetórias reconhecíveis, fenômenos astronômicos modificam temporariamente as propriedades de determinados territórios e períodos de alinhamento estelar podem favorecer manifestações sobrenaturais extraordinárias. Ao longo das eras, a observação do céu deixou de constituir uma atividade exclusivamente contemplativa e tornou-se indispensável à organização da civilização.</p><p>Suas cidades desenvolveram uma arquitetura profundamente influenciada pelos movimentos celestes. Observatórios monumentais, torres de orientação astronômica, templos e instituições acadêmicas foram erguidos de maneira a acompanhar a passagem das estrelas, enquanto calendários complexos orientam celebrações, viagens e práticas mágicas. A astrologia sobrenatural ocupa uma posição respeitada entre seus campos de conhecimento, embora sua interpretação esteja longe de representar uma ciência consensual. Existem diferentes escolas dedicadas à leitura de presságios, à investigação das influências astrais e ao estudo das correspondências entre os acontecimentos celestes e as trajetórias individuais.</p><p>Orion tornou-se um importante destino para aqueles que procuram compreender profecias, despertares e vínculos entre as criaturas e as autoridades cosmológicas. Seus estudiosos, contudo, costumam advertir que interpretar o céu não equivale a possuir conhecimento absoluto sobre o futuro. As estrelas podem revelar convergências, possibilidades e advertências, mas raramente esclarecem todas as circunstâncias que conduzirão à sua realização. Entre os mais antigos observadores de Orion, subsiste a convicção de que o firmamento guarda registros de acontecimentos que ultrapassam a história das civilizações, preservando em sua própria configuração vestígios de eras que nenhuma criatura viva seria capaz de recordar.</p>"
-    },
-    {
-     "slug": "apocrypha",
-     "nome": "Apocrypha",
-     "epiteto": "O Reino dos Deuses Proibidos",
-     "lema": "Your gods are not our gods.",
-     "link": "",
-     "imagem": "/midia/b-apocrypha.svg",
-     "texto": "<p>Apocrypha ocupa uma posição desconfortável na história da existência conhecida. Seus habitantes reconhecem a presença das seis entidades primordiais, mas recusam-se a atribuir-lhes a autoridade cosmológica e a reverência que lhes são concedidas pelas demais civilizações. Em seu lugar, preservam uma tradição religiosa fundamentada na veneração de outras entidades, cujos nomes, manifestações e histórias não encontram correspondência na genealogia divina reconhecida. Segundo suas escrituras, a compreensão convencional acerca do nascimento da existência é incompleta, e aquilo que as demais Raízes consideram uma verdade absoluta representa apenas uma interpretação cuidadosamente preservada através das eras.</p><p>A religião encontra-se profundamente incorporada à sociedade de Apocrypha. Seus centros urbanos abrigam templos monumentais, santuários particulares, instituições teológicas e antigas comunidades dedicadas à preservação de conhecimentos considerados heréticos em outros territórios. Suas manifestações artísticas representam figuras cujas formas desafiam as convenções estabelecidas pela iconografia divina, enquanto determinados textos sagrados descrevem acontecimentos incompatíveis com a cronologia cosmológica conhecida. Entre seus próprios habitantes existem diferentes correntes de interpretação, ordens religiosas rivais e estudiosos que dedicam a vida à compreensão das entidades veneradas por seus ancestrais.</p><p>Nas demais Raízes, os habitantes de Apocrypha são frequentemente considerados fanáticos, hereges ou indivíduos privados da razão. Seus relatos despertam desconfiança entre pesquisadores e autoridades, sobretudo porque suas crenças colocam em questionamento fundamentos utilizados para legitimar instituições religiosas e políticas. Ainda assim, a persistência de suas tradições e a existência de manifestações sobrenaturais associadas a determinados rituais continuam atraindo visitantes interessados em compreender aquilo que a cosmologia convencional não consegue explicar. Para os habitantes de Apocrypha, a incapacidade de reconhecer seus deuses não constitui uma evidência de que eles não existam, mas uma demonstração das limitações daqueles que insistem em procurar a verdade exclusivamente entre as autoridades que aprenderam a venerar.</p>"
-    },
-    {
-     "slug": "perpetuum",
-     "nome": "Perpetuum",
-     "epiteto": "O Mundo das Eras Fragmentadas",
-     "lema": "Time is the cruelest illusion.",
-     "link": "",
-     "imagem": "/midia/b-perpetuum.svg",
-     "texto": "<p>Em Perpetuum, a passagem do tempo não acompanha a proporção experimentada pelas demais Raízes. Uma criatura pode permanecer durante algumas horas em determinados territórios e descobrir, ao retornar para casa, que meses ou mesmo anos transcorreram durante sua ausência. O fenômeno apresenta intensidades distintas conforme a região explorada, tornando a duração de uma viagem uma questão consideravelmente mais complexa do que a distância percorrida. As civilizações locais desenvolveram instrumentos próprios de medição temporal, sistemas de comunicação e formas particulares de organização social, procurando administrar uma condição que acompanha sua existência desde os primeiros registros históricos.</p><p>Essa singularidade transformou profundamente as relações entre os habitantes de Perpetuum e os estrangeiros. Permanecer em seu território pode significar afastar-se de acontecimentos cuja evolução não poderá ser acompanhada, perder momentos importantes da vida de pessoas queridas ou retornar a uma sociedade que já não corresponde àquela deixada para trás. Suas instituições dedicadas ao estudo do Tempo procuram compreender as diferentes proporções temporais, oferecendo orientações aos viajantes e organizando expedições para regiões cuja exploração permanece especialmente arriscada. Existem localidades abandonadas justamente pela impossibilidade de estabelecer uma correspondência segura entre o tempo experimentado em seu interior e aquele transcorrido fora de suas fronteiras.</p><p>Apesar dos riscos, Perpetuum continua atraindo aventureiros, estudiosos, aristocratas e criaturas de diferentes naturezas, muitos deles motivados pela antiga lenda das Três Relíquias da Eternidade. Segundo a tradição, encontram-se ocultos em seus territórios três artefatos de propriedades incomparáveis: o primeiro permitiria retornar a um momento já consumado da existência; o segundo seria capaz de curar qualquer enfermidade, ferimento ou deterioração; e o terceiro concederia ao seu portador a imortalidade. As narrativas divergem quanto às suas origens, às suas formas e às circunstâncias necessárias para reivindicá-los, e nenhuma das numerosas expedições organizadas em sua procura apresentou evidências universalmente reconhecidas de sua descoberta.</p><p>Para muitos, as relíquias representam apenas uma alegoria sobre os três maiores anseios das criaturas mortais: desfazer o passado, preservar aquilo que amam e escapar da própria morte. Outros estão dispostos a sacrificar décadas de suas existências em busca da possibilidade de que a lenda seja verdadeira. Em Perpetuum, entretanto, até mesmo uma procura aparentemente breve pode exigir um preço que seu viajante somente compreenderá quando finalmente decidir retornar.</p>"
-    }
-   ]
-  },
-  {
-   "_block": "territorios",
-   "nome": "Os Domínios Exteriores",
-   "itens": [
-    {
-     "slug": "netherys",
-     "nome": "Netherys",
-     "epiteto": "O Labirinto Eterno",
-     "lema": "The Everlasting Labyrinth.",
-     "link": "",
-     "imagem": "/midia/b-netherys.svg",
-     "texto": "<p>Gentílico: netheryano. Netherys desenvolveu-se a partir do primeiro plano espiritual criado por Alma e Realidade. Neral acompanha a morte e Serevan orienta a existência desencarnada. A Raiz não possui mapa permanente: seus corredores conectam cidades, florestas, rios, bibliotecas, templos e territórios maiores que muitos mundos. Há sociedades de mortos, criaturas nativas e existências vivas ou híbridas capazes de atravessar suas passagens. Nem todos os habitantes já experimentaram a morte. O Limiar recebe, identifica e orienta os recém-desencarnados. A Necrópole Viva é habitada por espíritos que escolhem permanecer. O Mnemosyne preserva identidades, registros e trajetórias, e pode possuir mecanismos próprios de reconhecimento. Os Corredores Extraviados abrigam almas perdidas, fragmentadas e criaturas que abandonaram caminhos convencionais. O Ossuário das Essências contém consciências submetidas a condições perigosas ou excepcionais, não uma punição automática por maldade.</p>"
-    },
-    {
-     "slug": "dresk",
-     "nome": "Dresk",
-     "epiteto": "O Domínio Irrestrito",
-     "lema": "The Unrestricted Realm.",
-     "link": "",
-     "imagem": "/midia/b-dresk.svg",
-     "texto": "<p>Gentílico: dreskiano. Dresk é a Raiz mais luxuosa e perigosa da existência. Seus hotéis, boates, teatros, restaurantes, cassinos, jardins, praias e estabelecimentos privados atraem mortais, criaturas sobrenaturais e divindades que desejam desfrutar prazeres sem as convenções de seus mundos de origem. Não possui governante, código jurídico universal ou autoridade coletiva das Potestades. Proprietários estabelecem regras particulares apenas onde conseguem sustentá-las. A liberdade de um visitante convive com a liberdade de outras existências de ameaçá-lo. Qualquer pessoa pode entrar ou sair livremente, inclusive os personagens jogáveis. As oito Potestades estão fisicamente exiladas: podem circular em Dresk e projetar-se astralmente em outros mundos, mas não atravessar corpóreamente suas fronteiras. A população é diversa e não é inerentemente maligna. O The Velvet é um de seus estabelecimentos mais conhecidos. O Banquete das Oito Cadeiras é uma tradição própria, não necessariamente ligada a ele.</p>"
-    },
-    {
-     "slug": "vhaldris",
-     "nome": "Vhaldris",
-     "epiteto": "O Abismo dos Condenados",
-     "lema": "The Abyss of the Condemned.",
-     "link": "",
-     "imagem": "/midia/b-vhaldris.svg",
-     "texto": "<p>Um território glacial e montanhoso, cortado por um abismo de profundidade desconhecida. Uma ponte monumental atravessa o precipício; sob ela, suspensa e parcialmente incrustada nas paredes rochosas, encontra-se uma prisão sobrenatural.</p>"
-    },
-    {
-     "slug": "primeiro-refugio",
-     "nome": "O Primeiro Refúgio",
-     "epiteto": "",
-     "lema": "The First Sanctuary.",
-     "link": "",
-     "imagem": "/midia/b-refugio.svg",
-     "texto": "<p>Primeira Raiz criada por Realidade e Ordem, conhecida através das tradições da Primeira Era. É descrita como um lugar que preserva estruturas anteriores à organização convencional dos mundos.</p>"
-    },
-    {
-     "slug": "colecao-de-namur",
-     "nome": "A Coleção de Namûr",
-     "epiteto": "",
-     "lema": "The Museum of Lost Wonders.",
-     "link": "",
-     "imagem": "/midia/b-colecao-de-namur.svg",
-     "texto": "<p>Domínio particular descrito nas lendas como uma coleção de regiões, criaturas, cidades e manifestações raras. Sua natureza distingue-se das Raízes habitadas convencionalmente.</p>"
-    },
-    {
-     "slug": "raiz-das-cinzas",
-     "nome": "A Raiz das Cinzas",
-     "epiteto": "",
-     "lema": "The Ashen Realm.",
-     "link": "",
-     "imagem": "/midia/b-raiz-das-cinzas.svg",
-     "texto": "<p>Mundo devastado cuja destruição originou Therys, Divindade da Entropia. Ruínas, fragmentos e materiais de propriedades incomuns sobreviveram à catástrofe. A tradição dos Marković está relacionada à preservação e ao estudo desses vestígios.</p>"
-    }
-   ]
-  }
- ]
+  ]
 }
