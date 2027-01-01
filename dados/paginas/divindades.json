@@ -1,0 +1,72 @@
+{
+ "titulo": "Divindades",
+ "rotulo": "Entidades",
+ "chamada": "",
+ "banner_link": "",
+ "banner": "",
+ "blocos": [
+  {
+   "_block": "texto",
+   "html": "<p><em>Naturezas, origens, manifestações e genealogias</em></p>\n<p>As Divindades surgiram depois das existências superiores e assumiram funções sobre fenômenos e criações que não dependem necessariamente delas para continuar existindo. Podem amar, odiar, escolher, mudar e contradizer as expectativas de suas autoridades. O culto possui valor cultural e político, não constitui uma fonte indispensável de poder. São imortais em condições convencionais, podem assumir diferentes formas e possuem uma Forma Pura. Seus princípios são Pluralidade, Individualidade, Imortalidade, Manifestação, Autoridade, Mutabilidade e Ascensão.</p>\n<p>As classes Ancestrais, Superiores e Menores representam posições cosmológicas, não simples idade, antiguidade ou parentesco. Uma divindade pode alterar sua condição e conquistar, dividir ou perder autoridades.</p>\n<p>As Concebidas nascem de relações reprodutivas entre existências superiores ou divinas. As Emanadas surgem espontaneamente de acontecimentos, como sangue primordial, pesadelos coletivos, lágrimas ou promessas quebradas. As Germinadas nascem de estruturas ou organismos, como árvores, estrelas e o coração preservado de uma criatura. As Constituídas são produzidas deliberadamente e conquistam independência. As Ascendidas eram anteriormente de outra natureza. As Reconstituídas surgem de fragmentos de uma divindade destruída, com nova identidade, não como simples ressurreição.</p>\n<p>A morte física, a perda de autoridade e a extinção de uma natureza não são conceitos equivalentes. Existem tradições que descrevem a possibilidade de destruir uma divindade, conhecida como Deicídio.</p>\n"
+  },
+  {
+   "_block": "filtro",
+   "rotulo": "Filtrar por nome"
+  },
+  {
+   "_block": "perfis",
+   "estilo": "anc",
+   "indice": false,
+   "lista": [
+    {
+     "nome": "Astraea",
+     "epiteto": "Raízes",
+     "ator": "Gemma Chan",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Peregrina dos Mundos germinou de uma estrela criada por Realidade e presente simultaneamente em diferentes Raízes. Aventureira, carismática, sensual, independente e intelectualmente inquieta, abre, localiza, estabiliza e isola passagens e fronteiras entre as Raízes. Sua Forma Pura é uma figura translúcida de nebulosas e céus. É mãe de Nisara, concebida com Othran.</p>"
+    },
+    {
+     "nome": "Vespera",
+     "epiteto": "Magia",
+     "ator": "Katie McGrath",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Tecelã do Impossível, também Primeira Feiticeira, foi concebida por Ordem e Caos após o nascimento da magia. Brilhante, ambiciosa, vaidosa, sedutora, irreverente e obsessiva, conquistou sua autoridade pelo estudo. Manipula estruturas mágicas, mas não automaticamente as essências superiores. Sua Forma Pura apresenta fios luminosos e sigilos.</p>"
+    },
+    {
+     "nome": "Eiravel",
+     "epiteto": "Vida",
+     "ator": "Lupita Nyong’o",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Mãe das Raízes Eternas germinou de uma árvore plantada por Alma, a quem considera mãe sem relação biológica. Maternal, afetuosa, possessiva, intensa e determinada, é capaz de realizar atos terríveis para preservar quem ama. Governa a vitalidade, a regeneração, a fertilidade e os organismos, mas não restaura essências absolutamente extintas. Sua Forma Pura reúne raízes e estruturas orgânicas. Concebeu Soren com Neral e preservou o coração do qual Evangeline germinou.</p>"
+    },
+    {
+     "nome": "Neral",
+     "epiteto": "Morte",
+     "ator": "Tom Hiddleston",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>O Último Anfitrião, o Misericordioso, emanou da primeira morte causada por Fim. Não é a alma da criatura morta nem seu filho biológico. Genuinamente gentil, compassivo, introspectivo e melancólico, respeita a mortalidade e acompanha a transição dos mortos. Sua autoridade inclui morte biológica, decomposição e passagem espiritual. A Forma Pura manifesta asas negras e rastros luminosos das existências falecidas. É pai de Soren. Netherys constitui um de seus centros de atuação.</p>"
+    },
+    {
+     "nome": "Naevia",
+     "epiteto": "Sonhos",
+     "ator": "Victoria Pedretti",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Senhora do Palácio Adormecido emanou do primeiro pesadelo coletivo de uma civilização em tragédia e conquistou a autoridade dos Sonhos. Excêntrica, imaginativa, teatral, sedutora e emocionalmente volátil, ama existências que somente podem viver em sonhos. Governa sono, mundos oníricos, comunicação e manifestações temporárias da imaginação. Sua Forma Pura é feita de portas e paisagens. Concebeu Lazren com Kasûr e Silas com Othran. Sua lenda central é a Cidade que Adormeceu por Mil Anos.</p>"
+    },
+    {
+     "nome": "Nymeris",
+     "epiteto": "Sobrenatural",
+     "ator": "Anya Chalotra",
+     "legenda": "",
+     "retrato": "",
+     "texto": "<p>A Mãe dos Impossíveis foi constituída por Lemnur e Kasûr em um experimento de combinação de naturezas. Rebelou-se contra seus criadores e protegeu vítimas de suas experiências. Inteligente, sarcástica, curiosa, empática, independente e violenta diante da crueldade, percebe e manipula naturezas sobrenaturais, desperta poderes e interfere em metamorfose e hereditariedade, sem produzir ascensão automaticamente. Sua Forma Pura reúne diferentes espécies. É associada à proteção de refugiados e à diversidade sobrenatural.</p>"
+    }
+   ]
+  }
+ ]
+}

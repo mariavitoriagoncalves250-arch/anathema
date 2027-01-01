@@ -1,245 +1,237 @@
 {
-  "marca": "ANATHEMA",
-  "subtitulo": "THE DEATH OF ETERNITY",
-  "slogan": "Eternity has never seemed so fragile.",
-  "menu": [
+ "marca": "ANATHEMA",
+ "subtitulo": "THE DEATH OF ETERNITY",
+ "slogan": "Eternity has never seemed so fragile.",
+ "menu": [
+  {
+   "nome": "Início",
+   "destino": "inicio"
+  },
+  {
+   "nome": "O Universo",
+   "destino": "cosmologia",
+   "itens": [
     {
-      "nome": "Início",
-      "destino": "inicio"
+     "nome": "Cosmologia",
+     "destino": "cosmologia"
     },
     {
-      "nome": "O Universo",
-      "destino": "cosmologia",
-      "itens": [
-        {
-          "nome": "Cosmologia",
-          "destino": "cosmologia"
-        },
-        {
-          "nome": "As Duas Presenças",
-          "destino": "duas-presencas"
-        },
-        {
-          "nome": "A Criação",
-          "destino": "criacao"
-        },
-        {
-          "nome": "Hierarquia Cosmológica",
-          "destino": "hierarquia-cosmologica"
-        },
-        {
-          "nome": "Cronologia",
-          "destino": "cronologia"
-        }
-      ]
+     "nome": "As Duas Presenças",
+     "destino": "duas-presencas"
     },
     {
-      "nome": "Entidades",
-      "destino": "primordiais",
-      "itens": [
-        {
-          "nome": "Primordiais",
-          "destino": "primordiais"
-        },
-        {
-          "nome": "Potestades",
-          "destino": "potestades"
-        },
-        {
-          "nome": "Divindades Ancestrais",
-          "destino": "divindades-ancestrais"
-        },
-        {
-          "nome": "Divindades Superiores",
-          "destino": "divindades-superiores"
-        },
-        {
-          "nome": "Divindades Menores",
-          "destino": "divindades-menores"
-        },
-        {
-          "nome": "Genealogias Divinas",
-          "destino": "genealogias-divinas"
-        }
-      ]
+     "nome": "A Criação",
+     "destino": "criacao"
     },
     {
-      "nome": "Raízes",
-      "destino": "as-raizes",
-      "itens": [
-        {
-          "nome": "Enciclopédia das Raízes",
-          "destino": "as-raizes"
-        },
-        {
-          "nome": "Meridiana",
-          "destino": "meridiana"
-        },
-        {
-          "nome": "A Sinarquia",
-          "destino": "sinarquia"
-        },
-        {
-          "nome": "O Empíreo",
-          "destino": "empireo"
-        }
-      ]
+     "nome": "Hierarquia Cosmológica",
+     "destino": "hierarquia-cosmologica"
     },
     {
-      "nome": "Ambientação",
-      "destino": "ambientacao"
-    },
-    {
-      "nome": "Famílias",
-      "destino": "familias",
-      "itens": [
-        {
-          "nome": "Valcourt",
-          "destino": "valcourt"
-        },
-        {
-          "nome": "Kessler",
-          "destino": "kessler"
-        },
-        {
-          "nome": "Reinhardt",
-          "destino": "reinhardt"
-        },
-        {
-          "nome": "Fairchild",
-          "destino": "fairchild"
-        },
-        {
-          "nome": "D’Aubigny",
-          "destino": "daubigny"
-        },
-        {
-          "nome": "Farouk",
-          "destino": "farouk"
-        },
-        {
-          "nome": "Matsuda",
-          "destino": "matsuda"
-        },
-        {
-          "nome": "Monteluce",
-          "destino": "monteluce"
-        },
-        {
-          "nome": "Devereux",
-          "destino": "devereux"
-        },
-        {
-          "nome": "Morrow",
-          "destino": "morrow"
-        },
-        {
-          "nome": "Everhart",
-          "destino": "everhart"
-        },
-        {
-          "nome": "Okafor",
-          "destino": "okafor"
-        },
-        {
-          "nome": "Marković",
-          "destino": "markovic"
-        }
-      ]
-    },
-    {
-      "nome": "Sociedades",
-      "destino": "sociedades-secretas"
-    },
-    {
-      "nome": "Sistemas",
-      "destino": "regras-gerais",
-      "itens": [
-        {
-          "nome": "Espécies Sobrenaturais",
-          "destino": "especies-sobrenaturais"
-        },
-        {
-          "nome": "Magia",
-          "destino": "magia"
-        },
-        {
-          "nome": "Ramos Mágicos",
-          "destino": "ramos-magicos"
-        },
-        {
-          "nome": "Poderes",
-          "destino": "poderes"
-        },
-        {
-          "nome": "Apadrinhamento Divino",
-          "destino": "apadrinhamento-divino"
-        },
-        {
-          "nome": "Ascensão",
-          "destino": "ascensao"
-        },
-        {
-          "nome": "Combate",
-          "destino": "combate"
-        },
-        {
-          "nome": "Sistema de Dados",
-          "destino": "sistema-de-dados"
-        },
-        {
-          "nome": "Regras Gerais",
-          "destino": "regras-gerais"
-        }
-      ]
-    },
-    {
-      "nome": "Personagens",
-      "destino": "players",
-      "itens": [
-        {
-          "nome": "Players",
-          "destino": "players"
-        },
-        {
-          "nome": "NPCs",
-          "destino": "npcs"
-        },
-        {
-          "nome": "Fichas",
-          "destino": "fichas"
-        },
-        {
-          "nome": "Vagas Disponíveis",
-          "destino": "vagas-disponiveis"
-        }
-      ]
-    },
-    {
-      "nome": "Glossário",
-      "destino": "glossario"
+     "nome": "Cronologia",
+     "destino": "cronologia"
     }
-  ],
-  "rodape": [
+   ]
+  },
+  {
+   "nome": "Entidades",
+   "destino": "primordiais",
+   "itens": [
     {
-      "nome": "O Universo",
-      "destino": "cosmologia"
+     "nome": "Primordiais",
+     "destino": "primordiais"
     },
     {
-      "nome": "Atlas",
-      "destino": "eden"
+     "nome": "Potestades",
+     "destino": "potestades"
     },
     {
-      "nome": "Famílias",
-      "destino": "familias"
+     "nome": "Divindades",
+     "destino": "divindades"
     },
     {
-      "nome": "Regras",
-      "destino": "regras-gerais"
-    },
-    {
-      "nome": "Glossário",
-      "destino": "glossario"
+     "nome": "Genealogias Divinas",
+     "destino": "genealogias-divinas"
     }
-  ]
+   ]
+  },
+  {
+   "nome": "Raízes",
+   "destino": "as-raizes",
+   "itens": [
+    {
+     "nome": "Enciclopédia das Raízes",
+     "destino": "as-raizes"
+    },
+    {
+     "nome": "Meridiana",
+     "destino": "meridiana"
+    },
+    {
+     "nome": "A Sinarquia",
+     "destino": "sinarquia"
+    },
+    {
+     "nome": "O Empíreo",
+     "destino": "empireo"
+    }
+   ]
+  },
+  {
+   "nome": "Ambientação",
+   "destino": "ambientacao"
+  },
+  {
+   "nome": "Famílias",
+   "destino": "familias",
+   "itens": [
+    {
+     "nome": "Valcourt",
+     "destino": "valcourt"
+    },
+    {
+     "nome": "Kessler",
+     "destino": "kessler"
+    },
+    {
+     "nome": "Reinhardt",
+     "destino": "reinhardt"
+    },
+    {
+     "nome": "Fairchild",
+     "destino": "fairchild"
+    },
+    {
+     "nome": "D’Aubigny",
+     "destino": "daubigny"
+    },
+    {
+     "nome": "Farouk",
+     "destino": "farouk"
+    },
+    {
+     "nome": "Matsuda",
+     "destino": "matsuda"
+    },
+    {
+     "nome": "Monteluce",
+     "destino": "monteluce"
+    },
+    {
+     "nome": "Devereux",
+     "destino": "devereux"
+    },
+    {
+     "nome": "Morrow",
+     "destino": "morrow"
+    },
+    {
+     "nome": "Everhart",
+     "destino": "everhart"
+    },
+    {
+     "nome": "Okafor",
+     "destino": "okafor"
+    },
+    {
+     "nome": "Marković",
+     "destino": "markovic"
+    }
+   ]
+  },
+  {
+   "nome": "Sociedades",
+   "destino": "sociedades-secretas"
+  },
+  {
+   "nome": "Sistemas",
+   "destino": "regras-gerais",
+   "itens": [
+    {
+     "nome": "Espécies Sobrenaturais",
+     "destino": "especies-sobrenaturais"
+    },
+    {
+     "nome": "Magia",
+     "destino": "magia"
+    },
+    {
+     "nome": "Ramos Mágicos",
+     "destino": "ramos-magicos"
+    },
+    {
+     "nome": "Poderes",
+     "destino": "poderes"
+    },
+    {
+     "nome": "Apadrinhamento Divino",
+     "destino": "apadrinhamento-divino"
+    },
+    {
+     "nome": "Ascensão",
+     "destino": "ascensao"
+    },
+    {
+     "nome": "Combate",
+     "destino": "combate"
+    },
+    {
+     "nome": "Sistema de Dados",
+     "destino": "sistema-de-dados"
+    },
+    {
+     "nome": "Regras Gerais",
+     "destino": "regras-gerais"
+    }
+   ]
+  },
+  {
+   "nome": "Personagens",
+   "destino": "players",
+   "itens": [
+    {
+     "nome": "Players",
+     "destino": "players"
+    },
+    {
+     "nome": "NPCs",
+     "destino": "npcs"
+    },
+    {
+     "nome": "Fichas",
+     "destino": "fichas"
+    },
+    {
+     "nome": "Vagas Disponíveis",
+     "destino": "vagas-disponiveis"
+    }
+   ]
+  },
+  {
+   "nome": "Glossário",
+   "destino": "glossario"
+  }
+ ],
+ "rodape": [
+  {
+   "nome": "O Universo",
+   "destino": "cosmologia"
+  },
+  {
+   "nome": "Atlas",
+   "destino": "eden"
+  },
+  {
+   "nome": "Famílias",
+   "destino": "familias"
+  },
+  {
+   "nome": "Regras",
+   "destino": "regras-gerais"
+  },
+  {
+   "nome": "Glossário",
+   "destino": "glossario"
+  }
+ ]
 }

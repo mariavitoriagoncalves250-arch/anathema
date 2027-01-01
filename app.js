@@ -22,7 +22,7 @@ var duo=function(x){return '<div class="an-duo">'+x+'</div><!--duo-->'};
 function card(p,cat,col){var id=slug(p.nome),ep=p.epiteto||p.papel;
  if(col)return '<article class="an-entity an-'+cat+'" id="'+id+'" data-name="'+id+'"><figure><div class="an-portrait">'+(p.link||p.retrato?'<img src="'+src(p.link||p.retrato)+'" alt="'+$(p.nome)+'" referrerpolicy="no-referrer">':'')+'</div></figure><div><h3>'+$(p.nome)+'</h3>'+(ep?'<p class="an-epithet">'+$(ep)+'</p>':'')+(p.ator?'<p class="an-actor">Photo player <b>'+$(p.ator)+'</b></p>':p.legenda?'<p class="an-actor">'+$(p.legenda)+'</p>':'')+rich(p.texto)+'</div></article>';
  return '<article class="an-entity an-'+cat+'" id="'+id+'" data-name="'+id+'"><figure><div class="an-portrait">'+(p.link||p.retrato?'<img src="'+src(p.link||p.retrato)+'" alt="'+$(p.nome)+'" referrerpolicy="no-referrer">':'')+'</div><figcaption>'+(p.ator?'Photo player<br><b>'+$(p.ator)+'</b>':$(p.legenda||'Retrato'))+'</figcaption></figure><div><h3>'+$(p.nome)+'</h3>'+(ep?'<p class="an-epithet">'+$(ep)+'</p>':'')+rich(p.texto)+'</div></article>'}
-var PERFIS=['primordiais','potestades','divindades-ancestrais','divindades-superiores','divindades-menores'];
+var PERFIS=['primordiais','potestades','divindades'];
 var LAB={concebida:'concepção',emanada:'emanação',germinada:'germinação',constituida:'criação deliberada'};
 function where(){return Promise.all(PERFIS.map(function(s){return get('paginas/'+s).then(function(p){return[s,p]},function(){return null})})).then(function(a){var w={};a.forEach(function(x){if(x)L(x[1].blocos).forEach(function(b){if(b._block==='perfis')L(b.lista).forEach(function(p){w[slug(p.nome)]=x[0]})})});return w})}
 function crest(f){return f.nome.replace('D’','').charAt(0)}
@@ -83,6 +83,7 @@ function territorio(t,id,list){var ds=L(t.distritos),block=function(d){return '<
 function search(){var i=view.querySelector('.an-search');if(!i)return;var box=i.parentNode;
  i.addEventListener('input',function(){var q=slug(i.value);[].forEach.call(box.querySelectorAll('.an-district'),function(d){var found=0;[].forEach.call(d.querySelectorAll('.an-place'),function(e){var ok=e.dataset.name.indexOf(q)>-1;e.style.display=ok?'':'none';if(ok)found++});d.style.display=found?'':'none'})})}
 function go(){var h=location.hash;if(h&&h.indexOf('#/')!==0)return;var p=h.slice(2).split('~'),s=p[0]||'inicio',a=p[1],n=++turn,done=function(x){if(n===turn){show(x,a);search()}};
+ if(/^divindades-(ancestrais|superiores|menores)$/.test(s)){location.replace('#/divindades'+(a?'~'+a:''));return}
  if(s==='dominios-exteriores'){location.replace('#/as-raizes');return}
  if(s.indexOf('ambientacao-')===0){var id=s.slice(12);return Promise.all([get('locais/'+id),order()]).then(function(r){var t=r[0];done(frame(s,{rotulo:'Ambientação',titulo:t.nome,chamada:t.subtitulo},territorio(t,id,r[1])))},function(){done(frame(s,{rotulo:'',titulo:'Página não encontrada'},''))})}
  var f=FAM.filter(function(x){return x.slug===s})[0];
@@ -90,7 +91,7 @@ function go(){var h=location.hash;if(h&&h.indexOf('#/')!==0)return;var p=h.slice
  if(f){var P=familia(f);return done(frame(s,P,P.html))}
  get('paginas/'+s).then(function(P){var need=L(P.blocos).some(function(b){return b._block==='genealogia'});
   var mp=L(P.blocos).filter(function(b){return b._block==='mapa'})[0];
-  return Promise.all([need?where():{},mp?Promise.all(L(mp.territorios).map(lugar)):[]]).then(function(r){var w=r[0],lugares=r[1].filter(Boolean);done(frame(s,P,(P.banner_link?pic('an-banner an-gif',P.banner_link,P.titulo):P.banner?'<div class="an-banner '+motif(P.banner)+'" role="presentation" style="background-image:url(\''+path(P.banner)+'\')"></div>':'')+L(P.blocos).map(function(b){return B[b._block]?B[b._block](b,{where:w,lugares:lugares,duo:s==='npcs'||s==='players'}):''}).join('')))})
+  return Promise.all([need?where():{},mp?Promise.all(L(mp.territorios).map(lugar)):[]]).then(function(r){var w=r[0],lugares=r[1].filter(Boolean);done(frame(s,P,(P.banner_link?pic('an-banner an-gif',P.banner_link,P.titulo):P.banner?'<div class="an-banner '+motif(P.banner)+'" role="presentation" style="background-image:url(\''+path(P.banner)+'\')"></div>':'')+L(P.blocos).map(function(b){return B[b._block]?B[b._block](b,{where:w,lugares:lugares,duo:s==='npcs'||s==='players'||s==='divindades'}):''}).join('')))})
  },function(){delete cache['paginas/'+s];done(frame(s,{rotulo:'',titulo:'Página não encontrada'},''))})}
 Promise.all([get('site'),get('familias')]).then(function(r){SITE=r[0];FAM=L(r[1].familias);FAM.forEach(function(f){f.nome=f.nome||'';f.slug=f.slug||slug(f.nome)});shellData();addEventListener('hashchange',go);go()}).catch(function(){view.innerHTML='<p style="text-align:center;padding:80px 20px">Não foi possível carregar os dados do site. Confira se o último arquivo editado em "dados" está correto.</p>'});
 })();
