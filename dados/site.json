@@ -44,6 +44,10 @@
         {
           "nome": "Potestades",
           "destino": "potestades"
+        },
+        {
+          "nome": "Divindades",
+          "destino": "divindades"
         }
       ]
     },
