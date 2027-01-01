@@ -1,12 +1,12 @@
 {
- "titulo": "O Empíreo",
- "rotulo": "Atlas",
- "chamada": "",
- "banner": "/midia/b-empireo.svg",
- "blocos": [
-  {
-   "_block": "texto",
-   "html": "<p>O Empíreo pertence à Raiz de Eden, mas está separado de sua existência física convencional. Possui aposentos, jardins, propriedades e ambientes privados para os seis, além do salão em que se reúnem formalmente. Não pode ser alcançado por altitude, portais ordinários ou exploração. Os Primordiais não permanecem ali continuamente; suas manifestações podem circular entre os mundos.</p>\n<p>Apenas o Grão-Soberano pode solicitar uma audiência institucional no Empíreo, sempre com um Primordial de cada vez e mediante autorização. Não participa do Concílio. As audiências deixam registros administrativos. São reconhecidos quatro Concílios Primordiais na história pública; reuniões sociais dos seis não constituem um Concílio formal.</p>\n"
-  }
- ]
+  "titulo": "O Empíreo",
+  "rotulo": "Atlas",
+  "banner_link": "https://i.pinimg.com/originals/65/da/b5/65dab543c99e62d9a9563a25e3a01743.gif",
+  "banner": "/midia/b-empireo.svg",
+  "blocos": [
+    {
+      "html": "<p>O Empíreo pertence à Raiz de Eden, mas está separado de sua existência física convencional. Possui aposentos, jardins, propriedades e ambientes privados para os seis, além do salão em que se reúnem formalmente. Não pode ser alcançado por altitude, portais ordinários ou exploração. Os Primordiais não permanecem ali continuamente; suas manifestações podem circular entre os mundos.</p>\n<p>Apenas o Grão-Soberano pode solicitar uma audiência institucional no Empíreo, sempre com um Primordial de cada vez e mediante autorização. Não participa do Concílio. As audiências deixam registros administrativos. São reconhecidos quatro Concílios Primordiais na história pública; reuniões sociais dos seis não constituem um Concílio formal.</p>\n",
+      "_block": "texto"
+    }
+  ]
 }
