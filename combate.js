@@ -67,7 +67,8 @@ function decorate(text,secs){
    var v=c.textContent.trim();if(v==='Sim'||v==='Não')c.classList.add(v==='Sim'?'cb-yes':'cb-no');
    var m=/^\+(\d) dados?: (\d)d20$/.exec(v);if(m){var pips=el('span','cb-dice');for(var n=0;n<+m[2];n++)pips.appendChild(el('i'));pips.setAttribute('aria-hidden','true');c.appendChild(pips)}})})});
  /* perguntas: botão para abrir ou fechar todas */
- var faq=secs.filter(function(s){return +s.num===17})[0];
+ var faq=secs.filter(function(s){return /d[uú]vidas/i.test(s.name)})[0];
+ if(faq)faq.el.classList.add('cb-faq');
  if(faq){var ds=all('details',faq.el);if(ds.length){var b=el('button','cb-link','Abrir todas as respostas');b.type='button';
   b.onclick=function(){var open=ds.some(function(d){return !d.open});ds.forEach(function(d){d.open=open});b.textContent=open?'Fechar todas as respostas':'Abrir todas as respostas'};
   faq.el.querySelector('h2').after(b)}}
@@ -84,7 +85,8 @@ function floating(secs,sim){
  var open=function(t,node,from){title.textContent=t;body.textContent='';body.appendChild(node);opener=from;drawer.hidden=false;document.body.classList.add('cb-lock');body.scrollTop=0;drawer.querySelector('.cb-x').focus()};
  var btn=function(label,fn){var b=el('button',null,label);b.type='button';b.onclick=function(){fn(b)};bar.appendChild(b);return b};
  btn('Seções',function(b){var n=el('nav','cb-list');secs.forEach(function(s,i){var a=el('button',i===current?'on':null);a.type='button';a.appendChild(el('b',null,s.num||'·'));a.appendChild(document.createTextNode(s.name));a.onclick=function(){close();jump(s.el)};n.appendChild(a)});open('Seções',n,b)});
- btn('Resumo',function(b){var r=secs.filter(function(s){return +s.num===18})[0]||secs[secs.length-1],c=r.el.cloneNode(true);c.removeAttribute('id');c.querySelector('h2').remove();c.className='cb-quick';open('Resumo rápido',c,b)});
+ var r=secs.filter(function(s){return +s.num===18||/resumo/i.test(s.name)})[0];
+ if(r)btn('Resumo',function(b){var c=r.el.cloneNode(true);c.removeAttribute('id');c.querySelector('h2').remove();c.className='cb-quick';open('Resumo rápido',c,b)});
  btn('Simulador',function(){jump(sim)});
  btn('↑',function(){window.scrollTo(0,0)}).setAttribute('aria-label','Voltar ao topo');
  document.body.appendChild(bar);document.body.appendChild(drawer);
@@ -94,7 +96,7 @@ function floating(secs,sim){
 
 /* ---------- regras do simulador, fiéis ao manual ---------- */
 function modifier(v){return v>=6?3:v>=4?2:v>=2?1:0}
-function grade(total){return total>=20?'Resultado crítico':total>=16?'Sucesso elevado':total>=11?'Sucesso':total>=6?'Falha ou sucesso parcial, quando cabível':'Falha grave'}
+function grade(total){return total>=20?'Resultado crítico':total>=16?'Sucesso elevado':total>=11?'Sucesso':total>=6?'Falha ou sucesso parcial, quando cabível':total>=3?'Falha grave':'Erro crítico'}
 function d20(){if(window.crypto&&crypto.getRandomValues){var a=new Uint32Array(1),max=4294967280;do{crypto.getRandomValues(a)}while(a[0]>=max);return a[0]%20+1}return 1+Math.floor(Math.random()*20)}
 function roll(side,random){var net=side.adv-side.dis,n=1+Math.abs(net),dice=[],i;for(i=0;i<n;i++)dice.push(random());
  var kept=net<0?Math.min.apply(null,dice):Math.max.apply(null,dice),mod=modifier(side.attr);
@@ -104,28 +106,24 @@ window.COMBATE_REGRAS={modifier:modifier,grade:grade,roll:roll};
 function simulator(){
  var d=el('details','cb-sim');d.id='simulador';
  var field=function(k,label,value,max){return '<label><span>'+label+'</span><input type="number" inputmode="numeric" name="'+k+'" value="'+value+'" min="0"'+(max!=null?' max="'+max+'"':'')+'></label>'};
- var grades=['Mortais e sobrenaturais comuns','Divindades Menores','Divindades Superiores','Divindades Ancestrais','Potestades','Primordiais'];
- var side=function(k,title){return '<fieldset data-side="'+k+'"><legend>'+title+'</legend>'+field('attr','Valor do atributo (0 a 6)',2,6)+field('bonus','Bônus autorizados',0)+field('penalty','Penalidades',0)+field('adv','Vantagens',0)+field('dis','Desvantagens',0)+
-  '<label class="cb-wide"><span>Grau manifestado</span><select name="grau">'+grades.map(function(g,i){return '<option value="'+i+'">'+i+' · '+g+'</option>'}).join('')+'</select></label></fieldset>'};
+ var side=function(k,title){return '<fieldset data-side="'+k+'"><legend>'+title+'</legend>'+field('attr','Valor do atributo (0 a 6)',2,6)+field('bonus','Bônus autorizados',0)+field('penalty','Penalidades',0)+field('adv','Vantagens',0)+field('dis','Desvantagens',0)+'</fieldset>'};
  d.innerHTML='<summary>Simulador de rolagem <em>opcional</em></summary><div class="cb-simbody"><p>Para entender a matemática antes de sofrer com ela. Não substitui o narrador: as rolagens oficiais seguem o canal ou meio indicado pela narração.</p>'+
  '<form novalidate><div class="cb-mode" role="radiogroup" aria-label="Tipo de teste"><label><input type="radio" name="mode" value="vs" checked> Ataque contra defesa</label><label><input type="radio" name="mode" value="dc"> Dificuldade fixa</label></div>'+
  '<div class="cb-sides">'+side('a','Ataque ou teste')+side('b','Defesa')+'</div>'+
  '<label class="cb-dc" hidden><span>Dificuldade anunciada</span><select name="dc">'+[[5,'Muito fácil'],[8,'Fácil'],[11,'Moderada'],[14,'Difícil'],[17,'Muito difícil'],[20,'Extrema'],[23,'Sobrenatural extraordinária'],[26,'Transcendental']].map(function(x){return '<option value="'+x[0]+'"'+(x[0]===11?' selected':'')+'>'+x[0]+' · '+x[1]+'</option>'}).join('')+'</select></label>'+
- '<label class="cb-check cb-hier"><input type="checkbox" name="hier" checked> A superioridade hierárquica se aplica a esta ação</label>'+
  '<button type="submit" class="an-btn">Rolar</button></form><div class="cb-out" aria-live="polite"></div></div>';
  var form=d.querySelector('form'),out=d.querySelector('.cb-out');
- form.addEventListener('change',function(e){if(e.target.name==='mode'){var dc=e.target.value==='dc';form.querySelector('[data-side=b]').hidden=dc;form.querySelector('.cb-dc').hidden=!dc;form.querySelector('.cb-hier').hidden=dc;form.querySelector('[data-side=a] [name=grau]').closest('label').hidden=dc;out.textContent=''}});
+ form.addEventListener('change',function(e){if(e.target.name==='mode'){var dc=e.target.value==='dc';form.querySelector('[data-side=b]').hidden=dc;form.querySelector('.cb-dc').hidden=!dc;out.textContent=''}});
  var read=function(k){var f=form.querySelector('[data-side='+k+']'),n=function(name,max){var i=f.querySelector('[name='+name+']'),v=Math.max(0,Math.min(max,Math.floor(+i.value||0)));i.value=v;return v};
-  return {attr:n('attr',6),bonus:n('bonus',99),penalty:n('penalty',99),adv:n('adv',30),dis:n('dis',30),grau:+f.querySelector('[name=grau]').value}};
- var show=function(name,r,h){var used=false;return '<div class="cb-res"><h3>'+name+'</h3><p class="cb-kind">'+r.dice.length+'d20'+(r.net>0?', conserva o maior':r.net<0?', conserva o menor':'')+(h?' · inclui +'+h+' de hierarquia':'')+'</p><div class="cb-rolls">'+
+  return {attr:n('attr',6),bonus:n('bonus',99),penalty:n('penalty',99),adv:n('adv',30),dis:n('dis',30)}};
+ var show=function(name,r){var used=false;return '<div class="cb-res"><h3>'+name+'</h3><p class="cb-kind">'+r.dice.length+'d20'+(r.net>0?', conserva o maior':r.net<0?', conserva o menor':'')+'</p><div class="cb-rolls">'+
   r.dice.map(function(v){var k=!used&&v===r.kept;if(k)used=true;return '<span'+(k?' class="kept"':'')+'>'+v+'</span>'}).join('')+'</div><p class="cb-sum">'+r.kept+' (dado) + '+r.mod+' (modificador)'+(r.bonus?' + '+r.bonus+' (bônus)':'')+(r.penalty?' − '+r.penalty+' (penalidades)':'')+' = <b>'+r.total+'</b></p>'+
-  '<p class="cb-grade">'+(r.kept===20&&r.total<20?'20 natural: desempenho crítico':grade(r.total))+(r.kept===1?' · 1 natural: desempenho particularmente ruim, sem derrota automática em confronto':'')+'</p></div>'};
+  '<p class="cb-grade">'+grade(r.total)+'</p></div>'};
  form.addEventListener('submit',function(e){e.preventDefault();
-  var vs=form.querySelector('[name=mode]:checked').value==='vs',a=read('a'),b=vs?read('b'):null,ha=0,hb=0;
-  if(vs&&form.querySelector('[name=hier]').checked){if(a.grau>b.grau){ha=a.grau-b.grau;a.adv+=ha}else if(b.grau>a.grau){hb=b.grau-a.grau;b.adv+=hb}}
+  var vs=form.querySelector('[name=mode]:checked').value==='vs',a=read('a'),b=vs?read('b'):null;
   var ra=roll(a,d20),verdict,html;
-  if(vs){var rb=roll(b,d20);verdict=ra.total>rb.total?'A ofensiva supera a defesa.':ra.total<rb.total?'A defesa prevalece.':'Empate: em regra, favorece a defesa.';html=show('Ataque',ra,ha)+show('Defesa',rb,hb)}
-  else{var dc=+form.querySelector('[name=dc]').value;verdict=ra.total>=dc?'Alcança a dificuldade '+dc+'.':'Não alcança a dificuldade '+dc+'.';html=show('Teste',ra,0)}
+  if(vs){var rb=roll(b,d20);verdict=ra.total>rb.total?'A ofensiva supera a defesa.':ra.total<rb.total?'A defesa prevalece.':'Empate: resolvido pela condição narrativa, considerando a defesa.';html=show('Ataque',ra)+show('Defesa',rb)}
+  else{var dc=+form.querySelector('[name=dc]').value;verdict=ra.total>=dc?'Alcança a dificuldade '+dc+'.':'Não alcança a dificuldade '+dc+'.';html=show('Teste',ra)}
   out.innerHTML='<div class="cb-pair">'+html+'</div><p class="cb-verdict">'+verdict+'</p><p class="cb-note">O grau indicado é uma referência de qualidade. Efeito, consequências e possibilidade cosmológica cabem ao narrador. A coerência, como sempre, tem a última palavra.</p>'});
  return d}
 

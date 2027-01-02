@@ -1,0 +1,45 @@
+/* Sistema de Magia — reaproveita o desenho do Combate (combate.css) e soma o que é próprio da magia. */
+body.mg-on .an-top{display:none}body.mg-on .an-foot{padding-bottom:130px}
+.mg-text .cb-sec>h3{text-align:center;font-size:19px;margin:34px 0 14px}
+.mg-law{max-width:780px;margin:0 auto 34px;padding:6px 30px 22px;border:1px solid var(--hl);outline:1px solid var(--ox);outline-offset:6px;background:radial-gradient(ellipse at 50% 0,#481825aa,#0b0608 72%)}
+.an-text .mg-law p{text-align:center;hyphens:manual}.an-text .mg-law h2+p{font:italic clamp(21px,3.2vw,28px)/1.45 var(--d);color:#fff}
+/* os Caminhos */
+.mg-paths{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin:30px 0}
+.mg-path{--c:#b5afb8;display:flex;flex-direction:column;border:1px solid #827d8755;border-top:3px solid var(--c);background:linear-gradient(180deg,color-mix(in srgb,var(--c) 11%,#0b080c),#08060a 55%);padding:20px 20px 14px;min-width:0}
+.mg-alma{--c:#a9bccd}.mg-ordem{--c:#dad6dc}.mg-realidade{--c:#b7926a}.mg-fim{--c:#8f7f9e}.mg-caos{--c:#b4526c}.mg-destino{--c:#c2ac6e}
+.mg-glyph svg,.mg-node svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.mg-glyph{color:var(--c);text-align:center}.mg-glyph svg{width:58px;height:58px}
+.mg-path h3{text-align:center;font-size:20px;margin:8px 0 12px}
+.an-text .mg-path p{text-align:left;hyphens:manual;margin:0 0 .7em;font-size:.93em}
+.an-text .mg-path p.mg-nature{text-align:center;font-style:italic;color:var(--c)}.mg-nature strong{display:block;font:400 11px var(--d);font-style:normal;letter-spacing:.3em;text-transform:uppercase;color:var(--t)}
+.an-text .mg-path p.mg-rel{margin-top:auto;border-top:1px solid #827d8744;padding-top:10px;display:flex;flex-direction:column;text-align:center;font:11px/2 var(--d);letter-spacing:.18em;text-transform:uppercase}.mg-rel span+span{color:var(--t)}
+/* o ciclo */
+.mg-cycle{margin:30px 0;scroll-margin-top:76px}
+.mg-stage{position:relative;width:100%;max-width:480px;aspect-ratio:1;margin:auto}
+.mg-stage>svg{position:absolute;inset:0;width:100%;height:100%}
+.mg-stage .l{fill:none;stroke:#827d87;stroke-width:1.5}.mg-stage .h{fill:#827d87}
+.mg-stage g.out .l{stroke:#fff;stroke-width:5}.mg-stage g.out .h{fill:#fff}
+.mg-stage g.in .l{stroke:var(--hl);stroke-width:4;stroke-dasharray:7 5}.mg-stage g.in .h{fill:var(--hl)}
+.mg-center{position:absolute;left:33%;right:33%;top:50%;transform:translateY(-50%);margin:0;text-align:center!important;hyphens:manual!important;font:italic 15px/1.4 var(--r);color:var(--t)}
+.mg-node{position:absolute;width:20%;height:20%;transform:translate(-50%,-50%);border-radius:50%;border:1px solid #827d87aa;background:#0b080c;color:var(--b);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:0;cursor:pointer}
+.mg-node svg{width:38%;height:38%}.mg-node span{font:12px var(--d);letter-spacing:.04em}
+.mg-node[aria-pressed=true]{background:var(--b);color:#000;border-color:#fff;outline:1px solid var(--hl);outline-offset:4px}
+.mg-node.beaten{border:3px solid #fff}.mg-node.beats{border:3px dashed var(--hl)}
+.mg-cycle figcaption{margin:18px auto 14px;max-width:440px}
+.mg-info{border:1px solid #827d8755;border-left:3px solid var(--ox);background:#0b080c;padding:16px 22px}
+.mg-info h4{margin:0 0 8px;text-align:center;font-size:21px}
+.mg-info dl{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:auto auto;grid-auto-flow:column;text-align:center;margin:0 0 10px;gap:2px 10px}.mg-info dt{font:10px var(--d);letter-spacing:.2em;text-transform:uppercase;color:var(--hl)}.mg-info dd{margin:0;font:20px var(--d)}
+.an-text .mg-info p{text-align:left;hyphens:manual;margin:.6em 0;font-size:.93em}
+.mg-text .an-legend{max-width:none;margin:0}.mg-text .an-legend summary{line-height:1.5}.mg-text .an-legend p{margin:.8em 0 0;color:var(--s)}
+/* múltiplos Caminhos */
+.mg-warn{border:2px solid #8f3048;background:repeating-linear-gradient(135deg,#48182522 0 2px,transparent 2px 14px),#13080c;padding:6px 26px 30px;margin-block:40px}
+.mg-warn ul{list-style:none;padding:0}.mg-warn li{position:relative;border:1px solid #827d8744;background:#08060a;padding:8px 16px 8px 42px;margin:8px 0}.mg-warn li:before{content:"!";position:absolute;left:15px;top:50%;transform:translateY(-50%);font:18px var(--d);color:var(--hl)}
+.an-text .mg-warn p.mg-permanent{text-align:center;hyphens:manual;font:clamp(20px,3vw,26px)/1.5 var(--d);color:#fff;border-block:2px solid var(--hl);padding:18px 4px;margin:28px 0}
+/* exemplos, modelo de habilidade, fecho */
+.mg-ex{border:1px solid #827d8755;border-left:3px solid var(--ox);background:#0b080c;padding:4px 22px 10px;margin:18px 0}.mg-ex h3{font-size:17px}
+.mg-text h2+p+ul li{margin-bottom:4px}
+.mg-go{width:max-content;max-width:100%;margin:22px auto 0;text-align:center;text-decoration:none}
+.mg-end{max-width:720px;margin:44px auto 0;padding:26px 22px;text-align:center;border:1px solid var(--hl);outline:1px solid var(--ox);outline-offset:5px;background:#1d0c14;font-family:var(--d)}.an-text .mg-end p{text-align:center;hyphens:manual;margin:.5em 0}
+.mg-quick table{font-size:.9em}
+@media(max-width:760px){.mg-paths{grid-template-columns:1fr}.mg-law{padding:4px 16px 16px}.mg-warn{padding:4px 14px 22px}.mg-node span{font-size:10px;letter-spacing:0}.mg-center{font-size:12px;left:31%;right:31%}.mg-info{padding:14px 16px}}
+@media(max-width:480px){.cb-bar button{padding-inline:2px}}
