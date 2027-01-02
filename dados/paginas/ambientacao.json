@@ -1,33 +1,31 @@
 {
- "titulo": "Ambientação",
- "rotulo": "Mapa narrativo",
- "chamada": "The world beyond the veil.",
- "banner_link": "",
- "banner": "",
- "blocos": [
-  {
-   "_block": "texto",
-   "html": "<p>Para além dos grandes acontecimentos que marcaram a história da existência, as Raízes abrigam civilizações, cidades e territórios nos quais milhões de criaturas desenvolvem suas próprias histórias. Entre os palácios de Meridiana, os mercados encantados de Lothéria e os corredores intermináveis de Netherys, existem lugares destinados à convivência, ao conhecimento, ao prazer, à devoção e à exploração do desconhecido.</p><p>Os locais apresentados a seguir constituem os principais espaços disponíveis para o desenvolvimento de cenas. A circulação está sujeita às particularidades de cada território, às condições de acesso de determinadas instituições e às consequências naturais das ações realizadas pelos personagens.</p>"
-  },
-  {
-   "_block": "mapa",
-   "territorios": [
-    "eden",
-    "eldoria",
-    "lotheria",
-    "insomnia",
-    "tenebris",
-    "aphanis",
-    "orion",
-    "apocrypha",
-    "perpetuum",
-    "netherys",
-    "dresk",
-    "vhaldris",
-    "primeiro-refugio",
-    "colecao-de-namur",
-    "raiz-das-cinzas"
-   ]
-  }
- ]
+  "titulo": "Ambientação",
+  "rotulo": "Mapa narrativo",
+  "chamada": "The world beyond the veil.",
+  "blocos": [
+    {
+      "html": "<p>Para além dos grandes acontecimentos que marcaram a história da existência, as Raízes abrigam civilizações, cidades e territórios nos quais milhões de criaturas desenvolvem suas próprias histórias. Entre os palácios de Meridiana, os mercados encantados de Lothéria e os corredores intermináveis de Netherys, existem lugares destinados à convivência, ao conhecimento, ao prazer, à devoção e à exploração do desconhecido.</p><p>Os locais apresentados a seguir constituem os principais espaços disponíveis para o desenvolvimento de cenas. A circulação está sujeita às particularidades de cada território, às condições de acesso de determinadas instituições e às consequências naturais das ações realizadas pelos personagens.</p>",
+      "_block": "texto"
+    },
+    {
+      "territorios": [
+        "eden",
+        "eldoria",
+        "lotheria",
+        "insomnia",
+        "obsidian",
+        "aphanis",
+        "orion",
+        "apocrypha",
+        "perpetuum",
+        "netherys",
+        "dresk",
+        "vhaldris",
+        "primeiro-refugio",
+        "colecao-de-namur",
+        "raiz-das-cinzas"
+      ],
+      "_block": "mapa"
+    }
+  ]
 }
