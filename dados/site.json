@@ -172,6 +172,10 @@
           "destino": "combate"
         },
         {
+          "nome": "Sistema de Tramas",
+          "destino": "tramas"
+        },
+        {
           "nome": "Sistema de Dados",
           "destino": "sistema-de-dados"
         },
