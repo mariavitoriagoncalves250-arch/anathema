@@ -59,3 +59,12 @@ body.tr-on .an-top{display:none}body.tr-on .an-foot{padding-bottom:130px}
 @media(max-width:760px){.tr-index{grid-template-columns:1fr 1fr}.tr-cards{grid-template-columns:1fr 1fr}.tr-cards h3{font-size:14px;letter-spacing:.02em}.tr-versus{grid-template-columns:1fr}.tr-tiles{grid-template-columns:1fr 1fr}.tr-rounds{grid-template-columns:1fr 1fr}.tr-inner{padding-left:18px;margin-left:12px}.tr-law,.tr-end{padding-inline:14px!important}.tr-sheet{padding:4px 16px}}
 @media(max-width:560px){.tr-fork{gap:8px}.tr-fork .tr-node{padding:8px 8px;font-size:.84em}.tr-fork .tr-node h3{font-size:13px;letter-spacing:.04em}.tr-podium{flex-direction:column;align-items:stretch}.tr-podium li{min-height:0!important;flex:none;border-radius:90px 90px 0 0}.tr-podium .p1{order:1}.tr-podium .p2{order:2}.tr-podium .p3{order:3}}
 @media(max-width:420px){.tr-index,.tr-cards{grid-template-columns:1fr}.tr-cards h3{min-height:0}.tr-step b{margin-left:50px}}
+/* cronograma da semana */
+.tr-week{list-style:none;padding:0;margin:22px 0;display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.tr-week li{min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;padding:14px 4px 16px;border:1px solid #827d8755;border-radius:50% 50% 0 0/22px 22px 0 0;background:#0b080c}
+.tr-week b{font:400 13px var(--d);letter-spacing:.06em;color:#fff}.tr-week div{display:flex;flex-direction:column;gap:8px}.tr-week span{font-size:14px;line-height:1.3;color:var(--s);overflow-wrap:break-word;hyphens:auto}
+.tr-week .ev{border-color:var(--hl);background:#1a0c12}.tr-week .main{border-color:var(--b);background:linear-gradient(#3a1320,#140a0f)}.tr-week .off{border-style:dashed;background:none}.tr-week .off span{font-style:italic;color:var(--t)}.tr-week .free{opacity:.55}.tr-week span.due{border-top:1px solid var(--hl);padding-top:8px;color:var(--hl)}
+@media(max-width:760px){.tr-week{grid-template-columns:1fr}.tr-week li{flex-direction:row;text-align:left;align-items:center;border-radius:0;padding:10px 14px;gap:14px}.tr-week b{flex:0 0 74px}.tr-week div{flex:1;min-width:0;gap:4px}.tr-week span{font-size:16px}.tr-week span.due{border:0;padding:0}}
+.tr-tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.tr-tiles div:last-child:nth-child(3n+1){grid-column:1/-1}
+@media(max-width:760px){.tr-tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.tr-tiles div:last-child:nth-child(odd){grid-column:1/-1}}
+@media(max-width:380px){.tr-tiles{grid-template-columns:minmax(0,1fr)}}

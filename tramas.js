@@ -70,6 +70,9 @@ var BUILD=[
 [/prazos/i,function(s){var t=s.el.querySelector('table');if(t){var g=el('div','tr-tiles');rows(s).forEach(function(r){var d=el('div');d.appendChild(el('b',null,r[1]));d.appendChild(el('span',null,r[0]));g.appendChild(d)});(t.closest('.an-scroll')||t).replaceWith(g);g.before(el('p','tr-sub','Prazo habitual'))}
   groups(s).forEach(function(x){var wit=x.itens.filter(function(n){var w=/^(Assim como a administração|Os narradores)/.test(txt(n));if(w)n.classList.add('tr-wit');return w});
    var d=box(x.nome,x.itens.filter(function(n){return wit.indexOf(n)<0}));x.h.replaceWith(d);var after=d;wit.forEach(function(w){after.after(w);after=w})})}],
+[/cronograma/i,function(s){var t=s.el.querySelector('table');if(!t)return;var w=el('ol','tr-week');
+  rows(s).forEach(function(r){var li=el('li',/folga/i.test(r[1])?'off':/trama geral/i.test(r[1])?'main':/evento/i.test(r[1])?'ev':'free');li.appendChild(el('b',null,r[0]));var box=el('div');r[1].split('·').forEach(function(x,i){box.appendChild(el('span',i?'due':null,x.trim()))});li.appendChild(box);w.appendChild(li)});
+  (t.closest('.an-scroll')||t).replaceWith(w)}],
 [/duração/i,function(s){fold(s,/^Eventos particularmente/,null)}],
 [/validade/i,function(s){var u=s.el.querySelector(':scope>ul');if(u){var wrap=el('div','tr-check'),count=el('p','tr-count'),meter=el('div','tr-meter'),fill=el('i'),inputs=[];count.setAttribute('aria-live','polite');meter.appendChild(fill);
    var upd=function(){var n=inputs.filter(function(i){return i.checked}).length;fill.style.width=(100*n/inputs.length)+'%';count.textContent=n===inputs.length?'Tudo conferido. Envie antes do encerramento da rodada.':n+' de '+inputs.length+' itens conferidos';wrap.classList.toggle('done',n===inputs.length)};
@@ -103,7 +106,7 @@ var BUILD=[
   var more=rest.length?box('Por que essa regra existe',rest):null;
   s.el.textContent='';s.el.appendChild(h2);add(s.el,intro);s.el.appendChild(flow);if(more)s.el.appendChild(more);
   s.el.appendChild(el('p','tr-sub','Exemplo de contagem'));s.el.appendChild(rounds);add(s.el,note);wit.forEach(function(w){w.classList.add('tr-wit');s.el.appendChild(w)})}],
-[/despertar/i,function(s){chips(s);fold(s,/^Os despertares naturais/,null)}],
+[/despertar/i,function(s){chips(s);fold(s,/^(Os despertares naturais|Os narradores terão)/,null)}],
 [/ranking semanal/i,function(s){fold(s,/^(O que será|O ranking não representa)/,null)}],
 [/critérios de avaliação/i,function(s,get){var ex=get(/atuações relevantes/i),exs=ex?groups(ex):[],gs=groups(s);if(!gs.length)return;
   var LINK={'estrat':/estrategista/i,'defensiv':/protetor/i,'^atuação ofensiva':/combatente/i,'impacto':/investigador/i,'criativ':/falhou/i};
@@ -150,7 +153,7 @@ function enhance(){
  BUILD.forEach(run);
 
  var ref=get(/consulta rápida/i),essential=el('div','tr-now');
- rows(ref).filter(function(r){return /^(Entrada|Respostas|Narração|Duração|Resumo)/i.test(r[0])}).forEach(function(r){var d=el('div');d.appendChild(el('span',null,r[0]));d.appendChild(el('b',null,r[1]));essential.appendChild(d)});
+ rows(ref).filter(function(r){return /^(Trama geral|Evento recorrente|Folga|Entrada|Respostas|Narração|Duração|Resumo)/i.test(r[0])}).forEach(function(r){var d=el('div');d.appendChild(el('span',null,r[0]));d.appendChild(el('b',null,r[1]));essential.appendChild(d)});
 
  /* módulos e sumário */
  var mods=[],m=null;

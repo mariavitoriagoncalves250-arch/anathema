@@ -1,115 +1,115 @@
 {
-  "titulo": "Sistema de Magia e Caminhos",
-  "rotulo": "Sistemas",
-  "chamada": "The Death of Eternity",
-  "blocos": [
+ "titulo": "Sistema de Magia e Caminhos",
+ "rotulo": "Sistemas",
+ "chamada": "The Death of Eternity",
+ "blocos": [
+  {
+   "html": "<h2>01. A regra soberana</h2><p>A coerência narrativa e cosmológica prevalece sobre qualquer resultado obtido nos dados.</p>",
+   "_block": "texto"
+  },
+  {
+   "html": "<h2>02. O que são os Caminhos?</h2><p>Os Caminhos são naturezas fundamentais pelas quais o poder sobrenatural se manifesta. Eles dão identidade e orientação às habilidades de um personagem, mas não são classes, listas fechadas de feitiços ou catálogos de poderes automaticamente disponíveis.</p><p>A regra geral é que cada indivíduo manifesta um Caminho. Sua relação com ele pode ser inata, adquirida ou desenvolvida durante a existência.</p><p>A manifestação de mais de um constitui uma exceção, acompanhada por consequências próprias.</p><p>Dois personagens pertencentes ao mesmo Caminho podem possuir habilidades radicalmente distintas. A afinidade indica a natureza de seus poderes, não tudo o que conseguem realizar.</p>",
+   "_block": "texto"
+  },
+  {
+   "html": "<h2>03. Os seis Caminhos Primordiais</h2><p>Os seis Caminhos inicialmente reconhecidos correspondem às seis naturezas primordiais da cosmologia.</p><h3>Caminho da Alma</h3><p><strong>Natureza:</strong> essência, identidade, existência espiritual e vínculos.</p><p>A Alma diz respeito àquilo que confere identidade e continuidade espiritual a uma existência.</p><p>Suas manifestações podem envolver vínculos, percepção espiritual, preservação da identidade ou interferência na essência.</p><h3>Caminho da Ordem</h3><p><strong>Natureza:</strong> estrutura, estabilidade, organização e preservação de padrões.</p><p>A Ordem estabelece e preserva estruturas. Ela pode manifestar-se por estabilização, organização, contenção e manutenção de padrões.</p><p>Não implica bondade, justiça ou autoridade absoluta sobre outras pessoas.</p><p>Uma estrutura imposta pode ser tão cruel quanto uma estrutura destruída.</p><h3>Caminho da Realidade</h3><p><strong>Natureza:</strong> configuração, propriedades e transformação da existência.</p><p>A Realidade diz respeito à configuração da existência e às condições pelas quais algo se manifesta.</p><p>Seus poderes podem modificar formas, propriedades e condições, conforme o domínio individual.</p><p>Manipular uma propriedade material não significa poder reescrever o universo inteiro.</p><h3>Caminho do Fim</h3><p><strong>Natureza:</strong> encerramento, deterioração, dissolução e cessação.</p><p>O Fim relaciona-se à cessação, ao desgaste e à dissolução.</p><p>Pode encerrar efeitos, deteriorar estruturas ou desfazer processos, de acordo com as habilidades efetivamente despertadas.</p><p>Não se confunde automaticamente com toda autoridade sobre a Morte, nem autoriza a eliminação instantânea de um adversário.</p><h3>Caminho do Caos</h3><p><strong>Natureza:</strong> instabilidade, ruptura de padrões e possibilidades emergentes.</p><p>O Caos introduz instabilidade e rompe padrões. Pode fazer emergir possibilidades inesperadas ou desorganizar estruturas existentes.</p><p>Ser do Caos não é um alvará para fazer bagunça na cosmologia, embora a tentação seja compreensível.</p><h3>Caminho do Destino</h3><p><strong>Natureza:</strong> trajetórias, possibilidades, convergências e acontecimentos.</p><p>O Destino envolve trajetórias e convergências da existência.</p><p>Suas manifestações podem perceber ou influenciar possibilidades, sem necessariamente conceder conhecimento infalível do futuro.</p><p>Todos os exemplos apresentados são ilustrativos. O personagem deve possuir a manifestação específica, com limites apropriados ao seu domínio.</p>",
+   "_block": "texto"
+  },
+  {
+   "html": "<h2>04. Novos Caminhos</h2><p>Os seis Caminhos Primordiais constituem o conjunto inicial, não uma relação definitiva de todas as naturezas mágicas possíveis.</p><p>Outros Caminhos poderão ser descobertos ou introduzidos conforme a cosmologia e as tramas se desenvolvam.</p>",
+   "_block": "texto"
+  },
+  {
+   "html": "<h2>05. Origem e manifestação</h2><p>Não existe uma única origem obrigatória.</p><p>Um Caminho pode ser:</p><ul><li><p><strong>Inato:</strong> inerente à natureza do indivíduo, mesmo que ainda não tenha sido identificado.</p></li><li><p><strong>Adquirido:</strong> resultado de uma experiência, vínculo, transformação ou outro acontecimento que efetivamente lhe conceda essa natureza.</p></li><li><p><strong>Desenvolvido:</strong> construído ou despertado progressivamente ao longo da existência.</p></li></ul><p>Linhagem, apadrinhamento divino, pactos, treinamento e circunstâncias excepcionais podem participar desse processo, quando coerentes com a história.</p><p>Nenhum deles garante automaticamente determinado Caminho ou a manifestação de todas as suas possibilidades.</p>",
+   "_block": "texto"
+  },
+  {
+   "html": "<h2>06. Caminhos e outras fontes sobrenaturais</h2><p>Um personagem pode receber um efeito externo sem incorporá-lo como uma segunda natureza mágica. Um artefato associado a outro Caminho não constitui, por si só, manifestação pessoal daquele Caminho. A narração determina se a relação com uma fonte externa é uma utilização pontual, uma concessão, um efeito persistente ou uma alteração real da natureza do indivíduo.</p><p>Somente esta distinção permite aplicar de maneira coerente as consequências de múltiplos Caminhos.</p>",
+   "_block": "texto"
+  },
+  {
+   "html": "<h2>07. Evolução dos poderes</h2><p>A progressão ocorre por acontecimentos narrativos relevantes. O personagem pode aprofundar uma habilidade já existente, desenvolver aplicações diferentes ou despertar novas capacidades compatíveis com seu Caminho.</p><p>Não há, neste sistema, uma escala obrigatória de níveis, quantidade universal de poderes ou tabela de custos de mana. A evolução deve ser reconhecida pela narração e registrada quando modificar o que o personagem consegue fazer.</p><p>Controlar melhor uma habilidade, ampliar seu alcance ou aumentar sua intensidade são exemplos de possíveis evoluções, não recompensas automáticas. Desenvolver uma aplicação nova não exige necessariamente adquirir outro Caminho.</p>",
+   "_block": "texto"
+  },
+  {
+   "html": "<h2>08. A manifestação de múltiplos Caminhos</h2><p>Manifestar mais de um Caminho representa uma excepcionalidade.</p><p>Diferentes naturezas mágicas podem entrar em conflito quando passam a coexistir em uma mesma essência, dificultando a estabilização e o desenvolvimento das manifestações. Existem consequências ainda não divulgadas.</p>",
+   "_block": "texto"
+  },
+  {
+   "html": "<h2>09. O Ciclo de Neutralização</h2><p>Os Caminhos podem possuir relações de oposição capazes de favorecer uma natureza diante de outra. Essa relação é denominada neutralização.</p><h3>O ciclo</h3><p><strong>Ordem → Caos → Destino → Realidade → Alma → Fim → Ordem</strong></p><p>Cada seta indica que o Caminho anterior neutraliza o seguinte.</p><table style=\"min-width: 50px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p>Caminho</p></th><th colspan=\"1\" rowspan=\"1\"><p>Neutraliza</p></th></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Ordem</p></td><td colspan=\"1\" rowspan=\"1\"><p>Caos</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Caos</p></td><td colspan=\"1\" rowspan=\"1\"><p>Destino</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Destino</p></td><td colspan=\"1\" rowspan=\"1\"><p>Realidade</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Realidade</p></td><td colspan=\"1\" rowspan=\"1\"><p>Alma</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Alma</p></td><td colspan=\"1\" rowspan=\"1\"><p>Fim</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Fim</p></td><td colspan=\"1\" rowspan=\"1\"><p>Ordem</p></td></tr></tbody></table><h3>Fundamentação cosmológica</h3><p></p>",
+   "_block": "texto"
+  },
+  {
+   "itens": [
     {
-      "html": "<h2>01. A regra soberana</h2><p>A coerência narrativa e cosmológica prevalece sobre qualquer resultado obtido nos dados.</p>",
-      "_block": "texto"
+     "numero": "I",
+     "titulo": "A Ordem neutraliza o Caos.",
+     "texto": "<p>A Ordem impõe padrões, estrutura e estabilidade, contendo a instabilidade pela qual o Caos se manifesta.</p><p>Exemplo: um personagem tenta estabilizar uma barreira que uma manifestação caótica está desorganizando. A Ordem recebe uma vantagem se possuir uma habilidade compatível com essa contenção.</p>"
     },
     {
-      "html": "<h2>02. O que são os Caminhos?</h2><p>Os Caminhos são naturezas fundamentais pelas quais o poder sobrenatural se manifesta. Eles dão identidade e orientação às habilidades de um personagem, mas não são classes, listas fechadas de feitiços ou catálogos de poderes automaticamente disponíveis.</p><p>A regra geral é que cada indivíduo manifesta um Caminho. Sua relação com ele pode ser inata, adquirida ou desenvolvida durante a existência.</p><p>A manifestação de mais de um constitui uma exceção, acompanhada por consequências próprias.</p><p>Dois personagens pertencentes ao mesmo Caminho podem possuir habilidades radicalmente distintas. A afinidade indica a natureza de seus poderes, não tudo o que conseguem realizar.</p>",
-      "_block": "texto"
+     "numero": "II",
+     "titulo": "O Caos neutraliza o Destino.",
+     "texto": "<p>O Caos introduz variáveis e possibilidades inesperadas, rompendo trajetórias e convergências que o Destino procura conduzir.</p><p>Exemplo: um personagem introduz uma variável inesperada em um efeito que direciona os acontecimentos a uma convergência. O Caos recebe vantagem se sua habilidade puder interferir naquele processo.</p>"
     },
     {
-      "html": "<h2>03. Os seis Caminhos Primordiais</h2><p>Os seis Caminhos inicialmente reconhecidos correspondem às seis naturezas primordiais da cosmologia.</p><h3>Caminho da Alma</h3><p><strong>Natureza:</strong> essência, identidade, existência espiritual e vínculos.</p><p>A Alma diz respeito àquilo que confere identidade e continuidade espiritual a uma existência.</p><p>Suas manifestações podem envolver vínculos, percepção espiritual, preservação da identidade ou interferência na essência.</p><h3>Caminho da Ordem</h3><p><strong>Natureza:</strong> estrutura, estabilidade, organização e preservação de padrões.</p><p>A Ordem estabelece e preserva estruturas. Ela pode manifestar-se por estabilização, organização, contenção e manutenção de padrões.</p><p>Não implica bondade, justiça ou autoridade absoluta sobre outras pessoas.</p><p>Uma estrutura imposta pode ser tão cruel quanto uma estrutura destruída.</p><h3>Caminho da Realidade</h3><p><strong>Natureza:</strong> configuração, propriedades e transformação da existência.</p><p>A Realidade diz respeito à configuração da existência e às condições pelas quais algo se manifesta.</p><p>Seus poderes podem modificar formas, propriedades e condições, conforme o domínio individual.</p><p>Manipular uma propriedade material não significa poder reescrever o universo inteiro.</p><h3>Caminho do Fim</h3><p><strong>Natureza:</strong> encerramento, deterioração, dissolução e cessação.</p><p>O Fim relaciona-se à cessação, ao desgaste e à dissolução.</p><p>Pode encerrar efeitos, deteriorar estruturas ou desfazer processos, de acordo com as habilidades efetivamente despertadas.</p><p>Não se confunde automaticamente com toda autoridade sobre a Morte, nem autoriza a eliminação instantânea de um adversário.</p><h3>Caminho do Caos</h3><p><strong>Natureza:</strong> instabilidade, ruptura de padrões e possibilidades emergentes.</p><p>O Caos introduz instabilidade e rompe padrões. Pode fazer emergir possibilidades inesperadas ou desorganizar estruturas existentes.</p><p>Ser do Caos não é um alvará para fazer bagunça na cosmologia, embora a tentação seja compreensível.</p><h3>Caminho do Destino</h3><p><strong>Natureza:</strong> trajetórias, possibilidades, convergências e acontecimentos.</p><p>O Destino envolve trajetórias e convergências da existência.</p><p>Suas manifestações podem perceber ou influenciar possibilidades, sem necessariamente conceder conhecimento infalível do futuro.</p><p>Todos os exemplos apresentados são ilustrativos. O personagem deve possuir a manifestação específica, com limites apropriados ao seu domínio.</p>",
-      "_block": "texto"
+     "numero": "III",
+     "titulo": "O Destino neutraliza a Realidade.",
+     "texto": "<p>O Destino restringe ou orienta as possibilidades de concretização de mudanças na existência; nem toda alteração possível encontra uma trajetória pela qual se realize.</p><p>Exemplo: um personagem tenta impedir a concretização de uma alteração da realidade por meio da interferência em sua trajetória possível. O Destino recebe vantagem se a habilidade possuir esse alcance conceitual.</p>"
     },
     {
-      "html": "<h2>04. Novos Caminhos</h2><p>Os seis Caminhos Primordiais constituem o conjunto inicial, não uma relação definitiva de todas as naturezas mágicas possíveis.</p><p>Outros Caminhos poderão ser descobertos ou introduzidos conforme a cosmologia e as tramas se desenvolvam.</p>",
-      "_block": "texto"
+     "numero": "IV",
+     "titulo": "A Realidade neutraliza a Alma.",
+     "texto": "<p>A Realidade modifica as condições pelas quais uma essência espiritual se manifesta, interferindo em sua expressão sem necessariamente destruir a essência.</p><p>Exemplo: um personagem altera as condições materiais ou existenciais que permitem uma manifestação espiritual específica. A Realidade recebe vantagem se puder interferir nessas condições.</p>"
     },
     {
-      "html": "<h2>05. Origem e manifestação</h2><p>Não existe uma única origem obrigatória.</p><p>Um Caminho pode ser:</p><ul><li><p><strong>Inato:</strong> inerente à natureza do indivíduo, mesmo que ainda não tenha sido identificado.</p></li><li><p><strong>Adquirido:</strong> resultado de uma experiência, vínculo, transformação ou outro acontecimento que efetivamente lhe conceda essa natureza.</p></li><li><p><strong>Desenvolvido:</strong> construído ou despertado progressivamente ao longo da existência.</p></li></ul><p>Linhagem, apadrinhamento divino, pactos, treinamento e circunstâncias excepcionais podem participar desse processo, quando coerentes com a história.</p><p>Nenhum deles garante automaticamente determinado Caminho ou a manifestação de todas as suas possibilidades.</p>",
-      "_block": "texto"
+     "numero": "V",
+     "titulo": "A Alma neutraliza o Fim.",
+     "texto": "<p>A Alma preserva a identidade e a continuidade espiritual diante da dissolução, resistindo a certos efeitos de cessação.</p><p>Exemplo: um personagem utiliza a preservação da identidade espiritual para resistir a um efeito de dissolução da essência. A Alma recebe vantagem nessa oposição pertinente.</p>"
     },
     {
-      "html": "<h2>06. Caminhos e outras fontes sobrenaturais</h2><p>Um personagem pode receber um efeito externo sem incorporá-lo como uma segunda natureza mágica. Um artefato associado a outro Caminho não constitui, por si só, manifestação pessoal daquele Caminho. A narração determina se a relação com uma fonte externa é uma utilização pontual, uma concessão, um efeito persistente ou uma alteração real da natureza do indivíduo.</p><p>Somente esta distinção permite aplicar de maneira coerente as consequências de múltiplos Caminhos.</p>",
-      "_block": "texto"
-    },
-    {
-      "html": "<h2>07. Evolução dos poderes</h2><p>A progressão ocorre por acontecimentos narrativos relevantes. O personagem pode aprofundar uma habilidade já existente, desenvolver aplicações diferentes ou despertar novas capacidades compatíveis com seu Caminho.</p><p>Não há, neste sistema, uma escala obrigatória de níveis, quantidade universal de poderes ou tabela de custos de mana. A evolução deve ser reconhecida pela narração e registrada quando modificar o que o personagem consegue fazer.</p><p>Controlar melhor uma habilidade, ampliar seu alcance ou aumentar sua intensidade são exemplos de possíveis evoluções, não recompensas automáticas. Desenvolver uma aplicação nova não exige necessariamente adquirir outro Caminho.</p>",
-      "_block": "texto"
-    },
-    {
-      "html": "<h2>08. A manifestação de múltiplos Caminhos</h2><p>Manifestar mais de um Caminho representa uma excepcionalidade.</p><p>Diferentes naturezas mágicas podem entrar em conflito quando passam a coexistir em uma mesma essência, dificultando a estabilização e o desenvolvimento das manifestações. Existem consequências ainda não divulgadas.</p>",
-      "_block": "texto"
-    },
-    {
-      "html": "<h2>09. O Ciclo de Neutralização</h2><p>Os Caminhos podem possuir relações de oposição capazes de favorecer uma natureza diante de outra. Essa relação é denominada neutralização.</p><h3>O ciclo</h3><p><strong>Ordem → Caos → Destino → Realidade → Alma → Fim → Ordem</strong></p><p>Cada seta indica que o Caminho anterior neutraliza o seguinte.</p><table style=\"min-width: 50px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p>Caminho</p></th><th colspan=\"1\" rowspan=\"1\"><p>Neutraliza</p></th></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Ordem</p></td><td colspan=\"1\" rowspan=\"1\"><p>Caos</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Caos</p></td><td colspan=\"1\" rowspan=\"1\"><p>Destino</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Destino</p></td><td colspan=\"1\" rowspan=\"1\"><p>Realidade</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Realidade</p></td><td colspan=\"1\" rowspan=\"1\"><p>Alma</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Alma</p></td><td colspan=\"1\" rowspan=\"1\"><p>Fim</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Fim</p></td><td colspan=\"1\" rowspan=\"1\"><p>Ordem</p></td></tr></tbody></table><h3>Fundamentação cosmológica</h3><p></p>",
-      "_block": "texto"
-    },
-    {
-      "itens": [
-        {
-          "numero": "I",
-          "titulo": "A Ordem neutraliza o Caos.",
-          "texto": "<p>A Ordem impõe padrões, estrutura e estabilidade, contendo a instabilidade pela qual o Caos se manifesta.</p><p>Exemplo: um personagem tenta estabilizar uma barreira que uma manifestação caótica está desorganizando. A Ordem recebe uma vantagem se possuir uma habilidade compatível com essa contenção.</p>"
-        },
-        {
-          "numero": "II",
-          "titulo": "O Caos neutraliza o Destino.",
-          "texto": "<p>O Caos introduz variáveis e possibilidades inesperadas, rompendo trajetórias e convergências que o Destino procura conduzir.</p><p>Exemplo: um personagem introduz uma variável inesperada em um efeito que direciona os acontecimentos a uma convergência. O Caos recebe vantagem se sua habilidade puder interferir naquele processo.</p>"
-        },
-        {
-          "numero": "III",
-          "titulo": "O Destino neutraliza a Realidade.",
-          "texto": "<p>O Destino restringe ou orienta as possibilidades de concretização de mudanças na existência; nem toda alteração possível encontra uma trajetória pela qual se realize.</p><p>Exemplo: um personagem tenta impedir a concretização de uma alteração da realidade por meio da interferência em sua trajetória possível. O Destino recebe vantagem se a habilidade possuir esse alcance conceitual.</p>"
-        },
-        {
-          "numero": "IV",
-          "titulo": "A Realidade neutraliza a Alma.",
-          "texto": "<p>A Realidade modifica as condições pelas quais uma essência espiritual se manifesta, interferindo em sua expressão sem necessariamente destruir a essência.</p><p>Exemplo: um personagem altera as condições materiais ou existenciais que permitem uma manifestação espiritual específica. A Realidade recebe vantagem se puder interferir nessas condições.</p>"
-        },
-        {
-          "numero": "V",
-          "titulo": "A Alma neutraliza o Fim.",
-          "texto": "<p>A Alma preserva a identidade e a continuidade espiritual diante da dissolução, resistindo a certos efeitos de cessação.</p><p>Exemplo: um personagem utiliza a preservação da identidade espiritual para resistir a um efeito de dissolução da essência. A Alma recebe vantagem nessa oposição pertinente.</p>"
-        },
-        {
-          "numero": "VI",
-          "titulo": "O Fim neutraliza a Ordem.",
-          "texto": "<p>O Fim encerra processos e dissolve estruturas, inclusive os padrões que a Ordem estabelece e procura preservar.</p><p>Exemplo: um personagem tenta dissolver uma estrutura sustentada por um padrão mágico da Ordem. O Fim recebe vantagem se possuir uma manifestação apta a encerrar aquela estrutura.</p>"
-        }
-      ],
-      "_block": "expansiveis"
-    },
-    {
-      "html": "<h3>Aplicação mecânica</h3><p>A narração confirma a pertinência. A mera presença de um adversário do Caminho desfavorecido não concede vantagem em todas as ações contra ele.</p><ul><li><p>A vantagem acumula-se com outras vantagens reconhecidas pelo narrador, sem teto universal de dados.</p></li><li><p>Vantagens e desvantagens anulam-se uma a uma.</p></li><li><p>Com uma vantagem líquida, rolam-se 2d20 e conserva-se o maior.</p></li><li><p>Com duas vantagens líquidas, rolam-se 3d20 e conserva-se o maior.</p></li><li><p>Com desvantagens líquidas, conserva-se o menor dentre os dados correspondentes.</p></li><li><p>O adversário não recebe uma desvantagem adicional pelo mesmo motivo.</p></li><li><p>Os modificadores de atributo continuam sendo aplicados normalmente.</p></li><li><p>Relações que não constam do ciclo não conferem vantagens inerentes. A situação concreta ainda pode justificar outros ajustes pelo Sistema de Combate.</p></li></ul><h3>Neutralização não é superioridade</h3><p>Cada Caminho possui uma relação favorável e uma vulnerabilidade.</p><p>Isso não modifica a hierarquia das entidades primordiais nem declara todas as manifestações iguais em potência.</p><p>A neutralização não implica:</p><ul><li><p>Imunidade.</p></li><li><p>Sucesso automático.</p></li><li><p>Cancelamento integral do poder oponente.</p></li><li><p>Superioridade hierárquica.</p></li><li><p>Vitória garantida.</p></li></ul><p></p>",
-      "_block": "texto"
-    },
-    {
-      "html": "<h2>15. Perguntas frequentes</h2>",
-      "_block": "texto"
-    },
-    {
-      "itens": [
-        {
-          "titulo": "Posso escolher qualquer Caminho a qualquer momento?",
-          "texto": "<p>A origem é aberta, mas uma aquisição ou manifestação precisa ser justificada e reconhecida pela narração.</p>"
-        },
-        {
-          "titulo": "Todos do mesmo Caminho possuem os mesmos poderes?",
-          "texto": "<p>Não. O Caminho define a natureza, não uma lista de feitiços.</p>"
-        },
-        {
-          "titulo": "Ter um artefato de outro Caminho me torna usuário de dois?",
-          "texto": "<p>Não automaticamente. É necessário distinguir uma fonte externa de uma natureza incorporada à própria essência.</p>"
-        },
-        {
-          "titulo": "As marcas de múltiplos Caminhos podem desaparecer?",
-          "texto": "<p>Não. As marcas produzidas pela incompatibilidade são permanentes, mesmo se o controle dos poderes melhorar.</p>"
-        },
-        {
-          "titulo": "O Caminho desfavorecido também recebe desvantagem?",
-          "texto": "<p>Não pela mesma relação. O efeito mecânico previsto é uma vantagem para o Caminho favorecido.</p>"
-        },
-        {
-          "titulo": "Se não houver uma relação no ciclo, nenhum dos dois pode obter vantagens?",
-          "texto": "<p>Podem obter vantagens pelas circunstâncias previstas no Sistema de Combate, mas não pela mera combinação dos Caminhos.</p>"
-        }
-      ],
-      "_block": "expansiveis"
+     "numero": "VI",
+     "titulo": "O Fim neutraliza a Ordem.",
+     "texto": "<p>O Fim encerra processos e dissolve estruturas, inclusive os padrões que a Ordem estabelece e procura preservar.</p><p>Exemplo: um personagem tenta dissolver uma estrutura sustentada por um padrão mágico da Ordem. O Fim recebe vantagem se possuir uma manifestação apta a encerrar aquela estrutura.</p>"
     }
-  ]
+   ],
+   "_block": "expansiveis"
+  },
+  {
+   "html": "<h3>Aplicação mecânica</h3><p>A narração confirma a pertinência. A mera presença de um adversário do Caminho desfavorecido não concede vantagem em todas as ações contra ele.</p><ul><li><p>A vantagem acumula-se com outras vantagens reconhecidas pelo narrador, sem teto universal de dados.</p></li><li><p>Vantagens e desvantagens anulam-se uma a uma.</p></li><li><p>Com uma vantagem líquida, rolam-se 2d20 e conserva-se o maior.</p></li><li><p>Com duas vantagens líquidas, rolam-se 3d20 e conserva-se o maior.</p></li><li><p>Com desvantagens líquidas, conserva-se o menor dentre os dados correspondentes.</p></li><li><p>O adversário não recebe uma desvantagem adicional pelo mesmo motivo.</p></li><li><p>Os modificadores de atributo continuam sendo aplicados normalmente.</p></li><li><p>Relações que não constam do ciclo não conferem vantagens inerentes. A situação concreta ainda pode justificar outros ajustes pelo Sistema de Combate.</p></li></ul><h3>Neutralização não é superioridade</h3><p>Cada Caminho possui uma relação favorável e uma vulnerabilidade.</p><p>Isso não modifica a hierarquia das entidades primordiais nem declara todas as manifestações iguais em potência.</p><p>A neutralização não implica:</p><ul><li><p>Imunidade.</p></li><li><p>Sucesso automático.</p></li><li><p>Cancelamento integral do poder oponente.</p></li><li><p>Superioridade hierárquica.</p></li><li><p>Vitória garantida.</p></li></ul><p></p>",
+   "_block": "texto"
+  },
+  {
+   "html": "<h2>10. Perguntas frequentes</h2>",
+   "_block": "texto"
+  },
+  {
+   "itens": [
+    {
+     "titulo": "Posso escolher qualquer Caminho a qualquer momento?",
+     "texto": "<p>A origem é aberta, mas uma aquisição ou manifestação precisa ser justificada e reconhecida pela narração.</p>"
+    },
+    {
+     "titulo": "Todos do mesmo Caminho possuem os mesmos poderes?",
+     "texto": "<p>Não. O Caminho define a natureza, não uma lista de feitiços.</p>"
+    },
+    {
+     "titulo": "Ter um artefato de outro Caminho me torna usuário de dois?",
+     "texto": "<p>Não automaticamente. É necessário distinguir uma fonte externa de uma natureza incorporada à própria essência.</p>"
+    },
+    {
+     "titulo": "As marcas de múltiplos Caminhos podem desaparecer?",
+     "texto": "<p>Não. As marcas produzidas pela incompatibilidade são permanentes, mesmo se o controle dos poderes melhorar.</p>"
+    },
+    {
+     "titulo": "O Caminho desfavorecido também recebe desvantagem?",
+     "texto": "<p>Não pela mesma relação. O efeito mecânico previsto é uma vantagem para o Caminho favorecido.</p>"
+    },
+    {
+     "titulo": "Se não houver uma relação no ciclo, nenhum dos dois pode obter vantagens?",
+     "texto": "<p>Podem obter vantagens pelas circunstâncias previstas no Sistema de Combate, mas não pela mera combinação dos Caminhos.</p>"
+    }
+   ],
+   "_block": "expansiveis"
+  }
+ ]
 }
