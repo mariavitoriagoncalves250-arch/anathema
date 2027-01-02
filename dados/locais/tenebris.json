@@ -3,14 +3,14 @@
   "subtitulo": "O Reino da Noite Eterna",
   "lema": "Where dawn has never come.",
   "imagem": "/midia/b-tenebris.svg",
-  "intro": "<p>Sob um firmamento permanentemente noturno, Tenebris desenvolveu uma civilização de metrópoles góticas, universidades antigas e linhagens cuja influência atravessa séculos. A ausência do amanhecer moldou sua arquitetura, seus hábitos e a diversidade das criaturas que habitam seus territórios.</p>",
+  "intro": "<p>Sob um firmamento permanentemente noturno, Obsidian desenvolveu uma civilização de metrópoles góticas, universidades antigas e linhagens cuja influência atravessa séculos. A ausência do amanhecer moldou sua arquitetura, seus hábitos e a diversidade das criaturas que habitam seus territórios.</p>",
   "distritos": [
     {
       "locais": [
         {
           "nome": "Vespera Nocturna — A Cidade das Mil Luas",
           "destaque": true,
-          "texto": "<p>Uma das principais metrópoles de Tenebris, construída ao redor de canais que refletem permanentemente o firmamento. Seus bairros mais antigos são ocupados por mansões, catedrais e estabelecimentos tradicionais, enquanto os distritos modernos abrigam universidades, edifícios comerciais e uma vida noturna particularmente movimentada.</p>"
+          "texto": "<p>Uma das principais metrópoles de Obsidian, construída ao redor de canais que refletem permanentemente o firmamento. Seus bairros mais antigos são ocupados por mansões, catedrais e estabelecimentos tradicionais, enquanto os distritos modernos abrigam universidades, edifícios comerciais e uma vida noturna particularmente movimentada.</p>"
         },
         {
           "nome": "O Instituto de Estudos da Longevidade",
@@ -35,7 +35,7 @@
         {
           "nome": "A Ópera dos Imortais",
           "destaque": false,
-          "texto": "<p>Uma casa de espetáculos cuja programação reúne artistas de diferentes gerações, incluindo intérpretes que permanecem em atividade há séculos. Certas produções recuperam composições perdidas nas demais Raízes, enquanto outras apresentam manifestações artísticas desenvolvidas especialmente para públicos longevos. Seus bailes de gala estão entre os acontecimentos sociais mais aguardados de Tenebris.</p>"
+          "texto": "<p>Uma casa de espetáculos cuja programação reúne artistas de diferentes gerações, incluindo intérpretes que permanecem em atividade há séculos. Certas produções recuperam composições perdidas nas demais Raízes, enquanto outras apresentam manifestações artísticas desenvolvidas especialmente para públicos longevos. Seus bailes de gala estão entre os acontecimentos sociais mais aguardados de Obsidian.</p>"
         }
       ]
     }
