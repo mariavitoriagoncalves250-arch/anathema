@@ -27,7 +27,7 @@
     {
       "numero": "V",
       "nome": "Sistemas",
-      "destino": "regras-gerais"
+      "destino": "combate"
     },
     {
       "numero": "VI",
@@ -97,8 +97,8 @@
     },
     {
       "titulo": "Regras e sistemas",
-      "texto": "Turnos, dados e apadrinhamento",
-      "destino": "regras-gerais"
+      "texto": "Combate, magia, tramas e apadrinhamento",
+      "destino": "combate"
     },
     {
       "titulo": "O registro",

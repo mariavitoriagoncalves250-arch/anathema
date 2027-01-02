@@ -141,27 +141,11 @@
     },
     {
       "nome": "Sistemas",
-      "destino": "regras-gerais",
+      "destino": "combate",
       "itens": [
-        {
-          "nome": "Espécies Sobrenaturais",
-          "destino": "especies-sobrenaturais"
-        },
         {
           "nome": "Sistema de Magia",
           "destino": "magia"
-        },
-        {
-          "nome": "Ramos Mágicos",
-          "destino": "ramos-magicos"
-        },
-        {
-          "nome": "Poderes",
-          "destino": "poderes"
-        },
-        {
-          "nome": "Ascensão",
-          "destino": "ascensao"
         },
         {
           "nome": "Sistema de Combate",
@@ -174,14 +158,6 @@
         {
           "nome": "Sistema de Apadrinhamento",
           "destino": "apadrinhamento-divino"
-        },
-        {
-          "nome": "Sistema de Dados",
-          "destino": "sistema-de-dados"
-        },
-        {
-          "nome": "Regras Gerais",
-          "destino": "regras-gerais"
         }
       ]
     },
@@ -196,14 +172,6 @@
         {
           "nome": "NPCs",
           "destino": "npcs"
-        },
-        {
-          "nome": "Fichas",
-          "destino": "fichas"
-        },
-        {
-          "nome": "Vagas Disponíveis",
-          "destino": "vagas-disponiveis"
         }
       ]
     },
@@ -224,10 +192,6 @@
     {
       "nome": "Famílias",
       "destino": "familias"
-    },
-    {
-      "nome": "Regras",
-      "destino": "regras-gerais"
     },
     {
       "nome": "Glossário",
